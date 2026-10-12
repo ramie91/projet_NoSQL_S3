@@ -20,3 +20,18 @@ docker compose exec redis redis-cli
 `docker compose down` conserve les volumes. `docker compose down -v` les détruit.
 
 Les données ECU locales dans `data/` sont exclues de Git et du build Docker.
+
+## Milestone 2 — Serveur Flask et double persistance
+
+Le serveur statique est remplacé par Flask avec Gunicorn (un worker, seize threads), Flask-SocketIO et ses API. Les cartographies sont stockées dans MongoDB et leurs événements dans Redis Streams. Les commentaires sont sauvegardés dans Redis avant leur diffusion dans une room Socket.IO.
+
+En cas de panne Redis, la création retourne HTTP 202 et conserve la cartographie en attente dans MongoDB. Un worker réessaie toutes les cinq secondes et déduplique les événements.
+
+API : `GET /health`, `GET /api/cartos`, `POST /api/cartos`, `GET/POST /api/cartos/<UUID>/comments`. Les POST nécessitent le jeton CSRF créé par la page d’accueil.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Les tests utilisent mongomock et fakeredis. Le build des conteneurs doit encore être vérifié avec un moteur Docker accessible.
