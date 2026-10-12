@@ -31,7 +31,7 @@ Sans échantillon local, le catalogue démarre vide. Le formulaire « Ajouter un
 - Ajout de courbes JSON, comparaison puissance / couple entre deux versions de la même voiture, commentaires persistants et temps réel.
 - Reprise des événements Redis en attente après une panne et récupération des commentaires lors d'une reconnexion.
 
-Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives restent intactes. Le projet ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
+Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives stockées restent intactes ; le visualiseur peut lire en mémoire un fichier contenu dans un ZIP ou RAR. Le visualiseur lit les zones binaires en 2D/3D avec des paramètres manuels ; il ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
 
 ## Architecture et persistance
 
@@ -201,7 +201,7 @@ cartos.votre-domaine.fr {
 
 Pointer le DNS vers le VPS et ouvrir les ports 80/443. Le proxy doit prendre en charge les WebSockets. Gunicorn utilise un worker et seize threads : ne pas augmenter le nombre de workers sans adapter la coordination Socket.IO.
 
-Cette version est collaborative et publique, sans comptes utilisateurs ni limitation de débit. Pour une exposition durable, ajouter ces contrôles ou protéger l'accès via le reverse proxy. Les POST utilisent un jeton CSRF ; les textes sont rendus avec `textContent` et les tailles de requêtes sont limitées. Les fichiers sont servis en pièces jointes, jamais exécutés ou extraits.
+Cette version est collaborative et publique, sans comptes utilisateurs ni limitation de débit. Pour une exposition durable, ajouter ces contrôles ou protéger l'accès via le reverse proxy. Les POST utilisent un jeton CSRF ; les textes sont rendus avec `textContent` et les tailles de requêtes sont limitées. Les fichiers sont servis en pièces jointes et ne sont jamais exécutés. Les membres ZIP/RAR sont décompressés en mémoire, sans extraction dans le système de fichiers.
 
 Le déploiement effectif nécessite les accès du serveur de l'équipe. Aucun VPS n'a été provisionné par le projet.
 
@@ -234,3 +234,47 @@ Dépôt finalisé le **13 novembre** ; soutenance le **19 novembre**. La démons
 - [GridFS avec PyMongo](https://www.mongodb.com/docs/languages/python/pymongo-driver/current/crud/gridfs/)
 - [Redis Streams](https://redis.io/docs/latest/develop/use-cases/streaming/)
 - [Persistance Redis](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/)
+
+## Navigation marque → modèle
+
+Ouvrir **http://localhost:8000/vehicles** ou cliquer sur « Marques & modèles » dans la navigation.
+
+1. Choisir une marque : la liste des modèles disponibles se charge avec le nombre de fichiers.
+2. Choisir un modèle, puis éventuellement un type de lecture ou un texte de recherche.
+3. Cliquer sur « Ouvrir les courbes » pour consulter les valeurs du fichier sélectionné.
+
+Les noms des marques sont normalisés (VW et Volkswagen, par exemple). Le classement est inféré des dossiers et des noms, avec priorité aux dossiers. Les données ambiguës restent dans les catégories « Marque non identifiée » et « Modèle non identifié ». Il s'agit d'une aide au classement, pas d'une validation de compatibilité avec un véhicule.
+
+L'index des 3 002 fichiers existants est ajouté automatiquement au démarrage. Pour le relancer manuellement :
+
+```sh
+docker compose exec -T app flask --app app index-vehicles
+```
+
+API : `GET /api/ecu/vehicles` pour les marques, `GET /api/ecu/vehicles?make=Volkswagen` pour les modèles et `GET /api/ecu?make=Volkswagen&model=Golf` pour les fichiers.
+
+## Visualiseur binaire inspiré des vues WinOLS
+
+Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis MongoDB/GridFS.
+
+- Détection ZIP/RAR par signature, même si le nom porte une extension `.ori`. Sélection d'un fichier contenu dans l'archive ; les membres sont lus en mémoire.
+- Adresse en décimal ou hexadécimal (`0x…`), formats 8/16/32 bits signés ou non signés et float32, ordre little/big-endian.
+- Dimensions manuelles, facteur multiplicatif et décalage. Jusqu'à 4 096 valeurs, 64 lignes et 512 colonnes.
+- Courbe 2D selon la position en mémoire, tableau coloré et surface 3D avec rotation. Aperçu hexadécimal et déplacement à la zone précédente / suivante.
+- Export et import JSON des paramètres de lecture, liés au SHA-256 du conteneur et de la source. Ces JSON décrivent une vue manuelle, pas un fichier A2L/DAMOS ni un export WinOLS compatible.
+
+Les vues utilisent les valeurs réellement décodées. **Sans définition adaptée, elles ne portent aucune identification automatique de table d'injection, de pression turbo, de couple ou de régime moteur.** Les indices de ligne / colonne sont les axes par défaut. Facteur et décalage sont choisis par l'utilisateur ; aucune unité physique n'est validée. Une courbe de puissance moteur ne peut pas être déduite de cette simple lecture.
+
+Les noms `.BdmToGo`, `.ols` et `.kp` déclenchent une indication de format propriétaire : le visualiseur peut montrer les octets du conteneur mais ne convertit pas ces formats en image ECU et n'importe pas leurs définitions. Les archives imbriquées, fichiers chiffrés, compressions non prises en charge ou membres dépassant 16 Mo sont refusés. Maximum : 2 000 entrées d'archive.
+
+Une version ultérieure pourrait associer des définitions validées aux références exactes des firmwares, avec adresses, dimensions, axes et méthodes de conversion. Aucune définition A2L/DAMOS correspondante n’a été fournie pour cette étape.
+
+Vérification sur l'échantillon local :
+
+```sh
+docker compose exec -T app python scripts/check_inspector.py --manifest /data/ecu/manifest.json
+```
+
+Ce contrôle en lecture seule vérifie les filtres Volkswagen/Golf et une zone de 256 valeurs sur un binaire, un ZIP et un RAR. Pour le binaire et le ZIP, les valeurs sont aussi comparées à un décodage indépendant avec `struct.unpack`.
+
+Documentation : [WinOLS — vues 2D/3D](https://evc.de/en/product/ols/software/), [ASAM MCD-2 MC — adresses, axes et conversions A2L](https://www.asam.net/standards/detail/mcd-2-mc/), [libarchive-c](https://pypi.org/project/libarchive-c/).
