@@ -35,3 +35,9 @@ API : `GET /health`, `GET /api/cartos`, `POST /api/cartos`, `GET/POST /api/carto
 ```
 
 Les tests utilisent mongomock et fakeredis. Le build des conteneurs doit encore être vérifié avec un moteur Docker accessible.
+
+## Milestone 3 — Interface de l’atelier
+
+Formulaire avec validation, import de courbes JSON, garage filtrable, comparaison de deux versions de la même voiture, graphiques SVG de puissance / couple et commentaires en temps réel. Le bouton de démonstration crée deux courbes fictives ; elles sont clairement identifiées comme telles. Les fichiers binaires ECU auront leur propre catalogue au milestone suivant : leurs courbes ne peuvent pas être déduites de leur seul nom.
+
+Le client Socket.IO est fourni localement, avec sa licence, sans CDN nécessaire à l’exécution.

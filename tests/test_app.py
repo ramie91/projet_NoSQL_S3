@@ -84,4 +84,3 @@ def test_csrf_and_unknown_carto(context, payload):
     assert client.post("/api/cartos", json=payload).status_code == 403
     assert client.post("/api/cartos/00000000-0000-0000-0000-000000000000/comments", json={"author": "Sam", "body": "test"}, headers=headers).status_code == 404
     assert client.get("/api/cartos/invalid/comments").status_code == 400
-

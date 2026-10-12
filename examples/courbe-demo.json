@@ -1,0 +1,32 @@
+[
+  {
+    "rpm": 1500,
+    "torque_nm": 180,
+    "power_hp": 38
+  },
+  {
+    "rpm": 2500,
+    "torque_nm": 280,
+    "power_hp": 100
+  },
+  {
+    "rpm": 3500,
+    "torque_nm": 320,
+    "power_hp": 159
+  },
+  {
+    "rpm": 4500,
+    "torque_nm": 310,
+    "power_hp": 199
+  },
+  {
+    "rpm": 5500,
+    "torque_nm": 270,
+    "power_hp": 211
+  },
+  {
+    "rpm": 6500,
+    "torque_nm": 210,
+    "power_hp": 194
+  }
+]
