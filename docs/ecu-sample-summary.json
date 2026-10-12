@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "target_bytes": 1000000000,
+  "total_bytes": 999999628,
+  "file_count": 3002,
+  "selection": "seed 42; priority explicit BDM/OBD; round-robin source-group/extension; SHA256 dedup",
+  "read_types": {
+    "full_bdm": 69,
+    "bdm": 33,
+    "obd": 8,
+    "unspecified": 2892
+  },
+  "duplicate_candidates_skipped": 543,
+  "source_groups": 63,
+  "archives": 312,
+  "note": "Les types de lecture proviennent des noms/chemins ; aucun décodage ECU. Les archives sont conservées intactes."
+}

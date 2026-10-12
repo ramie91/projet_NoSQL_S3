@@ -1,3 +1,4 @@
+name: mapgarage
 services:
   app:
     build: .
@@ -8,6 +9,8 @@ services:
       REDIS_URL: redis://redis:6379/0
       SECRET_KEY: ${SECRET_KEY:-}
       COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    volumes:
+      - ./data/ecu-sample:/data/ecu:ro
     depends_on:
       mongodb:
         condition: service_healthy

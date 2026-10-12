@@ -124,3 +124,47 @@ if(typeof io === "function") {
 refresh().catch(error=>notice(error.message,true));
 // Le rafraîchissement récupère aussi les écritures différées et les notifications manquées.
 setInterval(()=>refresh().catch(()=>{}),15000);
+
+const ecuState={page:1, request:0};
+const readLabels={full_bdm:"Full BDM indiqué",bdm:"BDM indiqué",obd:"OBD indiqué",unspecified:"Non précisé"};
+const formatBytes=bytes=>bytes>=1e9?`${(bytes/1e9).toFixed(2)} Go`:`${(bytes/1e6).toFixed(2)} Mo`;
+async function loadEcu() {
+  const requestId=++ecuState.request;
+  const params=new URLSearchParams({q:$("#ecu-search").value,read_type:$("#ecu-type").value,page:ecuState.page});
+  const [catalog,stats]=await Promise.all([api(`/api/ecu?${params}`),api("/api/ecu/stats")]);
+  if(requestId!==ecuState.request)return;
+  $("#ecu-count").textContent=stats.count.toLocaleString("fr-FR");$("#ecu-bytes").textContent=formatBytes(stats.total_bytes);
+  $("#ecu-types").textContent=`${stats.read_types.full_bdm||0} Full BDM · ${stats.read_types.bdm||0} BDM · ${stats.read_types.obd||0} OBD`;
+  const list=$("#ecu-list");list.replaceChildren();
+  for(const record of catalog.items) {
+    const row=el("tr"),name=el("td",record.filename);name.append(el("small",record.redis_synced?"MongoDB + Redis synchronisés":"Événement Redis en attente"));
+    const actions=el("td"),button=el("button","Consulter","secondary");button.type="button";button.addEventListener("click",()=>showEcu(record.id).catch(error=>notice(error.message,true)));actions.append(button);
+    row.append(name,el("td",record.source_group),el("td",readLabels[record.read_type]),el("td",formatBytes(record.size_bytes)),actions);list.append(row);
+  }
+  if(!catalog.items.length) {const row=el("tr"),cell=el("td",stats.count?"Aucun fichier ne correspond aux filtres.":"Catalogue vide. Importez l’échantillon avec la commande du README ou ajoutez une lecture.");cell.colSpan=5;row.append(cell);list.append(row);}
+  $("#ecu-page-info").textContent=`${catalog.total.toLocaleString("fr-FR")} résultat(s) · page ${catalog.page}/${Math.max(1,Math.ceil(catalog.total/50))}`;
+  $("#ecu-prev").disabled=ecuState.page<=1;$("#ecu-next").disabled=ecuState.page*50>=catalog.total;
+}
+async function showEcu(id) {
+  const data=await api(`/api/ecu/${id}`);$("#ecu-detail-name").textContent=data.filename;
+  const metadata=$("#ecu-metadata");metadata.replaceChildren();
+  for(const [label,value] of [["Lecture",readLabels[data.read_type]],["Provenance",data.source_path||data.source_group],["Taille",`${data.size_bytes.toLocaleString("fr-FR")} octets`],["SHA-256",data.sha256],["Import",new Date(data.created_at).toLocaleString("fr-FR")]]) metadata.append(el("dt",label),el("dd",value));
+  $("#ecu-header").textContent=data.header_hex;$("#ecu-download").href=`/api/ecu/${id}/download`;$("#ecu-detail").hidden=false;
+}
+$("#ecu-close").addEventListener("click",()=>$("#ecu-detail").hidden=true);
+$("#ecu-search-form").addEventListener("submit",event=>{event.preventDefault();ecuState.page=1;loadEcu().catch(error=>notice(error.message,true));});
+$("#ecu-type").addEventListener("change",()=>{ecuState.page=1;loadEcu().catch(error=>notice(error.message,true));});
+$("#ecu-prev").addEventListener("click",()=>{ecuState.page--;loadEcu().catch(error=>notice(error.message,true));});
+$("#ecu-next").addEventListener("click",()=>{ecuState.page++;loadEcu().catch(error=>notice(error.message,true));});
+$("#ecu-upload-form").addEventListener("submit",async event=>{
+  event.preventDefault();const button=event.target.querySelector("button");button.disabled=true;
+  try {
+    const data=new FormData(event.target),file=data.get("file");if(file.size>16*1024*1024)throw new Error("Fichier trop volumineux : maximum 16 Mo.");
+    const response=await fetch("/api/ecu",{method:"POST",headers:{"X-CSRF-Token":$('meta[name="csrf-token"]').content},body:data});const result=await response.json();
+    if(!response.ok)throw new Error(result.error||"Échec de l’import.");event.target.reset();ecuState.page=1;await loadEcu();await showEcu(result.id);
+    notice(result.pending?result.message:result.duplicate?"Ce fichier est déjà présent (SHA-256 identique).":"Fichier ECU enregistré dans MongoDB, événement enregistré dans Redis.");
+  }catch(error){notice(error.message,true);}finally{button.disabled=false;}
+});
+if(socket) socket.on("ecu_imported",()=>loadEcu().catch(error=>notice(error.message,true)));
+loadEcu().catch(error=>notice(error.message,true));
+setInterval(()=>loadEcu().catch(()=>{}),15000);

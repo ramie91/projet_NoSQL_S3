@@ -1,4 +1,6 @@
 import os
+import re
+import gridfs
 from pymongo import MongoClient, ASCENDING
 from redis import Redis
 from redis.exceptions import RedisError, WatchError
@@ -9,6 +11,7 @@ class Storage:
     def __init__(self, database, redis_client):
         self.db = database
         self.redis = redis_client
+        self.files = gridfs.GridFS(database, collection="ecu_blobs")
 
     @classmethod
     def from_env(cls):
@@ -22,6 +25,8 @@ class Storage:
     def ensure_indexes(self):
         self.db.cartos.create_index([("id", ASCENDING)], unique=True)
         self.db.cartos.create_index([("redis_synced", ASCENDING)])
+        self.db.ecu_maps.create_index([("redis_synced", ASCENDING)])
+        self.db.ecu_maps.create_index([("read_type", ASCENDING), ("filename", ASCENDING)])
 
     def health(self):
         status = {"mongodb": False, "redis": False}
@@ -80,3 +85,67 @@ class Storage:
             pipe.xadd("mapgarage:events", {"type": "comment_added", "carto_id": carto_id,
                       "author": comment["author"], "created_at": comment["created_at"]})
             return pipe.execute()[0]
+
+    def insert_ecu(self, stream, metadata):
+        digest = metadata["id"]
+        if self.db.ecu_maps.find_one({"_id": digest}):
+            return False
+        blob_id = self.files.put(stream, filename=metadata["filename"], metadata={"sha256": digest})
+        try:
+            result = self.db.ecu_maps.update_one({"_id": digest},
+                      {"$setOnInsert": {**metadata, "file_id": blob_id}}, upsert=True)
+        except Exception:
+            self.files.delete(blob_id)
+            raise
+        if result.upserted_id is None:
+            self.files.delete(blob_id)
+            return False
+        return True
+
+    def get_ecu(self, digest):
+        return self.db.ecu_maps.find_one({"_id": digest}, {"_id": 0, "file_id": 0})
+
+    def open_ecu(self, digest):
+        record = self.db.ecu_maps.find_one({"_id": digest})
+        return self.files.get(record["file_id"]) if record else None
+
+    def list_ecu(self, query="", read_type="", page=1):
+        filters = {}
+        if query:
+            pattern = {"$regex": re.escape(query), "$options": "i"}
+            filters["$or"] = [{"filename": pattern}, {"source_group": pattern}, {"source_path": pattern}]
+        if read_type:
+            filters["read_type"] = read_type
+        total = self.db.ecu_maps.count_documents(filters)
+        records = list(self.db.ecu_maps.find(filters, {"_id": 0, "file_id": 0})
+                       .sort("filename", 1).skip((page - 1) * 50).limit(50))
+        return {"items": records, "total": total, "page": page, "page_size": 50}
+
+    def ecu_stats(self):
+        groups = list(self.db.ecu_maps.aggregate([
+            {"$group": {"_id": "$read_type", "count": {"$sum": 1}, "bytes": {"$sum": "$size_bytes"}}}
+        ]))
+        return {"count": sum(g["count"] for g in groups), "total_bytes": sum(g["bytes"] for g in groups),
+                "read_types": {g["_id"]: g["count"] for g in groups}}
+
+    def pending_ecu(self):
+        return list(self.db.ecu_maps.find({"redis_synced": False}, {"_id": 0, "file_id": 0}).limit(100))
+
+    def sync_ecu(self, record):
+        marker = "mapgarage:ecu:" + record["id"] + ":imported"
+        for attempt in range(5):
+            with self.redis.pipeline() as pipe:
+                try:
+                    pipe.watch(marker)
+                    if not pipe.exists(marker):
+                        pipe.multi()
+                        pipe.xadd("mapgarage:events", {"type": "ecu_imported", "ecu_id": record["id"],
+                                  "filename": record["filename"], "read_type": record["read_type"],
+                                  "size_bytes": str(record["size_bytes"]), "created_at": record["created_at"]})
+                        pipe.set(marker, "1")
+                        pipe.execute()
+                    break
+                except WatchError:
+                    if attempt == 4:
+                        raise RedisError("Import concurrent, réessayer")
+        self.db.ecu_maps.update_one({"_id": record["id"]}, {"$set": {"redis_synced": True}})

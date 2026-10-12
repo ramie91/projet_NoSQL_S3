@@ -1,7 +1,6 @@
 import hmac
 import os
 import secrets
-import logging
 from uuid import UUID, uuid4
 from datetime import datetime, timezone
 
@@ -19,15 +18,21 @@ socketio = SocketIO(async_mode="threading", max_http_buffer_size=65536)
 def create_app(storage=None, testing=False):
     app = Flask(__name__)
     app.config.update(SECRET_KEY=os.getenv("SECRET_KEY") or secrets.token_hex(32),
-                      MAX_CONTENT_LENGTH=256 * 1024, TESTING=testing,
+                      MAX_CONTENT_LENGTH=20 * 1024 * 1024, TESTING=testing,
                       SESSION_COOKIE_HTTPONLY=True, SESSION_COOKIE_SAMESITE="Lax",
                       SESSION_COOKIE_SECURE=os.getenv("COOKIE_SECURE", "false").lower() == "true")
     app.extensions["storage"] = storage or Storage.from_env()
-    socketio.init_app(app)
+    socketio.init_app(app, message_queue=os.getenv("REDIS_URL", "redis://localhost:6379/0") if storage is None else None)
+    from .ecu import bp, register_cli
+    app.register_blueprint(bp)
+    register_cli(app)
 
     @app.before_request
     def csrf_check():
         if request.method == "POST":
+            if request.path != "/api/ecu" and (request.content_length or 0) > 256 * 1024:
+                from werkzeug.exceptions import RequestEntityTooLarge
+                raise RequestEntityTooLarge()
             expected = session.get("csrf_token", "")
             actual = request.headers.get("X-CSRF-Token", "")
             if not expected or not hmac.compare_digest(expected, actual):
@@ -124,7 +129,7 @@ def create_app(storage=None, testing=False):
 
     @app.errorhandler(413)
     def too_large(error):
-        return jsonify(error="Le fichier JSON est trop volumineux (maximum 256 Ko)."), 413
+        return jsonify(error="Requête trop volumineuse (JSON : 256 Ko ; formulaire ECU : 20 Mo)."), 413
 
     return app
 
@@ -139,6 +144,9 @@ def start_reconciler(app):
                     for carto in store.pending_cartos():
                         store.sync_carto(carto)
                         socketio.emit("carto_created", {"id": carto["id"], "name": carto["name"]})
+                    for record in store.pending_ecu():
+                        store.sync_ecu(record)
+                        socketio.emit("ecu_imported", {"id": record["id"], "filename": record["filename"]})
                 except (PyMongoError, RedisError):
                     app.logger.warning("Synchronisation différée : stockage indisponible")
                 socketio.sleep(5)
