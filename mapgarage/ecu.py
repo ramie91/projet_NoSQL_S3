@@ -33,11 +33,14 @@ def describe(stream, filename, read_type="unspecified", source_group="Upload", s
     if size < 512:
         raise ValueError("Fichier ECU trop petit (minimum 512 octets).")
     stream.seek(0)
-    return {"id": checksum.hexdigest(), "sha256": checksum.hexdigest(), "filename": filename,
+    record = {"id": checksum.hexdigest(), "sha256": checksum.hexdigest(), "filename": filename,
             "size_bytes": size, "extension": Path(filename).suffix.lower() or "[none]",
             "read_type": read_type, "source_group": source_group[:100], "source_path": source_path[:512],
             "classification_basis": "declared filename/path; not verified ECU content",
             "created_at": datetime.now(timezone.utc).isoformat(), "redis_synced": False}
+    from .vehicles import infer_vehicle
+    record.update(infer_vehicle(record))
+    return record
 
 
 def persist(stream, metadata):
@@ -60,7 +63,10 @@ def catalog():
         raise ValueError("Page invalide.")
     if not 1 <= page <= 100000:
         raise ValueError("Page invalide.")
-    return jsonify(current_app.extensions["storage"].list_ecu(query, read_type, page))
+    make, model = request.args.get("make", ""), request.args.get("model", "")
+    if len(make) > 100 or len(model) > 100 or (model and not make):
+        raise ValueError("Choisissez une marque avant le modèle.")
+    return jsonify(current_app.extensions["storage"].list_ecu(query, read_type, page, make, model))
 
 
 @bp.get("/api/ecu/stats")
@@ -116,7 +122,22 @@ def upload():
     return jsonify(id=metadata["id"], duplicate=not created), 201 if created else 200
 
 
+@bp.get("/api/ecu/vehicles")
+def vehicle_options():
+    make = request.args.get("make", "")
+    if len(make) > 100:
+        raise ValueError("Marque invalide.")
+    return jsonify(current_app.extensions["storage"].vehicle_options(make))
+
+
 def register_cli(app):
+    @app.cli.command("index-vehicles")
+    def index_vehicles():
+        """Indexer marque/modèle sans relire ni modifier les binaires."""
+        store = current_app.extensions["storage"]
+        count = store.index_vehicles()
+        click.echo(json.dumps({"indexed": count, "inference": "filename/path"}))
+
     @app.cli.command("import-ecu")
     @click.option("--manifest", "manifest_path", type=click.Path(exists=True, path_type=Path), required=True)
     @click.option("--limit", type=click.IntRange(min=1), default=None)

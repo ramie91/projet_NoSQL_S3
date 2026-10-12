@@ -43,6 +43,11 @@ def create_app(storage=None, testing=False):
         session.setdefault("csrf_token", secrets.token_hex(32))
         return render_template("index.html", csrf_token=session["csrf_token"])
 
+    @app.get("/vehicles")
+    def vehicles():
+        session.setdefault("csrf_token", secrets.token_hex(32))
+        return render_template("vehicles.html", csrf_token=session["csrf_token"])
+
     @app.get("/health")
     def health():
         state = app.extensions["storage"].health()
@@ -141,6 +146,7 @@ def start_reconciler(app):
                 try:
                     store = app.extensions["storage"]
                     store.ensure_indexes()
+                    store.index_vehicles()
                     for carto in store.pending_cartos():
                         store.sync_carto(carto)
                         socketio.emit("carto_created", {"id": carto["id"], "name": carto["name"]})

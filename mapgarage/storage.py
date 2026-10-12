@@ -27,6 +27,7 @@ class Storage:
         self.db.cartos.create_index([("redis_synced", ASCENDING)])
         self.db.ecu_maps.create_index([("redis_synced", ASCENDING)])
         self.db.ecu_maps.create_index([("read_type", ASCENDING), ("filename", ASCENDING)])
+        self.db.ecu_maps.create_index([("vehicle_make", ASCENDING), ("vehicle_model", ASCENDING)])
 
     def health(self):
         status = {"mongodb": False, "redis": False}
@@ -109,13 +110,17 @@ class Storage:
         record = self.db.ecu_maps.find_one({"_id": digest})
         return self.files.get(record["file_id"]) if record else None
 
-    def list_ecu(self, query="", read_type="", page=1):
+    def list_ecu(self, query="", read_type="", page=1, make="", model=""):
         filters = {}
         if query:
             pattern = {"$regex": re.escape(query), "$options": "i"}
             filters["$or"] = [{"filename": pattern}, {"source_group": pattern}, {"source_path": pattern}]
         if read_type:
             filters["read_type"] = read_type
+        if make:
+            filters["vehicle_make"] = make
+        if model:
+            filters["vehicle_model"] = model
         total = self.db.ecu_maps.count_documents(filters)
         records = list(self.db.ecu_maps.find(filters, {"_id": 0, "file_id": 0})
                        .sort("filename", 1).skip((page - 1) * 50).limit(50))
@@ -149,3 +154,19 @@ class Storage:
                     if attempt == 4:
                         raise RedisError("Import concurrent, réessayer")
         self.db.ecu_maps.update_one({"_id": record["id"]}, {"$set": {"redis_synced": True}})
+
+    def index_vehicles(self):
+        from .vehicles import infer_vehicle
+        count = 0
+        for record in self.db.ecu_maps.find({"vehicle_index_version": {"$ne": 1}}):
+            self.db.ecu_maps.update_one({"_id": record["_id"]}, {"$set": infer_vehicle(record)})
+            count += 1
+        return count
+
+    def vehicle_options(self, make=""):
+        field = "vehicle_model" if make else "vehicle_make"
+        match = {"vehicle_make": make} if make else {"vehicle_make": {"$exists": True}}
+        groups = self.db.ecu_maps.aggregate([
+            {"$match": match}, {"$group": {"_id": "$" + field, "count": {"$sum": 1}}}, {"$sort": {"_id": 1}}
+        ])
+        return [{"name": item["_id"], "count": item["count"]} for item in groups if item["_id"]]

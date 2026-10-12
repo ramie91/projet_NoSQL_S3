@@ -9,7 +9,7 @@
   <script defer src="{{ url_for('static', filename='app.js') }}"></script>
 </head>
 <body>
-  <header><a class="brand" href="/">M<span class="brand-icon">↗</span> <strong>MAP<span>GARAGE</span></strong></a><span class="header-note">ATELIER DE CARTOGRAPHIES</span><span id="connection" class="connection">Connexion…</span></header>
+  <header><a class="brand" href="/">M<span class="brand-icon">↗</span> <strong>MAP<span>GARAGE</span></strong></a><nav class="site-nav"><a href="/" class="active" aria-current="page">Atelier</a><a href="/vehicles">Marques & modèles</a></nav><span id="connection" class="connection">Connexion…</span></header>
   <main>
     <section class="intro"><div><p class="eyebrow">VOTRE GARAGE, CONNECTÉ.</p><h1>Chaque courbe<br>raconte une version.</h1><p class="muted">Archivez vos lectures ECU, comparez vos courbes de référence<br class="desktop"> et échangez en temps réel avec votre équipe.</p></div><div class="intro-badge"><span class="badge-number">01 /</span><span>MONGODB + REDIS<br>FLASK + SOCKET.IO</span></div></section>
     <div class="stats"><div><span id="carto-count">0</span> cartographies</div><div><span id="car-count">0</span> véhicules</div><div><span class="dot"></span> collaboration en direct</div><div class="demo-label">Données de démonstration disponibles</div></div>
