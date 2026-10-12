@@ -127,7 +127,13 @@ setInterval(()=>refresh().catch(()=>{}),15000);
 
 const ecuState={page:1, request:0};
 const readLabels={full_bdm:"Full BDM indiqué",bdm:"BDM indiqué",obd:"OBD indiqué",unspecified:"Non précisé"};
-const formatBytes=bytes=>bytes>=1e9?`${(bytes/1e9).toFixed(2)} Go`:`${(bytes/1e6).toFixed(2)} Mo`;
+const formatBytes=bytes=>{
+  const format=value=>new Intl.NumberFormat("fr-FR",{maximumFractionDigits:2}).format(value);
+  if(bytes>=1e8)return `${format(bytes/1e9)} Go`;
+  if(bytes>=1e6)return `${format(bytes/1e6)} Mo`;
+  if(bytes>=1000)return `${format(bytes/1000)} Ko`;
+  return `${bytes} octets`;
+};
 async function loadEcu() {
   const requestId=++ecuState.request;
   const params=new URLSearchParams({q:$("#ecu-search").value,read_type:$("#ecu-type").value,page:ecuState.page});

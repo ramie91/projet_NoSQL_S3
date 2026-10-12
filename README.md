@@ -1,68 +1,236 @@
 # MapGarage
 
-Projet NoSQL : gestion de cartographies ECU avec Python, Flask et Socket.IO.
+Application NoSQL pour archiver des lectures ECU, consulter leurs métadonnées et comparer des courbes moteur de référence.
 
-## Milestone 1 — Docker
+**Python 3.13 · Flask · Flask-SocketIO · MongoDB/GridFS · Redis Streams**
 
-Trois conteneurs : serveur Python, MongoDB 8.0 et Redis 7.4. Les deux bases disposent de volumes persistants. Redis utilise AOF. Les ports des bases restent internes au réseau Compose.
+## Lancement
+
+Prérequis : Docker Engine / Docker Desktop démarré et Docker Compose.
 
 ```sh
+git clone <URL_DU_DEPOT>
+cd <DOSSIER_DU_DEPOT>
 docker compose up --build -d
 ```
 
-Ouvrir http://localhost:8000. À cette étape, le serveur affiche une page de contrôle de l’infrastructure. Le serveur Flask est ajouté au milestone suivant.
+Ouvrir **http://localhost:8000**. Les trois conteneurs sont nommés `mapgarage-app-1`, `mapgarage-mongodb-1` et `mapgarage-redis-1`. Le nom du projet Compose est fixé à `mapgarage`.
 
 ```sh
-docker compose exec mongodb mongosh mapgarage
-docker compose exec redis redis-cli
+docker compose ps
+docker compose logs -f app
 ```
 
-`docker compose down` conserve les volumes. `docker compose down -v` les détruit.
+Sans échantillon local, le catalogue démarre vide. Le formulaire « Ajouter une lecture ECU » permet d'enregistrer un fichier et son type de lecture. Le bouton « Ajouter les deux cartos de démo » crée deux courbes fictives pour tester la comparaison et les commentaires.
 
-Les données ECU locales dans `data/` sont exclues de Git et du build Docker.
+## Fonctionnalités
 
-## Milestone 2 — Serveur Flask et double persistance
+- Catalogue de fichiers ECU et d'archives, recherche paginée par nom ou provenance, filtres Full BDM / BDM / OBD / non précisé.
+- Détails : taille, SHA-256, provenance, date, état de synchronisation Redis et en-tête binaire.
+- Ajout de fichiers via un formulaire (512 octets à 16 Mo), téléchargement du contenu original et déduplication par SHA-256.
+- Ajout de courbes JSON, comparaison puissance / couple entre deux versions de la même voiture, commentaires persistants et temps réel.
+- Reprise des événements Redis en attente après une panne et récupération des commentaires lors d'une reconnexion.
 
-Le serveur statique est remplacé par Flask avec Gunicorn (un worker, seize threads), Flask-SocketIO et ses API. Les cartographies sont stockées dans MongoDB et leurs événements dans Redis Streams. Les commentaires sont sauvegardés dans Redis avant leur diffusion dans une room Socket.IO.
+Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives restent intactes. Le projet ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
 
-En cas de panne Redis, la création retourne HTTP 202 et conserve la cartographie en attente dans MongoDB. Un worker réessaie toutes les cinq secondes et déduplique les événements.
+## Architecture et persistance
 
-API : `GET /health`, `GET /api/cartos`, `POST /api/cartos`, `GET/POST /api/cartos/<UUID>/comments`. Les POST nécessitent le jeton CSRF créé par la page d’accueil.
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\.venv\Scripts\python.exe -m pytest -q
+```text
+Navigateur : HTML/CSS/JavaScript + client Socket.IO local
+                         │ HTTP + Socket.IO
+                         ▼
+            Flask / Flask-SocketIO / Gunicorn
+                    │                │
+                    ▼                ▼
+           MongoDB + GridFS      Redis Streams + AOF
+          fichiers / métadonnées  événements / commentaires
 ```
 
-Les tests utilisent mongomock et fakeredis. Le build des conteneurs doit encore être vérifié avec un moteur Docker accessible.
+`compose.yaml` orchestre trois conteneurs, avec deux volumes persistants. Les ports des bases ne sont pas publiés. L'application est liée à `127.0.0.1:8000` par défaut.
 
-## Milestone 3 — Interface de l’atelier
+| Stockage | Données |
+| --- | --- |
+| MongoDB `mapgarage.ecu_maps` | Métadonnées, SHA-256 et état de synchronisation des fichiers ECU |
+| MongoDB `ecu_blobs.files` / `ecu_blobs.chunks` | Contenus binaires GridFS |
+| MongoDB `mapgarage.cartos` | Voiture, version et points de courbes JSON |
+| Redis `mapgarage:events` | Événements `ecu_imported`, `carto_created`, `comment_added` |
+| Redis `mapgarage:comments:<UUID>` | Commentaires des courbes |
+| Redis `mapgarage:ecu:<SHA256>:imported` | Marqueur de déduplication de l'événement ECU |
 
-Formulaire avec validation, import de courbes JSON, garage filtrable, comparaison de deux versions de la même voiture, graphiques SVG de puissance / couple et commentaires en temps réel. Le bouton de démonstration crée deux courbes fictives ; elles sont clairement identifiées comme telles. Les fichiers binaires ECU auront leur propre catalogue au milestone suivant : leurs courbes ne peuvent pas être déduites de leur seul nom.
+Chaque formulaire enregistre des données dans les deux systèmes : contenu et métadonnées dans MongoDB, événement dans Redis. Le serveur retourne HTTP 201 pour une création complète, HTTP 200 pour un fichier déjà présent et HTTP 202 si MongoDB a conservé les données mais que l'événement Redis est en attente. Un worker réessaie toutes les cinq secondes. Événement et marqueur sont écrits atomiquement dans Redis avec WATCH/MULTI.
 
-Le client Socket.IO est fourni localement, avec sa licence, sans CDN nécessaire à l’exécution.
-## Milestone 4 — Fichiers ECU réels
+C'est une synchronisation éventuelle, pas une transaction distribuée entre les bases. Un fichier GridFS et ses métadonnées sont également deux écritures distinctes : le code nettoie le blob en cas d'échec des métadonnées ou de concurrence ; un arrêt brutal entre ces étapes peut laisser un blob orphelin. La déduplication de nouvelles tentatives est basée sur le SHA-256.
 
-Le catalogue affiche les fichiers binaires et les archives, leurs tailles, leur SHA-256, leur provenance, leur état Redis et un aperçu hexadécimal de leur en-tête. Recherche paginée, filtres de lecture et téléchargement depuis MongoDB/GridFS. Un formulaire permet d'ajouter un fichier de 512 octets à 16 Mo : contenu dans GridFS, métadonnées dans `ecu_maps`, événement `ecu_imported` dans Redis.
+Redis utilise `appendonly yes`, `appendfsync everysec` et un volume. Un redémarrage normal conserve les données ; une panne brutale de l'hôte peut perdre environ une seconde d'écritures Redis avec cette politique. Les volumes ne remplacent pas les sauvegardes.
 
-L'échantillon local se trouve dans `data/ecu-sample/` : 3 002 fichiers, 999 999 628 octets, provenant de 63 groupes de dossiers. Les indications des noms donnent 69 Full BDM, 33 BDM et 8 OBD ; les 2 892 autres restent non précisés. Les 312 archives sont conservées intactes. Les types sont des indications et non une validation du contenu ECU.
+## Échantillon ECU local de 1 Go
 
-Les fichiers et leur manifeste sont ignorés par Git et exclus du contexte Docker. Le conteneur reçoit l'échantillon via un montage en lecture seule.
+Un échantillon a été préparé depuis la bibliothèque fournie par l'équipe : **3 002 fichiers, 999 999 628 octets**, 63 groupes de dossiers et 312 archives. Les noms indiquent 69 Full BDM, 33 BDM et 8 OBD. Les 2 892 autres fichiers restent « non précisé ».
 
-Pour recréer un échantillon depuis une bibliothèque disponible localement :
+Chemin local : `data/ecu-sample/`. Le manifeste y contient taille, type indiqué, provenance et SHA-256 de chaque fichier. Le résumé de la sélection est versionné dans `docs/ecu-sample-summary.json`.
+
+**Les fichiers et le manifeste local sont exclus de Git et du contexte de build Docker.** L'échantillon est monté en lecture seule dans `/data/ecu`. Un clone GitHub ne télécharge donc pas ce gigaoctet. Pour le serveur, copier l'échantillon séparément dans le même dossier, ou utiliser le formulaire pour charger des fichiers.
+
+Pour préparer un nouvel échantillon sur une machine disposant de la bibliothèque :
 
 ```powershell
 python scripts/prepare_ecu_sample.py --source "D:\3.ECU maps\ECU maps" --destination "data/ecu-sample" --target-bytes 1000000000
 ```
 
-La destination doit être vide. Les fichiers sources ne sont pas modifiés. La sélection est déterministe, mélange dossiers et formats, priorise les lectures explicitement BDM/OBD et élimine les doublons SHA-256.
+La destination doit être vide. La sélection utilise une graine fixe, priorise les indications BDM/OBD, alterne dossiers et formats, exclut les fichiers annexes connus et élimine les contenus dupliqués. Chaque copie est vérifiée par SHA-256. Les fichiers sources ne sont pas modifiés.
 
-Pour importer l'échantillon dans les bases :
+Importer les fichiers dans les bases :
 
 ```sh
 docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/manifest.json
 ```
 
-L'import vérifie chaque SHA-256 et taille avant enregistrement. Il peut être relancé sans dupliquer les fichiers ou leurs événements. Un import complet ne nécessite pas de republier l'image Docker.
+Le SHA-256 et la taille sont vérifiés avant chaque écriture. Une relance ne duplique ni les contenus ni les événements. Pour un contrôle rapide :
 
-API supplémentaires : `GET /api/ecu`, `GET /api/ecu/stats`, `GET /api/ecu/<SHA256>`, `GET /api/ecu/<SHA256>/download`, `POST /api/ecu` (multipart avec le jeton CSRF).
+```sh
+docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/manifest.json --limit 10
+```
+
+## Constater la persistance dans deux terminaux
+
+### Terminal MongoDB
+
+```sh
+docker compose exec mongodb mongosh mapgarage
+```
+
+Puis :
+
+```javascript
+db.ecu_maps.countDocuments({})
+db.ecu_maps.findOne({}, { _id: 0, file_id: 0 })
+db.ecu_blobs.files.countDocuments({})
+db.cartos.find({}, { _id: 0, id: 1, name: 1, redis_synced: 1 })
+```
+
+### Terminal Redis
+
+```sh
+docker compose exec redis redis-cli
+```
+
+Puis :
+
+```text
+XLEN mapgarage:events
+XREVRANGE mapgarage:events + - COUNT 5
+XRANGE mapgarage:comments:REMPLACER_PAR_UUID - +
+CONFIG GET appendonly
+CONFIG GET appendfsync
+```
+
+### Redémarrage
+
+```sh
+docker compose down
+docker compose up -d --wait
+```
+
+Retrouver les fichiers, les cartographies et les commentaires. **`docker compose down -v` supprime les volumes et leurs données.**
+
+### Panne Redis
+
+```sh
+docker compose stop redis
+```
+
+Ajouter une courbe ou un fichier depuis le formulaire : l'enregistrement reste en attente après l'écriture MongoDB. Puis :
+
+```sh
+docker compose start redis
+```
+
+Le worker termine la synchronisation et l'interface actualise l'état. `/health` retourne 503 tant que l'une des bases est indisponible.
+
+## Temps réel
+
+Ouvrir la même courbe dans deux fenêtres. Un commentaire envoyé depuis l'une apparaît dans l'autre. Chaque connexion rejoint une room Socket.IO par UUID. Les commentaires sont sauvegardés avant leur diffusion. La reconnexion recharge les commentaires manqués.
+
+Les notifications de création de courbes et d'import ECU sont globales. Redis sert aussi de bus Socket.IO entre le serveur Gunicorn et la commande CLI d'import. Un rafraîchissement toutes les quinze secondes récupère les états de synchronisation et les notifications éventuellement manquées.
+
+Le client Socket.IO est fourni dans le dépôt avec sa licence ; les graphiques sont des SVG générés localement, sans CDN requis à l'exécution.
+
+## Tests
+
+Windows PowerShell :
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Linux :
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/python -m pytest -q
+```
+
+Les tests avec mongomock/fakeredis couvrent les doubles écritures, les rooms Socket.IO, la validation, le CSRF, GridFS, les téléchargements, la reprise Redis, la déduplication et la sécurité des chemins du manifeste.
+
+Vérification HTTP de vrais conteneurs avec l'échantillon importé :
+
+```sh
+docker compose exec -T app python scripts/check_stack.py --manifest /data/ecu/manifest.json
+```
+
+Cette commande vérifie les bases, recharge un fichier déjà importé sans doublon, contrôle son téléchargement par SHA-256 et compare le total du catalogue au manifeste. Sans `--manifest`, elle utilise une petite fixture binaire de test identifiée comme telle.
+
+GitHub Actions exécute les tests, valide le Compose, construit les images et lance cette vérification HTTP sur des conteneurs réels.
+
+## Déploiement sur un VPS Linux
+
+1. Installer Docker et son plugin Compose sur le VPS, puis cloner le dépôt.
+2. Copier `.env.example` vers `.env`.
+3. Générer une clé avec `python3 -c "import secrets; print(secrets.token_hex(32))"` et la renseigner dans `SECRET_KEY`.
+4. Pour une démonstration par IP, mettre `APP_BIND=0.0.0.0`, lancer `docker compose up --build -d` et ouvrir le port TCP 8000 dans le pare-feu du VPS et de l'hébergeur. Adresse : `http://IP_DU_SERVEUR:8000`.
+5. Pour un domaine HTTPS, garder `APP_BIND=127.0.0.1`, utiliser un reverse proxy sur l'hôte et mettre `COOKIE_SECURE=true`. Exemple Caddyfile :
+
+```text
+cartos.votre-domaine.fr {
+    reverse_proxy 127.0.0.1:8000
+}
+```
+
+Pointer le DNS vers le VPS et ouvrir les ports 80/443. Le proxy doit prendre en charge les WebSockets. Gunicorn utilise un worker et seize threads : ne pas augmenter le nombre de workers sans adapter la coordination Socket.IO.
+
+Cette version est collaborative et publique, sans comptes utilisateurs ni limitation de débit. Pour une exposition durable, ajouter ces contrôles ou protéger l'accès via le reverse proxy. Les POST utilisent un jeton CSRF ; les textes sont rendus avec `textContent` et les tailles de requêtes sont limitées. Les fichiers sont servis en pièces jointes, jamais exécutés ou extraits.
+
+Le déploiement effectif nécessite les accès du serveur de l'équipe. Aucun VPS n'a été provisionné par le projet.
+
+## Historique des milestones
+
+1. `eb1e4eb` — Infrastructure Docker, MongoDB, Redis et volumes.
+2. `c54f6b3` — API Flask, Socket.IO et double persistance.
+3. `601a746` — Interface, courbes comparatives et commentaires.
+4. `b464587` — Catalogue ECU, GridFS, import et échantillonnage.
+5. Vérification de la pile réelle, CI et documentation de déploiement.
+
+Afficher l'historique : `git log --oneline --reverse`.
+
+## Publication GitHub
+
+Après création du dépôt distant :
+
+```sh
+git remote add origin <URL_DU_DEPOT>
+git push -u origin main
+```
+
+Si un remote existe déjà, utiliser celui-ci. Ne pas publier `.env` ou les fichiers ECU locaux par inadvertance.
+
+Dépôt finalisé le **13 novembre** ; soutenance le **19 novembre**. La démonstration peut montrer le catalogue réel, l'ajout d'un fichier, les deux terminaux de stockage, un redémarrage et les commentaires en direct.
+
+## Documentation technique
+
+- [Déploiement Flask-SocketIO](https://flask-socketio.readthedocs.io/en/latest/deployment.html)
+- [GridFS avec PyMongo](https://www.mongodb.com/docs/languages/python/pymongo-driver/current/crud/gridfs/)
+- [Redis Streams](https://redis.io/docs/latest/develop/use-cases/streaming/)
+- [Persistance Redis](https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/)
