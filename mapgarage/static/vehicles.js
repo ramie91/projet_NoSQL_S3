@@ -17,7 +17,7 @@ async function loadFiles(){
  $("#vehicle-notice").hidden=true;$("#vehicle-title").textContent=[make,model].filter(Boolean).join(" · ")||"Toutes les lectures";$("#vehicle-total").textContent=`${data.total.toLocaleString("fr-FR")} fichier(s)`;
  const list=$("#vehicle-list");list.replaceChildren();
  for(const record of data.items){const row=element("tr"),name=element("td",record.filename),origin=element("small",record.source_path||record.source_group);name.append(origin);
- const action=element("td"),download=element("a","Télécharger ↗");download.href=`/api/ecu/${record.id}/download`;download.className="table-link";action.append(download);
+ const action=element("td"),download=element("a","Télécharger ↗");download.href=`/api/ecu/${record.id}/download`;download.className="table-link";const view=element("a","Ouvrir les courbes");view.href=`/ecu/${record.id}`;view.className="table-link";action.append(view,element("br"),download);
  row.append(name,element("td",`${record.vehicle_make||"Marque non identifiée"} / ${record.vehicle_model||"Modèle non identifié"}`),element("td",labels[record.read_type]),element("td",size(record.size_bytes)),action);list.append(row);}
  if(!list.children.length){const row=element("tr"),cell=element("td","Aucune lecture pour ces filtres.");cell.colSpan=5;row.append(cell);list.append(row);}
  $("#vehicle-page").textContent=`Page ${page} / ${Math.max(1,Math.ceil(data.total/50))}`;$("#vehicle-prev").disabled=page===1;$("#vehicle-next").disabled=page*50>=data.total;

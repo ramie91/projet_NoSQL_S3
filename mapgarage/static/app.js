@@ -155,7 +155,7 @@ async function showEcu(id) {
   const data=await api(`/api/ecu/${id}`);$("#ecu-detail-name").textContent=data.filename;
   const metadata=$("#ecu-metadata");metadata.replaceChildren();
   for(const [label,value] of [["Lecture",readLabels[data.read_type]],["Provenance",data.source_path||data.source_group],["Taille",`${data.size_bytes.toLocaleString("fr-FR")} octets`],["SHA-256",data.sha256],["Import",new Date(data.created_at).toLocaleString("fr-FR")]]) metadata.append(el("dt",label),el("dd",value));
-  $("#ecu-header").textContent=data.header_hex;$("#ecu-download").href=`/api/ecu/${id}/download`;$("#ecu-detail").hidden=false;
+  $("#ecu-header").textContent=data.header_hex;$("#ecu-download").href=`/api/ecu/${id}/download`;$("#ecu-inspect").href=`/ecu/${id}`;$("#ecu-detail").hidden=false;
 }
 $("#ecu-close").addEventListener("click",()=>$("#ecu-detail").hidden=true);
 $("#ecu-search-form").addEventListener("submit",event=>{event.preventDefault();ecuState.page=1;loadEcu().catch(error=>notice(error.message,true));});

@@ -25,6 +25,8 @@ def create_app(storage=None, testing=False):
     socketio.init_app(app, message_queue=os.getenv("REDIS_URL", "redis://localhost:6379/0") if storage is None else None)
     from .ecu import bp, register_cli
     app.register_blueprint(bp)
+    from .inspector import bp as inspector_bp
+    app.register_blueprint(inspector_bp)
     register_cli(app)
 
     @app.before_request
