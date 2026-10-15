@@ -1,0 +1,11 @@
+{
+  "name": "mapgarage",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"mapgarage/static/*.{js,css}\" \"mapgarage/templates/*.html\"",
+    "format:check": "prettier --check \"mapgarage/static/*.{js,css}\" \"mapgarage/templates/*.html\""
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

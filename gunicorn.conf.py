@@ -10,4 +10,5 @@ errorlog = "-"
 def post_worker_init(worker):
     from app import app
     from mapgarage import start_reconciler
+
     start_reconciler(app)

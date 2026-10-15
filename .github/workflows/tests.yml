@@ -9,6 +9,14 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements-dev.txt
+      - run: python -m ruff check .
+      - run: python -m ruff format --check .
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run format:check
       - run: python -m pytest -q
       - run: docker compose config --quiet
       - run: docker compose up --build --wait --wait-timeout 180
