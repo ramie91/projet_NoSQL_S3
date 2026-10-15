@@ -1,32 +1,51 @@
-# Vérification de MapGarage — 12 octobre 2026
+# Vérification de MapGarage — 15 octobre 2026
 
-## Résultats
+## Contrôles de la codebase
 
-- 16 tests Python réussis : API, validation, CSRF, commentaires / rooms Socket.IO, GridFS, filtres, téléchargements, import, déduplication, reprise Redis et échantillonnage.
-- Syntaxe JavaScript et compilation Python vérifiées.
-- Configuration Compose valide et image construite avec succès.
-- Trois conteneurs réellement démarrés et healthy : application Flask/Gunicorn, MongoDB 8.0 et Redis 7.4.
-- Échantillon réel importé : 3 002 fichiers, 999 999 628 octets, tous synchronisés avec Redis.
-- Relance de l'import sur 10 fichiers : 0 création, 10 doublons reconnus, 0 événement en attente.
-- Vérification HTTP avec l'échantillon : ajout répété sans doublon, téléchargement identique par SHA-256, nombre de fichiers et total des octets conformes au manifeste.
-- Après redémarrage des trois conteneurs : mêmes 3 002 fichiers et 999 999 628 octets ; historique Redis conservé.
-- Dans deux fenêtres de navigateur connectées aux vrais conteneurs : un commentaire apparaît immédiatement dans la deuxième fenêtre.
-- Catalogue et filtres OBD vérifiés dans le navigateur ; captures d'aperçu enregistrées séparément du dépôt.
+- **95 tests réussis** dans un conteneur Python 3.13 avec libarchive, mongomock et fakeredis.
+- Ruff : imports, erreurs courantes et formatage Python conformes.
+- Prettier : JavaScript, CSS et templates HTML conformes ; bibliothèque Socket.IO tierce exclue.
+- Syntaxe des quatre scripts JavaScript et `git diff --check` vérifiés.
+- Instantanés des milestones vérifiés indépendamment : 42, 67 puis 95 tests. Les 243 blobs ECU versionnés ont été relus depuis Git et validés par SHA-256 ; l'export Git de fichiers A2L, HEX et BIN conserve également leurs octets.
+- Commandes CLI séparées des routes HTTP ; validation des commentaires centralisée ; publication Redis dédupliquée partagée entre courbes et fichiers ECU.
+- Utilitaires communs de préparation : chemins portables, décodage des noms d'archives, SHA-256, limites d'extrait et remplacement atomique des manifestes.
 
-## Limites
+Les tests couvrent les API, le CSRF, les commentaires et rooms Socket.IO, GridFS, les filtres, la déduplication, la reprise Redis et les imports. Ils couvrent également les chemins d'archives dangereux, noms OEM, plafonds de décompression, nettoyage borné, identification ECU et cohérence physique des simulations.
 
-Les tests unitaires utilisent mongomock et fakeredis. Les vérifications Docker et HTTP listées ci-dessus utilisent les vraies bases locales. La reprise après panne Redis est couverte par les tests unitaires ; une panne brutale de l'hôte n'a pas été simulée.
+## Extrait et identification ECU
 
-La CI GitHub Actions est configurée, mais ne peut être exécutée sur GitHub avant publication du dépôt. Le serveur public n'a pas été provisionné ou déployé : cette étape nécessite le VPS et ses accès.
+- Catalogue local : **243 fichiers, 999 999 641 octets**, issus de 35 groupes de provenance.
+- Formats : 39 binaires accessibles au visualiseur, 96 définitions/descriptions, 49 firmwares texte et 59 projets propriétaires.
+- Identification : 183 familles proposées, dont 108 par nom/chemin et 75 avec indices dans le contenu ; 47 inconnus et 13 cas contradictoires. 101 fichiers contiennent au moins une référence relevée.
+- 22 fichiers permettent une simulation automatique selon une puissance nominale déclarée et des hypothèses génériques. Les calculs puissance/couple respectent la relation physique sur chaque point ; aucune performance n'est présentée comme mesurée ou décodée du firmware.
+- Les références constructeur Golf VII GTI restent des candidates de version, sans correspondance HW/SW validée. Les paramètres incohérents et références hors véhicule sont rejetés.
+- Les 38 archives originales sont conservées. Les fichiers décompressés hors extrait ont été supprimés après vérification SHA-256 des données retenues : 34 976 911 254 octets libérés.
+- `prepare-ecu` réutilise l'extrait existant ; une nouvelle préparation extrait uniquement la sélection plafonnée. L'ancien inventaire complet est conservé dans `source-inventory.json` à titre historique, avec des chemins qui ne sont plus tous présents.
 
-Les types BDM/OBD sont indiqués par les noms de fichiers ou déclarés à l'ajout. Aucun décodage de tables ECU ni extraction automatique de courbes moteur n'est effectué.
+## Vérifications avec les bases réelles
 
+Les contrôles Docker/HTTP utilisent MongoDB et Redis locaux, en complément des tests avec bases simulées :
 
-## Navigation véhicules et visualiseur binaire
+```sh
+docker compose config --quiet
+docker compose up --build -d --wait
+docker compose exec -T app python scripts/check_stack.py --manifest /data/ecu/sample-manifest.json
+docker compose exec -T app python scripts/check_inspector.py --manifest /data/ecu/sample-manifest.json
+docker compose exec -T app flask --app app identify-ecu
+```
 
-- Total actualisé : 37 tests réussis. Cas supplémentaires : normalisation des marques, priorité aux dossiers pour les modèles, migration idempotente, filtres dépendants, formats numériques, endianness, signe, facteur/décalage, bornes, valeurs float non finies et sélection de membres ZIP.
-- Classement initial : 2 907 fichiers avec marque reconnue, 2 076 avec modèle reconnu. Le reste est explicitement non identifié.
-- Navigateur : Volkswagen puis Golf ; 147 fichiers filtrés. Ouverture d'un fichier réel, passage de la zone 0x0 à 0x200, affichage d'une table de 256 valeurs et d'une surface 3D.
-- Docker : visualiseur vérifié sur un binaire Alfa/156, un ZIP Audi Q7 et un RAR Dodge Journey. Chaque zone contient 256 valeurs. Les lectures du binaire et du ZIP correspondent à un décodage indépendant.
-- Certains fichiers portant une extension .ori sont en réalité des ZIP ; un test et le contrôle sur les données réelles vérifient la détection par signature.
-- Les binaires stockés ne sont pas modifiés. Les vues restent des interprétations manuelles et ne garantissent pas l'identification d'une table ECU.
+Ces contrôles vérifient l'état des bases, les totaux du manifeste, un ajout répété sans doublon, le SHA-256 du téléchargement, les filtres Volkswagen/Golf et le décodage indépendant de 256 valeurs binaires. Les formats d'archives absents de l'extrait sont signalés comme ignorés. Les trois services ont été reconstruits ou redémarrés et sont healthy après le nettoyage.
+
+Les vérifications précédentes ont également confirmé la conservation des données après redémarrage, les téléchargements des quatre catégories d'actifs, et une simulation HTTP avec une session CSRF neuve.
+
+## Limites et rapports
+
+La recette visuelle des nouvelles pages n'a pas été automatisée : aucun navigateur CUA n'est connecté. Les pages HTML, API et calculs ont été vérifiés. Une panne brutale de l'hôte n'a pas été simulée. La CI GitHub Actions est configurée ; son exécution distante et le déploiement VPS restent distincts des vérifications locales.
+
+- [Synthèse du lot](ecu-sample-summary.json)
+- [Synthèse d'identification](ecu-identification-summary.json)
+- [Méthode ECU et limites des courbes](ECU_IDENTIFICATION.md)
+- [Milestones et chronologie Git](MILESTONES.md)
+- Rapport détaillé local : `data/ecu-sample/ecu-analysis-report.json`.
+
+Les 243 cartographies de l'extrait, leurs manifestes et rapports sont versionnés dans Git. `.gitattributes` conserve les fichiers ECU octet pour octet et impose des fins de ligne LF aux sources. Le `.gitignore` exclut les archives sources `.7z`. Les données, caches et dépendances de développement sont exclus du contexte de build Docker.

@@ -9,7 +9,7 @@ Application NoSQL pour archiver des lectures ECU, consulter leurs métadonnées 
 Prérequis : Docker Engine / Docker Desktop démarré et Docker Compose.
 
 ```sh
-git clone <URL_DU_DEPOT>
+git clone -c core.longpaths=true <URL_DU_DEPOT>
 cd <DOSSIER_DU_DEPOT>
 docker compose up --build -d
 ```
@@ -21,7 +21,42 @@ docker compose ps
 docker compose logs -f app
 ```
 
-Sans échantillon local, le catalogue démarre vide. Le formulaire « Ajouter une lecture ECU » permet d'enregistrer un fichier et son type de lecture. Le bouton « Ajouter les deux cartos de démo » crée deux courbes fictives pour tester la comparaison et les commentaires.
+Le clone active les chemins longs pour les noms de cartographies sous Windows. Sur un clone existant, utiliser `git config core.longpaths true` avant de récupérer l'extrait. Les sources utilisent des fins de ligne LF ; les fichiers ECU sont conservés octet pour octet par `.gitattributes`.
+
+Sans import de l'échantillon, le catalogue démarre vide. Le formulaire « Ajouter une lecture ECU » permet d'enregistrer un fichier et son type de lecture. Le bouton « Ajouter les deux cartos de démo » crée deux courbes fictives pour tester la comparaison et les commentaires.
+
+## Lancement avec Podman
+
+Le fichier autonome [compose.podman.yaml](compose.podman.yaml) lance l'application, MongoDB et Redis, avec leurs volumes persistants. Il utilise des images qualifiées, un montage partagé `:z` pour SELinux et `keep-id:uid=1000,gid=1000` pour que l'application et la préparation accèdent aux fichiers de l'utilisateur en mode sans privilèges. Le Dockerfile fixe l'utilisateur `garage` à cet UID/GID. Voir la [documentation des volumes et espaces utilisateur Podman](https://docs.podman.io/en/stable/markdown/podman-run.1.html).
+
+Prérequis : Podman démarré et un fournisseur Compose installé. Dans Podman Desktop : **Settings → Resources → Compose → Setup** ([documentation officielle](https://podman-desktop.io/docs/compose/setting-up-compose)). Sur Windows/macOS, démarrer aussi la machine Podman ; si aucune machine n'existe encore, la créer avec `podman machine init`, puis lancer `podman machine start`.
+
+Depuis la racine du projet :
+
+```sh
+podman compose -f compose.podman.yaml config
+podman compose -f compose.podman.yaml up --build -d
+podman compose -f compose.podman.yaml ps
+podman compose -f compose.podman.yaml logs -f app
+```
+
+Ouvrir **http://localhost:8000**. Les variables de `.env.example` restent utilisables dans `.env`. Pour faire tourner Docker et Podman simultanément, attribuer un autre `APP_PORT` à l'une des piles. Les volumes MongoDB et Redis sont propres à chaque moteur ; le catalogue Podman se remplit avec l'import ci-dessous.
+
+Préparer l'extrait plafonné à 1 Go puis l'importer :
+
+```sh
+podman compose -f compose.podman.yaml --profile tools run --rm prepare-ecu
+podman compose -f compose.podman.yaml exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json
+podman compose -f compose.podman.yaml exec -T app flask --app app identify-ecu
+```
+
+La préparation réutilise immédiatement un extrait déjà présent. L'application monte les données en lecture seule ; le service ponctuel de préparation peut y écrire. Pour arrêter la pile en conservant les données :
+
+```sh
+podman compose -f compose.podman.yaml down
+```
+
+La syntaxe du fichier est contrôlée en CI avec le validateur Compose. Le démarrage sous Podman n'a pas été testé sur cette machine, où seul Docker est installé.
 
 ## Fonctionnalités
 
@@ -30,8 +65,11 @@ Sans échantillon local, le catalogue démarre vide. Le formulaire « Ajouter un
 - Ajout de fichiers via un formulaire (512 octets à 16 Mo), téléchargement du contenu original et déduplication par SHA-256.
 - Ajout de courbes JSON, comparaison puissance / couple entre deux versions de la même voiture, commentaires persistants et temps réel.
 - Reprise des événements Redis en attente après une panne et récupération des commentaires lors d'une reconnexion.
+- Fiche « ID ECU & courbes théoriques » : indices de famille, HW/SW, références et emplacements ; simulations avec source et hypothèses visibles, export JSON lié au SHA-256.
 
-Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives stockées restent intactes ; le visualiseur peut lire en mémoire un fichier contenu dans un ZIP ou RAR. Le visualiseur lit les zones binaires en 2D/3D avec des paramètres manuels ; il ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
+L'identification et les modèles de courbes sont décrits dans [docs/ECU_IDENTIFICATION.md](docs/ECU_IDENTIFICATION.md). Une puissance indiquée dans un nom ne suffit pas à retrouver la courbe réelle : les estimations automatiques restent explicitement génériques et non mesurées.
+
+Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives d'origine sont conservées sur disque ; le visualiseur peut aussi lire en mémoire un fichier contenu dans un ZIP, RAR ou 7z de 16 Mio maximum. Le visualiseur lit les zones binaires en 2D/3D avec des paramètres manuels ; il ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
 
 ## Architecture et persistance
 
@@ -63,33 +101,51 @@ C'est une synchronisation éventuelle, pas une transaction distribuée entre les
 
 Redis utilise `appendonly yes`, `appendfsync everysec` et un volume. Un redémarrage normal conserve les données ; une panne brutale de l'hôte peut perdre environ une seconde d'écritures Redis avec cette politique. Les volumes ne remplacent pas les sauvegardes.
 
-## Échantillon ECU local de 1 Go
+## Préparer les archives ECU locales
 
-Un échantillon a été préparé depuis la bibliothèque fournie par l'équipe : **3 002 fichiers, 999 999 628 octets**, 63 groupes de dossiers et 312 archives. Les noms indiquent 69 Full BDM, 33 BDM et 8 OBD. Les 2 892 autres fichiers restent « non précisé ».
-
-Chemin local : `data/ecu-sample/`. Le manifeste y contient taille, type indiqué, provenance et SHA-256 de chaque fichier. Le résumé de la sélection est versionné dans `docs/ecu-sample-summary.json`.
-
-**Les fichiers et le manifeste local sont exclus de Git et du contexte de build Docker.** L'échantillon est monté en lecture seule dans `/data/ecu`. Un clone GitHub ne télécharge donc pas ce gigaoctet. Pour le serveur, copier l'échantillon séparément dans le même dossier, ou utiliser le formulaire pour charger des fichiers.
-
-Pour préparer un nouvel échantillon sur une machine disposant de la bibliothèque :
-
-```powershell
-python scripts/prepare_ecu_sample.py --source "D:\3.ECU maps\ECU maps" --destination "data/ecu-sample" --target-bytes 1000000000
-```
-
-La destination doit être vide. La sélection utilise une graine fixe, priorise les indications BDM/OBD, alterne dossiers et formats, exclut les fichiers annexes connus et élimine les contenus dupliqués. Chaque copie est vérifiée par SHA-256. Les fichiers sources ne sont pas modifiés.
-
-Importer les fichiers dans les bases :
+Déposer les archives `.7z` dans `data/ecu-sample/`. Le lot fourni contient 38 archives, avec 3 710 fichiers et environ 25,9 Go avant décompression des archives imbriquées. Pour la démo, **seul un extrait de 243 fichiers, 999 999 641 octets, issu de 35 groupes de marques est importé**. Le bilan est dans `docs/ecu-sample-summary.json` et l'analyse générale dans [docs/ANALYSE.md](docs/ANALYSE.md).
 
 ```sh
-docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/manifest.json
+docker compose build app
+docker compose --profile tools run --rm prepare-ecu
+docker compose up -d --wait
+docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json
 ```
 
-Le SHA-256 et la taille sont vérifiés avant chaque écriture. Une relance ne duplique ni les contenus ni les événements. Pour un contrôle rapide :
+Le service ponctuel `prepare-ecu` prépare directement un extrait plafonné à environ 1 Go, sans écrire toute la bibliothèque décompressée. Il réutilise immédiatement un `sample-manifest.json` existant si ses fichiers et tailles sont présents. Lors d'une nouvelle préparation, il sélectionne des formats ECU de 512 octets à 16 Mio en alternant archives et formats. Les archives d'origine restent intactes. Pour choisir une autre limite sur un dossier neuf :
 
 ```sh
-docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/manifest.json --limit 10
+docker compose --profile tools run --rm prepare-ecu --directory /data/ecu --target-bytes 100000000
 ```
+
+`manifest.json` et `sample-manifest.json` décrivent désormais le même extrait, sa provenance et ses SHA-256. Les fichiers décompressés hors extrait ont été supprimés après vérification des données conservées : **environ 35 Go libérés**. Le dossier `files/` contient environ 1 Go de données. Les archives `.7z` originales restent présentes ; `source-inventory.json` conserve l'ancien inventaire complet à titre historique, avec des chemins qui ne sont plus tous présents.
+
+Les définitions A2L/DAMOS, les projets propriétaires et les firmwares texte de l'extrait sont identifiés et téléchargeables ; leurs tables ne sont pas décodées. Seuls les binaires et archives compatibles de 16 Mio maximum proposent le visualiseur. L'ajout depuis le navigateur conserve sa limite de 16 Mio.
+
+Pour réduire un extrait existant, le sélecteur peut travailler sur son manifeste sans recopier les fichiers. Le nettoyage du dossier généré vérifie d'abord tous les SHA-256 à conserver et laisse les archives originales intactes :
+
+```sh
+python scripts/select_ecu_manifest.py --manifest data/ecu-sample/manifest.json --target-bytes 100000000
+python scripts/prune_ecu_sample.py --directory data/ecu-sample
+```
+
+`cleanup-report.json` indique la place libérée. `preparation-report.json` conserve le bilan historique de l'extraction complète ; deux RAR Renault protégés avaient été laissés hors extrait. Les anciens reçus d'extraction complète ont été retirés après le nettoyage. `scripts/extract_ecu_archives.py` reste disponible pour une extraction complète explicite, mais Compose utilise maintenant `scripts/prepare_ecu_excerpt.py`.
+
+**Les 243 cartographies de l'extrait (~1 Go), leurs manifestes et rapports sont versionnés dans Git.** Les archives sources `.7z` restent exclues de Git ; le dossier `data/` est exclu du contexte de build Docker. L'application monte le dossier en lecture seule dans `/data/ecu` ; seul le service de préparation le monte en écriture. Après clonage, importer `sample-manifest.json` pour remplir le catalogue.
+
+Pour réimporter un manifeste existant :
+
+```sh
+docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json
+```
+
+Le SHA-256 et la taille sont vérifiés avant chaque écriture. L'import se fait explicitement, pas au démarrage. Une relance ne duplique ni les contenus ni les événements. Pour un contrôle rapide :
+
+```sh
+docker compose exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json --limit 10
+```
+
+L'ancien script `scripts/prepare_ecu_sample.py` reste disponible pour sélectionner un échantillon plafonné depuis une bibliothèque déjà décompressée, vers un dossier de destination vide distinct.
 
 ## Constater la persistance dans deux terminaux
 
@@ -155,6 +211,33 @@ Les notifications de création de courbes et d'import ECU sont globales. Redis s
 
 Le client Socket.IO est fourni dans le dépôt avec sa licence ; les graphiques sont des SVG générés localement, sans CDN requis à l'exécution.
 
+## Développement et qualité du code
+
+Le code Python suit la configuration [ruff.toml](ruff.toml). Prettier formate les fichiers JavaScript, CSS et HTML ; Node.js est utilisé uniquement pour ces outils de développement.
+
+| Emplacement | Rôle |
+| --- | --- |
+| `mapgarage/__init__.py` | Fabrique Flask, API des courbes et commentaires, synchronisation différée |
+| `mapgarage/ecu.py`, `cli.py` | Catalogue et téléchargements HTTP ; import et réindexation en CLI |
+| `mapgarage/storage.py` | MongoDB/GridFS, Redis et publication des événements sans doublons |
+| `mapgarage/validation.py` | Validation des courbes et commentaires |
+| `mapgarage/assets.py`, `vehicles.py`, `identification.py` | Formats, classement véhicule et indices d'identité ECU |
+| `mapgarage/binary.py`, `performance.py` | Lecture binaire et modèle de courbes théoriques |
+| `mapgarage/inspector.py`, `analysis.py` | API et pages du visualiseur et de l'analyse ECU |
+| `scripts/ecu_files.py` | Chemins portables, contrôles SHA-256 et écriture des manifestes partagés |
+| `tests/` | Tests métier, API, stockage et préparation des extraits |
+
+Après installation de `requirements-dev.txt` et de Node.js :
+
+```sh
+python -m ruff check .
+python -m ruff format --check .
+npm ci
+npm run format:check
+```
+
+Pour appliquer le formatage : `python -m ruff format .` et `npm run format`. Les dossiers `data/`, `work/` et les bibliothèques JavaScript tierces sont exclus des outils concernés.
+
 ## Tests
 
 Windows PowerShell :
@@ -178,12 +261,12 @@ Les tests avec mongomock/fakeredis couvrent les doubles écritures, les rooms So
 Vérification HTTP de vrais conteneurs avec l'échantillon importé :
 
 ```sh
-docker compose exec -T app python scripts/check_stack.py --manifest /data/ecu/manifest.json
+docker compose exec -T app python scripts/check_stack.py --manifest /data/ecu/sample-manifest.json
 ```
 
 Cette commande vérifie les bases, recharge un fichier déjà importé sans doublon, contrôle son téléchargement par SHA-256 et compare le total du catalogue au manifeste. Sans `--manifest`, elle utilise une petite fixture binaire de test identifiée comme telle.
 
-GitHub Actions exécute les tests, valide le Compose, construit les images et lance cette vérification HTTP sur des conteneurs réels.
+GitHub Actions contrôle les imports et le formatage, exécute les tests, valide le Compose, construit les images et lance cette vérification HTTP sur des conteneurs réels.
 
 ## Déploiement sur un VPS Linux
 
@@ -207,11 +290,16 @@ Le déploiement effectif nécessite les accès du serveur de l'équipe. Aucun VP
 
 ## Historique des milestones
 
-1. `eb1e4eb` — Infrastructure Docker, MongoDB, Redis et volumes.
-2. `c54f6b3` — API Flask, Socket.IO et double persistance.
-3. `601a746` — Interface, courbes comparatives et commentaires.
-4. `b464587` — Catalogue ECU, GridFS, import et échantillonnage.
-5. Vérification de la pile réelle, CI et documentation de déploiement.
+1. `80a4385` — Infrastructure Docker, MongoDB, Redis et volumes.
+2. `79b63c2` — API Flask, Socket.IO et double persistance.
+3. `6350d2b` — Interface, courbes comparatives et commentaires.
+4. `e2a2dc7` — Catalogue ECU, GridFS, import et échantillonnage.
+5. `04fc12c` — Vérification de la pile réelle, CI et documentation de déploiement.
+6. `332a4db` — Navigation par marque et modèle.
+7. `bec44c9` — Visualiseur binaire 2D, tables et 3D.
+8. `dbcb134` — Documentation du classement et des limites d'interprétation.
+
+Les nouvelles étapes (extrait versionné, formats, identification ECU, qualité du code et Podman) sont détaillées dans [docs/MILESTONES.md](docs/MILESTONES.md), avec leurs commits et la distinction entre dates d'auteur reconstituées et dates d'enregistrement réelles.
 
 Afficher l'historique : `git log --oneline --reverse`.
 
@@ -241,11 +329,11 @@ Ouvrir **http://localhost:8000/vehicles** ou cliquer sur « Marques & modèles �
 
 1. Choisir une marque : la liste des modèles disponibles se charge avec le nombre de fichiers.
 2. Choisir un modèle, puis éventuellement un type de lecture ou un texte de recherche.
-3. Cliquer sur « Ouvrir les courbes » pour consulter les valeurs du fichier sélectionné.
+3. Cliquer sur « Ouvrir le visualiseur » pour consulter les octets d'un binaire compatible, ou télécharger une définition / un projet pour l'utiliser avec son outil.
 
 Les noms des marques sont normalisés (VW et Volkswagen, par exemple). Le classement est inféré des dossiers et des noms, avec priorité aux dossiers. Les données ambiguës restent dans les catégories « Marque non identifiée » et « Modèle non identifié ». Il s'agit d'une aide au classement, pas d'une validation de compatibilité avec un véhicule.
 
-L'index des 3 002 fichiers existants est ajouté automatiquement au démarrage. Pour le relancer manuellement :
+L'index des fichiers existants est mis à jour automatiquement au démarrage. Pour le relancer manuellement :
 
 ```sh
 docker compose exec -T app flask --app app index-vehicles
@@ -257,7 +345,7 @@ API : `GET /api/ecu/vehicles` pour les marques, `GET /api/ecu/vehicles?make=Volk
 
 Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis MongoDB/GridFS.
 
-- Détection ZIP/RAR par signature, même si le nom porte une extension `.ori`. Sélection d'un fichier contenu dans l'archive ; les membres sont lus en mémoire.
+- Détection ZIP/RAR/7z par signature, même si le nom porte une extension `.ori`. Sélection d'un fichier contenu dans l'archive ; les membres sont lus en mémoire.
 - Adresse en décimal ou hexadécimal (`0x…`), formats 8/16/32 bits signés ou non signés et float32, ordre little/big-endian.
 - Dimensions manuelles, facteur multiplicatif et décalage. Jusqu'à 4 096 valeurs, 64 lignes et 512 colonnes.
 - Courbe 2D selon la position en mémoire, tableau coloré et surface 3D avec rotation. Aperçu hexadécimal et déplacement à la zone précédente / suivante.
@@ -265,16 +353,18 @@ Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis Mon
 
 Les vues utilisent les valeurs réellement décodées. **Sans définition adaptée, elles ne portent aucune identification automatique de table d'injection, de pression turbo, de couple ou de régime moteur.** Les indices de ligne / colonne sont les axes par défaut. Facteur et décalage sont choisis par l'utilisateur ; aucune unité physique n'est validée. Une courbe de puissance moteur ne peut pas être déduite de cette simple lecture.
 
-Les noms `.BdmToGo`, `.ols` et `.kp` déclenchent une indication de format propriétaire : le visualiseur peut montrer les octets du conteneur mais ne convertit pas ces formats en image ECU et n'importe pas leurs définitions. Les archives imbriquées, fichiers chiffrés, compressions non prises en charge ou membres dépassant 16 Mo sont refusés. Maximum : 2 000 entrées d'archive.
+Les noms `.BdmToGo`, `.ols` et `.kp` indiquent un format propriétaire : les fichiers sont téléchargeables et ne proposent pas de visualiseur. Même traitement pour les définitions A2L/DAMOS et les firmwares texte Intel HEX / Motorola S-record, dont les octets ne représentent pas directement une image mémoire linéaire. Dans le visualiseur, les archives imbriquées, fichiers chiffrés, compressions non prises en charge ou membres dépassant 16 Mo sont refusés. Maximum : 2 000 entrées d'archive. La préparation locale peut décompresser les archives imbriquées avant l'import.
 
-Une version ultérieure pourrait associer des définitions validées aux références exactes des firmwares, avec adresses, dimensions, axes et méthodes de conversion. Aucune définition A2L/DAMOS correspondante n’a été fournie pour cette étape.
+Après une mise à jour des indications de format, les métadonnées d'un catalogue existant peuvent être actualisées sans modifier les fichiers ni les événements : `docker compose exec -T app flask --app app index-ecu-formats`.
+
+Le lot actuel contient des définitions A2L/DAMOS. Leur présence ne valide pas leur correspondance avec un firmware. Une évolution pourrait analyser ces définitions et les associer aux références exactes des binaires, avec adresses, dimensions, axes et méthodes de conversion.
 
 Vérification sur l'échantillon local :
 
 ```sh
-docker compose exec -T app python scripts/check_inspector.py --manifest /data/ecu/manifest.json
+docker compose exec -T app python scripts/check_inspector.py --manifest /data/ecu/sample-manifest.json
 ```
 
-Ce contrôle en lecture seule vérifie les filtres Volkswagen/Golf et une zone de 256 valeurs sur un binaire, un ZIP et un RAR. Pour le binaire et le ZIP, les valeurs sont aussi comparées à un décodage indépendant avec `struct.unpack`.
+Ce contrôle en lecture seule vérifie les filtres Volkswagen/Golf et une zone de 256 valeurs sur un binaire et sur les formats d'archives encore présents. Les formats absents après extraction sont explicitement indiqués. Pour le binaire et le ZIP, les valeurs sont aussi comparées à un décodage indépendant avec `struct.unpack`.
 
 Documentation : [WinOLS — vues 2D/3D](https://evc.de/en/product/ols/software/), [ASAM MCD-2 MC — adresses, axes et conversions A2L](https://www.asam.net/standards/detail/mcd-2-mc/), [libarchive-c](https://pypi.org/project/libarchive-c/).
