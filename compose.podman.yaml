@@ -1,0 +1,73 @@
+name: mapgarage
+
+# UID/GID fixes dans le Dockerfile ; keep-id permet l'accès aux fichiers de l'hôte.
+x-app-runtime: &app-runtime
+  build: .
+  image: localhost/mapgarage-app:latest
+  user: "1000:1000"
+  userns_mode: "keep-id:uid=1000,gid=1000"
+
+services:
+  app:
+    <<: *app-runtime
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8000}:8000"
+    environment:
+      MONGO_URL: mongodb://mongodb:27017
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY:-}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+    volumes:
+      # z : ce dossier est partagé avec le service de préparation sous SELinux.
+      - ./data/ecu-sample:/data/ecu:ro,z
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+      interval: 15s
+      timeout: 6s
+      retries: 3
+      start_period: 30s
+
+  prepare-ecu:
+    <<: *app-runtime
+    profiles: [tools]
+    entrypoint: ["python", "scripts/prepare_ecu_excerpt.py"]
+    command: ["--directory", "/data/ecu", "--target-bytes", "1000000000"]
+    volumes:
+      - ./data/ecu-sample:/data/ecu:rw,z
+
+  mongodb:
+    image: docker.io/library/mongo:8.0
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: docker.io/library/redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  mongo_data:
+  redis_data:

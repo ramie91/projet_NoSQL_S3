@@ -19,6 +19,7 @@ jobs:
       - run: npm run format:check
       - run: python -m pytest -q
       - run: docker compose config --quiet
+      - run: docker compose -f compose.podman.yaml --profile tools config --quiet
       - run: docker compose up --build --wait --wait-timeout 180
       - run: python scripts/check_stack.py
       - if: failure()
