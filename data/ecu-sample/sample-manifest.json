@@ -1,0 +1,2467 @@
+{
+  "schema_version": 1,
+  "selection": "seed 42; explicit reading priority; round-robin source-group/format; existing extracted files",
+  "source_manifest": "manifest.json",
+  "target_bytes": 1000000000,
+  "file_count": 243,
+  "total_bytes": 999999641,
+  "read_types": {
+    "obd": 15,
+    "unspecified": 228
+  },
+  "formats": {
+    ".odx": 16,
+    ".bin": 23,
+    ".a2l": 33,
+    ".dam": 22,
+    ".hex": 28,
+    ".ols": 50,
+    ".ori": 11,
+    ".s19": 18,
+    ".kp": 9,
+    ".dcm": 7,
+    ".odx-c": 3,
+    ".odx-d": 5,
+    ".odx-f": 2,
+    ".odx-m": 2,
+    ".odx-v": 2,
+    ".org": 5,
+    ".srec": 1,
+    ".xdf": 2,
+    ".mot": 2,
+    ".cdfx": 2
+  },
+  "source_groups": 35,
+  "files": [
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/EV_ECM20TFS0205G0906259F_001004.pdx.contents/PR_OBDOnCAN_004010.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/EV_ECM20TFS0205G0906259F_001004.pdx!/PR_OBDOnCAN_004010.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/SIMOS 18.1 2,0 TFSI, VW37x (MQB-A1 Golf R CJXC), 195206210221kW, EU6EU2_HW06K907425B_5G0906259F_0002/EV_ECM20TFS0205G0906259F_001004.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1271732,
+      "sha256": "ea9f04097419d32a48fd81c452b8b37e5add5ddce7ac09cf7fc23d7e2c6b37fa",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/BL_ECM011VirtuSigna_001019.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/BL_ECM011VirtuSigna_001019.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1703831,
+      "sha256": "52da8d3c9ec80f5c0714f1358e34f28cebe906d8a25cf76c13359220971740e9",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/VI_ECM_Single.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/VI_ECM_Single.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 108148,
+      "sha256": "bd743b13c0d1b7e0e179e4817c56c23fe244e515c9ef2a9ed6044e0150e4c3d1",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259C_0002/SG_ECM20TFS020XSC8_007035.pdx.contents/PR_OBDOnCAN_003008.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259C_0002/SG_ECM20TFS020XSC8_007035.pdx!/PR_OBDOnCAN_003008.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259C_0002/SG_ECM20TFS020XSC8_007035.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 958612,
+      "sha256": "a4c8d46d88ad0fdbbd4beb0d563d0b810a8ce50492f144418b6b62ed1308ba71",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/Renault/Renault/EMS3110/Renault Kangoo 1.6i 105cv.rar.contents/Ori Renault Kangoo 1.6i 105cv    (CMD_obd_Ems3110).bin",
+      "path": "files/Renault/Renault/EMS3110/Renault Kangoo 1.6i 105cv.rar!/Ori Renault Kangoo 1.6i 105cv    (CMD_obd_Ems3110).bin",
+      "source_archive": "files/Renault/Renault/EMS3110/Renault Kangoo 1.6i 105cv.rar",
+      "source_group": "Renault",
+      "extension": ".bin",
+      "size_bytes": 2097152,
+      "sha256": "0780477ec654a69caa5729caa5f48a81a65fc9e1e14e111c3d8f6a84accb26e9",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259_0010/SG_ECM20TFS020XSC8_004014.pdx.contents/PR_OBDOnCAN_003007.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259_0010/SG_ECM20TFS020XSC8_004014.pdx!/PR_OBDOnCAN_003007.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 2,0 TFSI, EA888G3, VW37x (MQB-A1), 162_169kW, EU6WEU2_5G0906259_0010/SG_ECM20TFS020XSC8_004014.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 957909,
+      "sha256": "bc82b44c91cc18aed2492d752c35b30be9d9009033562002b26cc63bc1f7329a",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx.contents/PR_OBDOnCAN_004011.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx!/PR_OBDOnCAN_004011.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1272508,
+      "sha256": "186023732ddc4b3909e468262e267403999a51bdf383a21a11bb11634e8cba50",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx.contents/FG_AllOBDSyste_002004.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx!/FG_AllOBDSyste_002004.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 19964,
+      "sha256": "2d7cdefca12d2f03f8c6d8d2ef7a97b08f3eab8a0f3b28a9dd208d1f98d7d8c6",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/BL_LIBECMHYBSTST_001007.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/BL_LIBECMHYBSTST_001007.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 440360,
+      "sha256": "6b465b17667c7724278643fa2cb2acb7a9f860e1d5f189097575dbaf7f5be1ec",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/PR_UDSOnCAN_002016.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/PR_UDSOnCAN_002016.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1479156,
+      "sha256": "a4b40bc569b3a9df60d18363544298716f91036c2f22188503937abe4b3a0927",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/EV_ECM20TFS0118W0907115J_002001.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/EV_ECM20TFS0118W0907115J_002001.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 6547717,
+      "sha256": "8c02a93397b7c525a0f44aac31d83eaa6bb9878ac631f1e4dcd4e9906f4df5e4",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx.contents/ISO_OBD_on_ISO_15765_4_002003.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx!/ISO_OBD_on_ISO_15765_4_002003.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/Golf AllTrack VST/EV_ECM20TDI01104L906026EM_004003_VW37X_2017-03-23_0_190.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 134653,
+      "sha256": "998e1b1ceab9883ae2f1b82f7d3bf0b2e4808ffb8f9b351687bdec0ceaadcbf9",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/BV_EnginContrModul1UDS_002082.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/BV_EnginContrModul1UDS_002082.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1624855,
+      "sha256": "e6dd1c091f4f1f2108e8ac7385fab9271c4979a8a724fc57999e73bd4b997869",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx.contents/BL_LIBECM_001022.odx",
+      "path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx!/BL_LIBECM_001022.odx",
+      "source_archive": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/SG_ECM20TFS0118W0907115J_002001.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 1354116,
+      "sha256": "c3884e600cfc16a0d292fb62009cffca614843c3bcb930334d173aed6e650df9",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/FL_8W0907115J_0001__V001.odx",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/MG1 2,0 TFSI, AU49x B9, 140 kW, EU6AD  EU4oEOBD, BZ MHEV, OPF_8W0907115J_0001/FL_8W0907115J_0001__V001.odx",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 6307866,
+      "sha256": "b024d2e5f71db4d06783e90d581c5b67fdc8f390253268b4d6952e381de37bc8",
+      "read_type": "obd"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (Case IH)/Case IH Maxx125 _ Puma125 _ New Holland T6050 _ Steyr Profi6125 (Vist.Fan)(Pwr Bst) 112KW F4DE9687XJ00x/8105.a2l",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (Case IH)/Case IH Maxx125 _ Puma125 _ New Holland T6050 _ Steyr Profi6125 (Vist.Fan)(Pwr Bst) 112KW F4DE9687XJ00x/8105.a2l",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".a2l",
+      "size_bytes": 14115170,
+      "sha256": "e91dcf494d2e04adb79479cf7b5b51cec992dbdfc9dd17911edd8e8a78fe6b4a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Kenworth/Delphi ETC3/1894874_PC22_1201R07.BIN",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Kenworth/Delphi ETC3/1894874_PC22_1201R07.BIN",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".bin",
+      "size_bytes": 3145728,
+      "sha256": "41ca39135fb9743593c20e099fccb55fc848e3c6b1c392a633000aedcf0238b4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar.contents/p31549Keltrac.dam",
+      "path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar!/p31549Keltrac.dam",
+      "source_archive": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar",
+      "source_group": "01 Damos Equpment",
+      "extension": ".dam",
+      "size_bytes": 97758,
+      "sha256": "4d375cf490b1ba14ebebd5ff46a04f61cc7d3b2c7feffead736ae430a25b3015",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (New Holland)/EDC 16C39 agri 30xdamos new holland and tractors/EDC 16C39/Case IH Maxx125 _ Puma125 _ New Holland T6050 _ Steyr Profi6125 (Vist.Fan)(Pwr Bst) 112KW F4DE9687XJ000/8103.hex",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (New Holland)/EDC 16C39 agri 30xdamos new holland and tractors/EDC 16C39/Case IH Maxx125 _ Puma125 _ New Holland T6050 _ Steyr Profi6125 (Vist.Fan)(Pwr Bst) 112KW F4DE9687XJ000/8103.hex",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".hex",
+      "size_bytes": 5767692,
+      "sha256": "4be54b368c7a10e8cc5f976372a9f43db3bc94006fcc5b85de3eccb6507af7a2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Case IH)/WinOLS (CASE 7120 (Original) - 1037380677).ols",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Case IH)/WinOLS (CASE 7120 (Original) - 1037380677).ols",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".ols",
+      "size_bytes": 13504931,
+      "sha256": "3cba6afe8871f41dd6dc6c7eb2c7159e08853dc49ff91a6eb6d9662d2609ed5f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 17C49 (Iveco)/EDC 17C49 (Iveco).rar.contents/T5.115.ori",
+      "path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 17C49 (Iveco)/EDC 17C49 (Iveco).rar!/T5.115.ori",
+      "source_archive": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 17C49 (Iveco)/EDC 17C49 (Iveco).rar",
+      "source_group": "01 Damos Equpment",
+      "extension": ".ori",
+      "size_bytes": 4194304,
+      "sha256": "650bfc34f87b78643a2783d88e5dfa91f7ae02150eb3b018346de044c267b881",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/DAF/Delphi DCMI/PC4__1284P3A1A/1947234 PC4__1284P3A1A.S19",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/DAF/Delphi DCMI/PC4__1284P3A1A/1947234 PC4__1284P3A1A.S19",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".s19",
+      "size_bytes": 2611246,
+      "sha256": "615db67eed56b49fc8e074b2d07670eb0df61be5851fce3696e5d2f3362e4705",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Agrale/Agrale/CM 2150E/WinOLS (Agrale (Original) - EV80065.02).ols",
+      "path": "Agrale.7z!/Agrale/CM 2150E/WinOLS (Agrale (Original) - EV80065.02).ols",
+      "source_archive": "Agrale.7z",
+      "source_group": "Agrale",
+      "extension": ".ols",
+      "size_bytes": 7637485,
+      "sha256": "634b9791d9bb671086f41def822f7ef68005bc8ff3fe23dd8a23d6161ef4d223",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/Alfa_147__88.3KW_2007_EDC16C39_379005/Alfa_147__88.3KW_2007_EDC16C39_379005/alfa1037379005.Bin",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/Alfa_147__88.3KW_2007_EDC16C39_379005/Alfa_147__88.3KW_2007_EDC16C39_379005/alfa1037379005.Bin",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".bin",
+      "size_bytes": 2097152,
+      "sha256": "aff802d6617204a1bf64d4e6eab962dba32d4ee3c86f67435dfa136d0153697a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA M7.3.1 2.0 147/08D0.DBF.dam",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA M7.3.1 2.0 147/08D0.DBF.dam",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".dam",
+      "size_bytes": 4286970,
+      "sha256": "bd0fe9a2276eef5de8e77508969cf6c9fecb6b4e6073a67232e1d8b7913e2665",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA M7.3.1 2.0 147/147_204S.HEX",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA M7.3.1 2.0 147/147_204S.HEX",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".hex",
+      "size_bytes": 1261734,
+      "sha256": "8d91cd322666e976e5124cb6df80e7d1d199d705fa9dae8f62bfcfb2da66a4c5",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/Alfa_147__88.3KW_2007_EDC16C39_379005/Alfa_147__88.3KW_2007_EDC16C39_379005/WinOLS (Alfa kp (Original) - 379005).kp",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/Alfa_147__88.3KW_2007_EDC16C39_379005/Alfa_147__88.3KW_2007_EDC16C39_379005/WinOLS (Alfa kp (Original) - 379005).kp",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".kp",
+      "size_bytes": 10947,
+      "sha256": "5895c0be0871ad37678b1970b1d365b77db41e163ac7d050ce92de88d7951942",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA166 XXXXXX 2.4MJET OLS/alfa 166 2.4 mjet.ols",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA166 XXXXXX 2.4MJET OLS/alfa 166 2.4 mjet.ols",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".ols",
+      "size_bytes": 1211078,
+      "sha256": "5362d3efe98bee58415d9334b60ebef5f2b2c13c70cfb7cf3572341779bb0c01",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA EDC15C 147 1.9JTD/0281010455_1037367089.ORI",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA EDC15C 147 1.9JTD/0281010455_1037367089.ORI",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".ori",
+      "size_bytes": 1048576,
+      "sha256": "2a704582ec92c0269715e4abde7fb6ae2f47fa31602b013d9cae2bd5d746a5e8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alpina/Alpina/Gearbox/DKP_Alpina_F10_3.0d_F10-N57D30T1-EUR_Original.ols",
+      "path": "Alpina.7z!/Alpina/Gearbox/DKP_Alpina_F10_3.0d_F10-N57D30T1-EUR_Original.ols",
+      "source_archive": "Alpina.7z",
+      "source_group": "Alpina",
+      "extension": ".ols",
+      "size_bytes": 10477669,
+      "sha256": "589d85d34c1573c783f230ad036379bc3392d00c9ffc7015e2a52ffa5701cbbd",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW MS45 330I E46/457LG23P.a2L",
+      "path": "BMW.7z!/BMW/BMW MS45 330I E46/457LG23P.a2L",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".a2l",
+      "size_bytes": 7403683,
+      "sha256": "1b66ed872c3c2055ebe4859ee564c02b75d48f460845014ac7affb433124cacf",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW MSD80 335i/335i_org/571557_D.org.bin",
+      "path": "BMW.7z!/BMW/BMW MSD80 335i/335i_org/571557_D.org.bin",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".bin",
+      "size_bytes": 255744,
+      "sha256": "23a26a5b9d585f627deb0eeee360d495bb1f3e749a2523ddec8e92be92b2d9fe",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW ME7.2 X5 4.4 V8/e18_000.dam",
+      "path": "BMW.7z!/BMW/BMW ME7.2 X5 4.4 V8/e18_000.dam",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".dam",
+      "size_bytes": 1426462,
+      "sha256": "ac870b914bf97fd857d0e534c2a8d4e658d58ee37b00b9c6452c1c49c7e841ee",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/MEVD 17.2.G/S55/6MC4EE83__5BA7_014_050_114/asap2/S55_6MC4EE83_00005BA7_014_050_114_V6p1_I_15_07_490_ID_1974.dcm",
+      "path": "BMW.7z!/BMW/MEVD 17.2.G/S55/6MC4EE83__5BA7_014_050_114/asap2/S55_6MC4EE83_00005BA7_014_050_114_V6p1_I_15_07_490_ID_1974.dcm",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".dcm",
+      "size_bytes": 16468,
+      "sha256": "5ee9f74fd2409df89abe0b791017acc5e57e0e24af8b58b276332a47c189c219",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/DME8.x/others/DME83T1_R2B22002B/DME83T1_R2B22002B.hex",
+      "path": "BMW.7z!/BMW/DME8.x/others/DME83T1_R2B22002B/DME83T1_R2B22002B.hex",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".hex",
+      "size_bytes": 16095647,
+      "sha256": "966eae54e27fc81110dae2d6b79ba6531c2cfa529e650cdd5d5a5cec9df43b4a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip.contents/BMW_E65 730D 231.0  Hw 0281013253 Sw 1037379334.kp",
+      "path": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip!/BMW_E65 730D 231.0  Hw 0281013253 Sw 1037379334.kp",
+      "source_archive": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip",
+      "source_group": "BMW",
+      "extension": ".kp",
+      "size_bytes": 95966,
+      "sha256": "cc7493dd45c8347258a5af0892f80e7d35cd0ecda781bf9aa2572ce5c2415fd8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/comparam/UDS_BMW_CPS.odx-c",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/comparam/UDS_BMW_CPS.odx-c",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-c",
+      "size_bytes": 98084,
+      "sha256": "2662cd794809c4a840964b71ef4b9f359bd09d9e2c8830f369e343777fb549b1",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/HC2.odx-d",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/HC2.odx-d",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-d",
+      "size_bytes": 3883,
+      "sha256": "7805026e9bc1d5de136620d79d56e29644dc1be36e125282f6d2cb0b00fce247",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/flash/MSD87_12.odx-f",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/flash/MSD87_12.odx-f",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-f",
+      "size_bytes": 8598,
+      "sha256": "ac2b3a485606cee71749b5372e8563279361216e8f9608e86427548415b9a01e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/multipleecujob/PROG_UDS_MEJ.odx-m",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/multipleecujob/PROG_UDS_MEJ.odx-m",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-m",
+      "size_bytes": 85703,
+      "sha256": "7c5cddb424fe49df45f598fe570fc12d0d13c0ef8fd84b2064484f5e712dedb1",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/vehicleinfo/F001_08_09_400.odx-v",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/vehicleinfo/F001_08_09_400.odx-v",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-v",
+      "size_bytes": 783939,
+      "sha256": "d337295e9081f212bbe5b29009c017d689d602a9898304dd71989ceb1b04c871",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/02 EDC 16/BMW 320D EDC16-0281011964 DAM+OLS.rar.contents/BMW-E90-320D-DDE6.0-0281011964-370888-DAMOS.OLS",
+      "path": "files/BMW/BMW/02 EDC 16/BMW 320D EDC16-0281011964 DAM+OLS.rar!/BMW-E90-320D-DDE6.0-0281011964-370888-DAMOS.OLS",
+      "source_archive": "files/BMW/BMW/02 EDC 16/BMW 320D EDC16-0281011964 DAM+OLS.rar",
+      "source_group": "BMW",
+      "extension": ".ols",
+      "size_bytes": 9901208,
+      "sha256": "ca7781b54d89771248b45ad2d0de068fa4d93a0b2c34d5eb17e5ed623bf4d6a9",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/02 EDC 16/BMW 530D EDC16.rar.contents/X30DzuDAMOS.ORG",
+      "path": "files/BMW/BMW/02 EDC 16/BMW 530D EDC16.rar!/X30DzuDAMOS.ORG",
+      "source_archive": "files/BMW/BMW/02 EDC 16/BMW 530D EDC16.rar",
+      "source_group": "BMW",
+      "extension": ".org",
+      "size_bytes": 524288,
+      "sha256": "2b34ce33aa155b3928d5deabbbd0ab1f372d13b78d69926ea13305aa3841e331",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip.contents/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.ORI",
+      "path": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip!/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.ORI",
+      "source_archive": "files/BMW/BMW/02 EDC 16/BMW_ E65 730D 231.0  Hw 0281013253 Sw 1037379334.zip",
+      "source_group": "BMW",
+      "extension": ".ori",
+      "size_bytes": 2097152,
+      "sha256": "bfc960b088991d3a3c814dd478db2aab62be35c5f7d95c1799d25e4bbc7e6ac6",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD81/N53-N54/4CC3E30S.zip.contents/4CC3E30S/applik/N54_INDEX_A/N54_INDEX_A/s19/3E3IFPAA.s19",
+      "path": "files/BMW/BMW/Siemens MSD81/N53-N54/4CC3E30S.zip!/4CC3E30S/applik/N54_INDEX_A/N54_INDEX_A/s19/3E3IFPAA.s19",
+      "source_archive": "files/BMW/BMW/Siemens MSD81/N53-N54/4CC3E30S.zip",
+      "source_group": "BMW",
+      "extension": ".s19",
+      "size_bytes": 716124,
+      "sha256": "c7e058779e88e9495e600a4b967c5244dadc2e6a9089ea5a0adb1bf40fdad25e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar.contents/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.A2L",
+      "path": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar!/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.A2L",
+      "source_archive": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar",
+      "source_group": "Bentley",
+      "extension": ".a2l",
+      "size_bytes": 10968410,
+      "sha256": "51b593fb74550f1706d6161e96ac26b1dc083de9a636c4db66f1f23aecfabb72",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar.contents/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.HEX",
+      "path": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar!/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.HEX",
+      "source_archive": "files/Bentley/Bentley/ME 17.1.1/Bentley Mulsanne 6.75 V8 Bi-Turbo 377km me17.1.1 0261S05617 507810.rar",
+      "source_group": "Bentley",
+      "extension": ".hex",
+      "size_bytes": 5046844,
+      "sha256": "30652d5acf5dc3cdc6fac0dead978cd8efe96c43bda7d11ebc7170694447bc32",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Dodge and Chrysler and Jeep/Dodge and Chrysler and Jeep/WinOLS (RAM Jeep EDC17C49_3.0CRD_Eu5 (Original) - 519861)/WinOLS (DAM Jeep EDC17C49_3.0CRD_Eu5 (Original) - 519861).ols",
+      "path": "Dodge and Chrysler and Jeep.7z!/Dodge and Chrysler and Jeep/WinOLS (RAM Jeep EDC17C49_3.0CRD_Eu5 (Original) - 519861)/WinOLS (DAM Jeep EDC17C49_3.0CRD_Eu5 (Original) - 519861).ols",
+      "source_archive": "Dodge and Chrysler and Jeep.7z",
+      "source_group": "Dodge and Chrysler and Jeep",
+      "extension": ".ols",
+      "size_bytes": 15142376,
+      "sha256": "ad4dbbaa8335b73b68283e2f164935395b5ac99c6cefd8d3dc485754af2488b3",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ferrari/Ferrari/FERRARI M2.7 348 3.4 V8 320HP/69110D8.DAM",
+      "path": "Ferrari.7z!/Ferrari/FERRARI M2.7 348 3.4 V8 320HP/69110D8.DAM",
+      "source_archive": "Ferrari.7z",
+      "source_group": "Ferrari",
+      "extension": ".dam",
+      "size_bytes": 142009,
+      "sha256": "b29b32056b82db9a4e94948c2b15c752b7e84ff9e87ee005e03912d0bb24a750",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ferrari/Ferrari/FERRARI M2.7 348 3.4 V8 320HP/D8-01ORI.HEX",
+      "path": "Ferrari.7z!/Ferrari/FERRARI M2.7 348 3.4 V8 320HP/D8-01ORI.HEX",
+      "source_archive": "Ferrari.7z",
+      "source_group": "Ferrari",
+      "extension": ".hex",
+      "size_bytes": 78862,
+      "sha256": "9b7e107a71835d30324751ed02d0070f9bdb890349f3cb31bb8aa511a184e3d2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/MED 17.3.1/1750-1.8Turbo.Fiat_Alfa_Lancia_Med17.3.1.rar.contents/1750-1.8Turbo.Fiat_Alfa_Lancia_Med17.3.1/1750- 1.8 Turbo (hex+a2l) Med17.3.1/D1739105A0.a2l",
+      "path": "files/Fiat/Fiat/MED 17.3.1/1750-1.8Turbo.Fiat_Alfa_Lancia_Med17.3.1.rar!/1750-1.8Turbo.Fiat_Alfa_Lancia_Med17.3.1/1750- 1.8 Turbo (hex+a2l) Med17.3.1/D1739105A0.a2l",
+      "source_archive": "files/Fiat/Fiat/MED 17.3.1/1750-1.8Turbo.Fiat_Alfa_Lancia_Med17.3.1.rar",
+      "source_group": "Fiat",
+      "extension": ".a2l",
+      "size_bytes": 5048959,
+      "sha256": "2f2ea8a232e929f57b4b2f95c7f00650e30517d7580b053db546128d0ec46438",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/FIAT ME2.1 PUNTO/512L5101.DAM",
+      "path": "Fiat.7z!/Fiat/FIAT ME2.1 PUNTO/512L5101.DAM",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".dam",
+      "size_bytes": 327563,
+      "sha256": "ae57f5a61da46eb514f970359ff13c7a2508bc7fe7a50d8b52fc64a30faa3a42",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/FIAT ME2.1 PUNTO/512L5KL2.HEX",
+      "path": "Fiat.7z!/Fiat/FIAT ME2.1 PUNTO/512L5KL2.HEX",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".hex",
+      "size_bytes": 1261701,
+      "sha256": "0ece0a6f0a976d9d19880761ca06c4e689deff0b97f2f00ebb52406666cbe96c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/fiat-500-MM9GF/fiat-500-MM9GF/WinOLS (Fiat 500 (Original) - ).kp",
+      "path": "Fiat.7z!/Fiat/fiat-500-MM9GF/fiat-500-MM9GF/WinOLS (Fiat 500 (Original) - ).kp",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".kp",
+      "size_bytes": 10572,
+      "sha256": "f0db5ff0b94dddda3586354b7e6330c88f35a4f149deec918ec8b5efe9b80a3c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/Fiat Ducato  3.0 Marelli IAW5SF HW470 5801415020 5801420818- 105977837 198 Original/Fiat Ducato  3.0 Marelli IAW5SF HW470 5801415020 5801420818- 105977837 198 Original.ols",
+      "path": "Fiat.7z!/Fiat/Fiat Ducato  3.0 Marelli IAW5SF HW470 5801415020 5801420818- 105977837 198 Original/Fiat Ducato  3.0 Marelli IAW5SF HW470 5801415020 5801420818- 105977837 198 Original.ols",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".ols",
+      "size_bytes": 3010930,
+      "sha256": "bd86897d8a673e935737b86b99db81a2ac95ceec8d906a312c1b60265ded9030",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar.contents/C125J113_Freemont_customer_full damos/FREEMONT EDC17C49 170CV_1037519867.ori",
+      "path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar!/C125J113_Freemont_customer_full damos/FREEMONT EDC17C49 170CV_1037519867.ori",
+      "source_archive": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar",
+      "source_group": "Fiat",
+      "extension": ".ori",
+      "size_bytes": 4194304,
+      "sha256": "a6e94628e5871b18d40708e540bcf8c2786524d0db0b73f122ca6ca8dace36f2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/Marelli 8GMF/8gmf _hex motorola.rar.contents/8gmf _hex motorola/8gmf _hex motorola/8gmf.srec",
+      "path": "files/Fiat/Fiat/Marelli 8GMF/8gmf _hex motorola.rar!/8gmf _hex motorola/8gmf _hex motorola/8gmf.srec",
+      "source_archive": "files/Fiat/Fiat/Marelli 8GMF/8gmf _hex motorola.rar",
+      "source_group": "Fiat",
+      "extension": ".srec",
+      "size_bytes": 4137092,
+      "sha256": "29ed05f3679f2873ccf0623088e9997b9096ea5e0ff6e6e9c7d1c18b4659b79a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/FORD Puma/FRQ0203b.a2l",
+      "path": "Ford.7z!/Ford/FORD Puma/FRQ0203b.a2l",
+      "source_archive": "Ford.7z",
+      "source_group": "Ford",
+      "extension": ".a2l",
+      "size_bytes": 12940055,
+      "sha256": "58f8f7561eadec0e53146bcc84cfb82d1e1630771a63241414208eda1103af09",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/MSA 15/MSA15.rar.contents/E0392123.DAM",
+      "path": "files/Ford/Ford/MSA 15/MSA15.rar!/E0392123.DAM",
+      "source_archive": "files/Ford/Ford/MSA 15/MSA15.rar",
+      "source_group": "Ford",
+      "extension": ".dam",
+      "size_bytes": 557348,
+      "sha256": "ed67d247cfc9c48f4830e1263aab7388ce4e6de2ff3491907050df7ff20ad9a1",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/MSA 15/MSA15.rar.contents/BE91_09.HEX",
+      "path": "files/Ford/Ford/MSA 15/MSA15.rar!/BE91_09.HEX",
+      "source_archive": "files/Ford/Ford/MSA 15/MSA15.rar",
+      "source_group": "Ford",
+      "extension": ".hex",
+      "size_bytes": 630849,
+      "sha256": "2a2c0091bfdf81978e3d05f81994ce762e78c339137c546c0391a31f91276e57",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/Siemens SID807/1.6HDI 2010 - SID807.rar.contents/1.6HDI 2010 - SID807.ols",
+      "path": "files/Ford/Ford/Siemens SID807/1.6HDI 2010 - SID807.rar!/1.6HDI 2010 - SID807.ols",
+      "source_archive": "files/Ford/Ford/Siemens SID807/1.6HDI 2010 - SID807.rar",
+      "source_group": "Ford",
+      "extension": ".ols",
+      "size_bytes": 10893860,
+      "sha256": "681af51527c002b93fd2e30d7113273c4a324c17a7222387d4511a0c1d58b03b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/FORD Puma/PUMA24c_A2_FRQ020_ra.s19",
+      "path": "Ford.7z!/Ford/FORD Puma/PUMA24c_A2_FRQ020_ra.s19",
+      "source_archive": "Ford.7z",
+      "source_group": "Ford",
+      "extension": ".s19",
+      "size_bytes": 1292846,
+      "sha256": "172581682d37b3d25204fabbe22e624fdd09430656d596ad52b92779df58bf85",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/GM/GM/Chevrolet/Siemens Sirius D42/WinOLS (Chevrolet Spark (Original) - D120000000000).rar.contents/WinOLS (Chevrolet Spark (Original) - D120000000000).ols",
+      "path": "files/GM/GM/Chevrolet/Siemens Sirius D42/WinOLS (Chevrolet Spark (Original) - D120000000000).rar!/WinOLS (Chevrolet Spark (Original) - D120000000000).ols",
+      "source_archive": "files/GM/GM/Chevrolet/Siemens Sirius D42/WinOLS (Chevrolet Spark (Original) - D120000000000).rar",
+      "source_group": "GM",
+      "extension": ".ols",
+      "size_bytes": 4262293,
+      "sha256": "dba7bbcb262f6d850dbade7c48d53aabd7e60e27f4a800c3d1de268206158868",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/Honda CR-V 1.6 i-DTEC_EDC17C58/Honda_HR-V_2018_1.6_i-DTEC_120_hp_Bosch_EDC17C58_Bench_NR.bin",
+      "path": "Honda.7z!/Honda/Honda CR-V 1.6 i-DTEC_EDC17C58/Honda_HR-V_2018_1.6_i-DTEC_120_hp_Bosch_EDC17C58_Bench_NR.bin",
+      "source_archive": "Honda.7z",
+      "source_group": "Honda",
+      "extension": ".bin",
+      "size_bytes": 2097152,
+      "sha256": "113ec19c20db36f90219e4befba433700fd9c76fcc4c85a15fc6991088919dd9",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/Honda CR-V 1.6 i-DTEC_EDC17C58/WinOLS (Honda (Original) - 37805-51T-G330).kp",
+      "path": "Honda.7z!/Honda/Honda CR-V 1.6 i-DTEC_EDC17C58/WinOLS (Honda (Original) - 37805-51T-G330).kp",
+      "source_archive": "Honda.7z",
+      "source_group": "Honda",
+      "extension": ".kp",
+      "size_bytes": 41663,
+      "sha256": "85fbb9596bf9c25fa7218704265b38c95cf1068f643745c04f4e98cd445a3958",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/EDC 17CP50/Honda_CR-V IV_2.2i DTEC__Bosch_EDC17CP50__37805-R7C-G060.rar.contents/Honda_CR-V IV_2.2i DTEC__Bosch_EDC17CP50__37805-R7C-G060.ols",
+      "path": "files/Honda/Honda/EDC 17CP50/Honda_CR-V IV_2.2i DTEC__Bosch_EDC17CP50__37805-R7C-G060.rar!/Honda_CR-V IV_2.2i DTEC__Bosch_EDC17CP50__37805-R7C-G060.ols",
+      "source_archive": "files/Honda/Honda/EDC 17CP50/Honda_CR-V IV_2.2i DTEC__Bosch_EDC17CP50__37805-R7C-G060.rar",
+      "source_group": "Honda",
+      "extension": ".ols",
+      "size_bytes": 15224140,
+      "sha256": "c86d6561dfa904664accb086f72e89ef2951f018eda61533656d52aed4aab23e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip.contents/Honda Civic 22 icdti edc16c31.ori",
+      "path": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip!/Honda Civic 22 icdti edc16c31.ori",
+      "source_archive": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip",
+      "source_group": "Honda",
+      "extension": ".ori",
+      "size_bytes": 1048576,
+      "sha256": "207e23077b6678d54ad3c9972d7f8dd445db8c14492919630627929b727752fc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip.contents/Honda Civic 22 iCDTi EDC16C31 1037396107 v030.xdf",
+      "path": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip!/Honda Civic 22 iCDTi EDC16C31 1037396107 v030.xdf",
+      "source_archive": "files/Honda/Honda/EDC 16/Honda Civic  2.2 CDTI Bosch EDC16C31   396107 map pack.zip",
+      "source_group": "Honda",
+      "extension": ".xdf",
+      "size_bytes": 245397,
+      "sha256": "6bc21bcd259915161fe1b6619da0fd50bb6b3062919b9bfae3e94e57b120489b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Hyundai Kia/Hyundai  Kia/Hyundai_Genesis_Coupe_2.0_Turbo/genesis_coupe_20_turbo/691F203C.a2l",
+      "path": "Hyundai Kia.7z!/Hyundai  Kia/Hyundai_Genesis_Coupe_2.0_Turbo/genesis_coupe_20_turbo/691F203C.a2l",
+      "source_archive": "Hyundai Kia.7z",
+      "source_group": "Hyundai Kia",
+      "extension": ".a2l",
+      "size_bytes": 7692875,
+      "sha256": "584dec2279d892cbb2f0d94b4454c086e03fcad8c92adb901734f602bdf94f90",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Hyundai Kia/Hyundai  Kia/Hyundai Veloster (Original) 1.6 GDI-1798DCG610_med17.9.8/Hyundai Veloster (Original) 1.6 GDI-1798DCG610_med17.9.8.ols",
+      "path": "Hyundai Kia.7z!/Hyundai  Kia/Hyundai Veloster (Original) 1.6 GDI-1798DCG610_med17.9.8/Hyundai Veloster (Original) 1.6 GDI-1798DCG610_med17.9.8.ols",
+      "source_archive": "Hyundai Kia.7z",
+      "source_group": "Hyundai Kia",
+      "extension": ".ols",
+      "size_bytes": 8675366,
+      "sha256": "b370af5a6202dc5bac9666e291bf90d6e09356d4ae96d6485ae58167b678fa4f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Hyundai Kia/Hyundai  Kia/Hyundai_Genesis_Coupe_2.0_Turbo/genesis_coupe_20_turbo/691F20RC.s19",
+      "path": "Hyundai Kia.7z!/Hyundai  Kia/Hyundai_Genesis_Coupe_2.0_Turbo/genesis_coupe_20_turbo/691F20RC.s19",
+      "source_archive": "Hyundai Kia.7z",
+      "source_group": "Hyundai Kia",
+      "extension": ".s19",
+      "size_bytes": 4608072,
+      "sha256": "beac9d2eef8025a753bce37c48bc3e50cabc69734a81a673e6f442b0d6ca4881",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/Jaguar Landrover 5.0K Denso 1,5MB ECU/J_K8N50A@_@57_0F00.a2l",
+      "path": "Jaguar.7z!/Jaguar/Jaguar Landrover 5.0K Denso 1,5MB ECU/J_K8N50A@_@57_0F00.a2l",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".a2l",
+      "size_bytes": 11086376,
+      "sha256": "51bc8220a3d1305317e588c2dd52bb1f0b2f5e30b543e301b6b31930ac7342ed",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/Jaguar Landrover 5.0K Denso 1,5MB ECU/Jaguar XF-R 8W83-14C273-YB.bin",
+      "path": "Jaguar.7z!/Jaguar/Jaguar Landrover 5.0K Denso 1,5MB ECU/Jaguar XF-R 8W83-14C273-YB.bin",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".bin",
+      "size_bytes": 1572864,
+      "sha256": "61000dcad2e09cd5bace9808a2b3d6b0a5da24452c3cca3deedcc9dd3aab7311",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/jaguar f-pace smedg17.9-3.20 JLR_8HP51_3G/JLR_8HP51_3G/C350_F_70_X_18_X760_PP_2AT_SS_AJ200_DMTT_TS4C_L1F_17_AB0120.hex",
+      "path": "Jaguar.7z!/Jaguar/jaguar f-pace smedg17.9-3.20 JLR_8HP51_3G/JLR_8HP51_3G/C350_F_70_X_18_X760_PP_2AT_SS_AJ200_DMTT_TS4C_L1F_17_AB0120.hex",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".hex",
+      "size_bytes": 10180916,
+      "sha256": "d31c6e5e5e71e40739cd1aa9c6b11c969bd7f56ed827c3691efee25f90307186",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/Siemens SID201/DKP_Jaguar_S-Type_2.7_TD_V6_PP0B2BA000000_Original.ols",
+      "path": "Jaguar.7z!/Jaguar/Siemens SID201/DKP_Jaguar_S-Type_2.7_TD_V6_PP0B2BA000000_Original.ols",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".ols",
+      "size_bytes": 6332009,
+      "sha256": "b3f9689e4b24067bd75bc1245d07e16851b944a5969cb830ea62665fe9268af8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/JAGUAR XK-TYPE DENSO/J_B8N42@@_@41_16K0.s19",
+      "path": "Jaguar.7z!/Jaguar/JAGUAR XK-TYPE DENSO/J_B8N42@@_@41_16K0.s19",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".s19",
+      "size_bytes": 3696688,
+      "sha256": "470f6350aad75d3e98065d5cb39533f63c6c8c166ba083f0420308b09771da3b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lamborghini/Lamborghini/MED 17.1.1/WinOLS (Lamborghini Huracan (Original) - 546845 (4T0907552A )).rar.contents/WinOLS (Lamborghini Huracan (Original) - 546845 (4T0907552A )).ols",
+      "path": "files/Lamborghini/Lamborghini/MED 17.1.1/WinOLS (Lamborghini Huracan (Original) - 546845 (4T0907552A )).rar!/WinOLS (Lamborghini Huracan (Original) - 546845 (4T0907552A )).ols",
+      "source_archive": "files/Lamborghini/Lamborghini/MED 17.1.1/WinOLS (Lamborghini Huracan (Original) - 546845 (4T0907552A )).rar",
+      "source_group": "Lamborghini",
+      "extension": ".ols",
+      "size_bytes": 6832489,
+      "sha256": "7260a845486d7b5a4e6ba57b2e0e421d24782c108dc60ca42c8cb43030c83121",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar.contents/f0750193.a2l",
+      "path": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar!/f0750193.a2l",
+      "source_archive": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar",
+      "source_group": "Lancia",
+      "extension": ".a2l",
+      "size_bytes": 2636853,
+      "sha256": "db75100cdd601b92f7eef9ddaeafd67910270e5d3bbeb5585e7150d1ab3305ec",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar.contents/LANCIA PHEDRA.BIN",
+      "path": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar!/LANCIA PHEDRA.BIN",
+      "source_archive": "files/Lancia/Lancia/EDC 15/LANCIA PHEDRA 2.0 JTD 110cv FAP EDC15.rar",
+      "source_group": "Lancia",
+      "extension": ".bin",
+      "size_bytes": 524288,
+      "sha256": "4eb574aba7eb580026274df8eb78d7d57b4406e5fc7376a6bc693200b9bfcb07",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lancia/Lancia/Lancia Y iaw5sf8hw413/Lancia Y iaw5sf8.ols",
+      "path": "Lancia.7z!/Lancia/Lancia Y iaw5sf8hw413/Lancia Y iaw5sf8.ols",
+      "source_archive": "Lancia.7z",
+      "source_group": "Lancia",
+      "extension": ".ols",
+      "size_bytes": 3031818,
+      "sha256": "ef882ad8502e0c3cb224bb322de81214ba2570a78294bb0b079c7f12bed464ef",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Land Rover/Land Rover/LAND ROVER ME7.5/F21dc_hs.a2l",
+      "path": "Land Rover.7z!/Land Rover/LAND ROVER ME7.5/F21dc_hs.a2l",
+      "source_archive": "Land Rover.7z",
+      "source_group": "Land Rover",
+      "extension": ".a2l",
+      "size_bytes": 3326121,
+      "sha256": "09eed3bfdaa9aad1f098daab9a11587e3ccacc9f32781f454d3de779c62f8096",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Land Rover/Land Rover/LAND ROVER ME7.5/350090az.org",
+      "path": "Land Rover.7z!/Land Rover/LAND ROVER ME7.5/350090az.org",
+      "source_archive": "Land Rover.7z",
+      "source_group": "Land Rover",
+      "extension": ".org",
+      "size_bytes": 524288,
+      "sha256": "4f2e805e2c50695d09af9c4571d3b92b29a2227741c9f3f64f1a2992a08efb2f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar.contents/05km2x00.a2l",
+      "path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar!/05km2x00.a2l",
+      "source_archive": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar",
+      "source_group": "Maserati",
+      "extension": ".a2l",
+      "size_bytes": 6802587,
+      "sha256": "2fa9fba0a6b4c0bc4ca00f5b04def2aa6022accad785a74474e407f065117407",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar.contents/5km21fr7.hex",
+      "path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar!/5km21fr7.hex",
+      "source_archive": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar",
+      "source_group": "Maserati",
+      "extension": ".hex",
+      "size_bytes": 2523439,
+      "sha256": "e4bcd1d56987e28916917bc46bccbc44a0c5e7572c57368e4e0a42af0ecf3c30",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Maserati/Maserati/MED 17.3.4/Maserati Quattroporte 3.0 V6 Biturbo Bosch MED17.3.4 AWD EU M156N.rar.contents/Maserati Quattroporte 3.0 V6 Biturbo Bosch MED17.3.4 AWD EU M156N.ols",
+      "path": "files/Maserati/Maserati/MED 17.3.4/Maserati Quattroporte 3.0 V6 Biturbo Bosch MED17.3.4 AWD EU M156N.rar!/Maserati Quattroporte 3.0 V6 Biturbo Bosch MED17.3.4 AWD EU M156N.ols",
+      "source_archive": "files/Maserati/Maserati/MED 17.3.4/Maserati Quattroporte 3.0 V6 Biturbo Bosch MED17.3.4 AWD EU M156N.rar",
+      "source_group": "Maserati",
+      "extension": ".ols",
+      "size_bytes": 15654060,
+      "sha256": "330614bd7d93286a5723a2c6716441205a14cad24853ce175ebcee8e05b8c0df",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mazda/Mazda/Mazda 6 GJ 2.2 SKYACTIV-D Denso   SH72546- G892SH01Y5K0 Original/Mazda 6 GJ 2.2 SKYACTIV-D Denso   SH72546- G892SH01Y5K0 Original.ols",
+      "path": "Mazda.7z!/Mazda/Mazda 6 GJ 2.2 SKYACTIV-D Denso   SH72546- G892SH01Y5K0 Original/Mazda 6 GJ 2.2 SKYACTIV-D Denso   SH72546- G892SH01Y5K0 Original.ols",
+      "source_archive": "Mazda.7z",
+      "source_group": "Mazda",
+      "extension": ".ols",
+      "size_bytes": 15966188,
+      "sha256": "d8c2a6c7d8de013fb67d7dcb75d1cb2cf498071bf1e328570e64de75b33d46c8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/McLaren/McLaren/ME 17.8.3/Mclaren MP4-12C  3.8 Turbo Bosch ME17.8.3  - 11M2569CP.01 Original.rar.contents/Mclaren MP4-12C  3.8 Turbo Bosch ME17.8.3  - 11M2569CP.01 Original.ols",
+      "path": "files/McLaren/McLaren/ME 17.8.3/Mclaren MP4-12C  3.8 Turbo Bosch ME17.8.3  - 11M2569CP.01 Original.rar!/Mclaren MP4-12C  3.8 Turbo Bosch ME17.8.3  - 11M2569CP.01 Original.ols",
+      "source_archive": "files/McLaren/McLaren/ME 17.8.3/Mclaren MP4-12C  3.8 Turbo Bosch ME17.8.3  - 11M2569CP.01 Original.rar",
+      "source_group": "McLaren",
+      "extension": ".ols",
+      "size_bytes": 14642850,
+      "sha256": "a94b34b5d6ab9b06be41b967af7b0764f9469806cf9e995c1d08b32daa8dbbf0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/EDC 17C43/MB A 180CDI 1800cc 2011 - BOSCH EDC17C43.rar.contents/MB A 180CDI 1800cc 2011 - BOSCH EDC17C43/51A5_offen.a2l",
+      "path": "files/Mercedes/Mercedes/EDC 17C43/MB A 180CDI 1800cc 2011 - BOSCH EDC17C43.rar!/MB A 180CDI 1800cc 2011 - BOSCH EDC17C43/51A5_offen.a2l",
+      "source_archive": "files/Mercedes/Mercedes/EDC 17C43/MB A 180CDI 1800cc 2011 - BOSCH EDC17C43.rar",
+      "source_group": "Mercedes",
+      "extension": ".a2l",
+      "size_bytes": 15756334,
+      "sha256": "c9a37c24d8516fe5063d2648235609485cc0c98f41e9b538f4cfb4f227630ff8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES ME2.7.1 S600/271-21-0.DAM",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES ME2.7.1 S600/271-21-0.DAM",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".dam",
+      "size_bytes": 1320409,
+      "sha256": "9a607ebf9e54d5e25b6789f2b613a27d67e4a4360f40f91fe0287a43a5d640b3",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES MED17.1/_B_463_166/8d39030t83A0001.hex",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES MED17.1/_B_463_166/8d39030t83A0001.hex",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".hex",
+      "size_bytes": 9896523,
+      "sha256": "d0bd2883258281442926c559b783af521a923ea4743ca9bf491bf1c4dcd0bed3",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MB-1.6-CDI-Siemens-SID307-CARFD400RFD40000-RFYRFD3040000000-Original/MB-1.6-CDI-Siemens-SID307-CARFD400RFD40000-RFYRFD3040000000-Original.ols",
+      "path": "Mercedes.7z!/Mercedes/MB-1.6-CDI-Siemens-SID307-CARFD400RFD40000-RFYRFD3040000000-Original/MB-1.6-CDI-Siemens-SID307-CARFD400RFD40000-RFYRFD3040000000-Original.ols",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".ols",
+      "size_bytes": 9871426,
+      "sha256": "66ad66f9e8c782cfb505d35d7065a6d22e194a1d73ccec05fb1c615e88fc1ca1",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/ME 2.8/351_803.org",
+      "path": "Mercedes.7z!/Mercedes/ME 2.8/351_803.org",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".org",
+      "size_bytes": 524288,
+      "sha256": "14f6ad035ac7678c01788619df41cdbf78ecfad5e2b1d6955c3862973bc19450",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES EDC16C31 270CDI/edc16.s19",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES EDC16C31 270CDI/edc16.s19",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".s19",
+      "size_bytes": 1680547,
+      "sha256": "736a80f2cf71756acce867c3015f483aa7600b19637774707f43d7371e3e4c65",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mini Cooper/Mini Cooper/MINI DDE6.0 R50 1.4D EU4/4MB01420_bmw.a2l",
+      "path": "Mini Cooper.7z!/Mini Cooper/MINI DDE6.0 R50 1.4D EU4/4MB01420_bmw.a2l",
+      "source_archive": "Mini Cooper.7z",
+      "source_group": "Mini Cooper",
+      "extension": ".a2l",
+      "size_bytes": 5767354,
+      "sha256": "fcd20b8732fdda5579a81c639a052cbfd4736f73a1aa6049c90a0ac626ca7ac6",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mini Cooper/Mini Cooper/EDC 17/2096.rar.contents/2096.ols",
+      "path": "files/Mini Cooper/Mini Cooper/EDC 17/2096.rar!/2096.ols",
+      "source_archive": "files/Mini Cooper/Mini Cooper/EDC 17/2096.rar",
+      "source_group": "Mini Cooper",
+      "extension": ".ols",
+      "size_bytes": 9294363,
+      "sha256": "b8230bae219c8a1bcc2670f0788aca071e42ef3d450854bad0e347d7e4b3ef00",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Nissan/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/RFCC_2XHK19BDF1.a2l",
+      "path": "Nissan.7z!/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/RFCC_2XHK19BDF1.a2l",
+      "source_archive": "Nissan.7z",
+      "source_group": "Nissan",
+      "extension": ".a2l",
+      "size_bytes": 3762808,
+      "sha256": "0ad173da11676ef6504bfde507f4c172c45ca3adda1d466a6b13dd61ee5a5d9d",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Nissan/Nissan/Nissan GT-R R35 3.81  V6 BiTurbo DOHC Hitachi  1JF51A SH705822N 7KMOQSUW Original/Nissan GT-R R35 3.81  V6 BiTurbo DOHC Hitachi  1JF51A SH705822N 7KMOQSUW Original.ols",
+      "path": "Nissan.7z!/Nissan/Nissan GT-R R35 3.81  V6 BiTurbo DOHC Hitachi  1JF51A SH705822N 7KMOQSUW Original/Nissan GT-R R35 3.81  V6 BiTurbo DOHC Hitachi  1JF51A SH705822N 7KMOQSUW Original.ols",
+      "source_archive": "Nissan.7z",
+      "source_group": "Nissan",
+      "extension": ".ols",
+      "size_bytes": 1164171,
+      "sha256": "b5da5436608188c0e961df0157588a7cd7fd0abebc5d020b636e3f7fce5b5072",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Nissan/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/9APCTDEM06.s19",
+      "path": "Nissan.7z!/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/9APCTDEM06.s19",
+      "source_archive": "Nissan.7z",
+      "source_group": "Nissan",
+      "extension": ".s19",
+      "size_bytes": 3006464,
+      "sha256": "a3bac2abaffd71fee628419903e9422116047d87663f41148c928668a6613352",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Opel/Opel/delco opel Y14NE-FJNJ-original/Y14NE-FJNJ-original.bin",
+      "path": "Opel.7z!/Opel/delco opel Y14NE-FJNJ-original/Y14NE-FJNJ-original.bin",
+      "source_archive": "Opel.7z",
+      "source_group": "Opel",
+      "extension": ".bin",
+      "size_bytes": 262144,
+      "sha256": "b684829a442e0b7a829483758eeae93cc053abc388e514bbb44f56a3fceb8eab",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar.contents/Opel_EDC17C59_506698.kp",
+      "path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar!/Opel_EDC17C59_506698.kp",
+      "source_archive": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar",
+      "source_group": "Opel",
+      "extension": ".kp",
+      "size_bytes": 630385,
+      "sha256": "e72e5343e09aadb1645d866d2d570b39cb93d7a3abf31baf9f25f6b1c90030e7",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Opel/Opel/EDC 17C59/WinOLS (Opel Corsa-D (M5CSEM0120) - 506698).rar.contents/WinOLS (Opel Corsa-D (M5CSEM0120) - 506698).ols",
+      "path": "files/Opel/Opel/EDC 17C59/WinOLS (Opel Corsa-D (M5CSEM0120) - 506698).rar!/WinOLS (Opel Corsa-D (M5CSEM0120) - 506698).ols",
+      "source_archive": "files/Opel/Opel/EDC 17C59/WinOLS (Opel Corsa-D (M5CSEM0120) - 506698).rar",
+      "source_group": "Opel",
+      "extension": ".ols",
+      "size_bytes": 12126001,
+      "sha256": "fddf8f05039cc88960a428d21fceae8fc08e4c9cdaf29270deb1c4149f2538b0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar.contents/Opel_EDC17C59_506698.ori",
+      "path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar!/Opel_EDC17C59_506698.ori",
+      "source_archive": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar",
+      "source_group": "Opel",
+      "extension": ".ori",
+      "size_bytes": 2097152,
+      "sha256": "13a5ba587ae09bdbccaa328b50c71e1a09c3da416eca561d3fc0a89f28d264d9",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 17CP42/EDC17CP42.rar.contents/EDC17CP42/c79055al01.a2l",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 17CP42/EDC17CP42.rar!/EDC17CP42/c79055al01.a2l",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 17CP42/EDC17CP42.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".a2l",
+      "size_bytes": 15586902,
+      "sha256": "61b7bcee79004aed55cfa0968dfc351236afab6d8777a14da0aec17d61d5bed1",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar.contents/ME 7.4.4/15Tb00000sw.dam",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar!/ME 7.4.4/15Tb00000sw.dam",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".dam",
+      "size_bytes": 2085108,
+      "sha256": "117288b0d65c4e093c047cd99a9bcd6e275c96f32cb3c99d71a88749044ce88a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar.contents/ME 7.4.4/15Tb00000sw.hex",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar!/ME 7.4.4/15Tb00000sw.hex",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".hex",
+      "size_bytes": 1892586,
+      "sha256": "e56bf572983fc77e587d7748d3a34c99fedadd1d8b6e3e9aa7d29067c5f24aac",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar.contents/SID807/PR1870U1.mot",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar!/SID807/PR1870U1.mot",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".mot",
+      "size_bytes": 9814428,
+      "sha256": "27e1303ac16b1224b92d224b58c6ee6925af9aa951acdc0c927355de154481cb",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 15/CITROEN C8 2.0L 16V HDI 79kW-106HP EDC15.rar.contents/CITROEN C8 2.0L 16V HDI 79kW-106HP EDC15.ols",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 15/CITROEN C8 2.0L 16V HDI 79kW-106HP EDC15.rar!/CITROEN C8 2.0L 16V HDI 79kW-106HP EDC15.ols",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/EDC 15/CITROEN C8 2.0L 16V HDI 79kW-106HP EDC15.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".ols",
+      "size_bytes": 3837032,
+      "sha256": "73bca3e1378f650df66a405a366c873dad03ffeac16832da0f63b0236e6030c2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar.contents/S24g8a0.a2l",
+      "path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar!/S24g8a0.a2l",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar",
+      "source_group": "Porsche",
+      "extension": ".a2l",
+      "size_bytes": 6848577,
+      "sha256": "f91a05d17f1ff2f4b39fee81f6f975d395343750a682683f6300ec5b73050684",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar.contents/S24g8a0.BIN",
+      "path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar!/S24g8a0.BIN",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar",
+      "source_group": "Porsche",
+      "extension": ".bin",
+      "size_bytes": 9437184,
+      "sha256": "9b429e00b8e27f80ce7daa37003f87eba003fdf29f1b80d842257939c95dcd04",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/DMG1002AH2C1492_MY19C70 Porsche Cayenne V6T/Cayenne_V6T_GSG/9Y0P_AH46C$dCH40ZF.hex",
+      "path": "Porsche.7z!/Porsche/DMG1002AH2C1492_MY19C70 Porsche Cayenne V6T/Cayenne_V6T_GSG/9Y0P_AH46C$dCH40ZF.hex",
+      "source_archive": "Porsche.7z",
+      "source_group": "Porsche",
+      "extension": ".hex",
+      "size_bytes": 10251407,
+      "sha256": "3d9b2cd3bb19cda94ba4609ac40157dd909d1c0e26fbddd100e9abe2be51dde3",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar.contents/_Ols/cayenne_v6.ols",
+      "path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar!/_Ols/cayenne_v6.ols",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar",
+      "source_group": "Porsche",
+      "extension": ".ols",
+      "size_bytes": 4719557,
+      "sha256": "ef98f97f620b0a3e1e8e3b2e30da3837ce1dd439b92fd61f0a64452201de10fa",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar.contents/K4M2701/A7560000R1.a2l",
+      "path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar!/K4M2701/A7560000R1.a2l",
+      "source_archive": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar",
+      "source_group": "Renault",
+      "extension": ".a2l",
+      "size_bytes": 1131933,
+      "sha256": "9a84b83d14874f6b6e4175d13a42c68ed8b3138080513741e19141db9b104eb8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar.contents/k9k846/83BC109471_70kw_egr_bv5.hex",
+      "path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar!/k9k846/83BC109471_70kw_egr_bv5.hex",
+      "source_archive": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar",
+      "source_group": "Renault",
+      "extension": ".hex",
+      "size_bytes": 613618,
+      "sha256": "9916400690005449b2121c72871c9cda479006ef2535432ffdad9e30aed9ae29",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Renault Twingo 0.9 TCE 90hp Bosch ME17.9.20/Renault Twingo 0.9 TCE 90hp Bosch ME17.9.20.ols",
+      "path": "Renault.7z!/Renault/Renault Twingo 0.9 TCE 90hp Bosch ME17.9.20/Renault Twingo 0.9 TCE 90hp Bosch ME17.9.20.ols",
+      "source_archive": "Renault.7z",
+      "source_group": "Renault",
+      "extension": ".ols",
+      "size_bytes": 9993623,
+      "sha256": "3ce75edb165ff8b88149aafcba1a6a5cd84738f27bf730c53ed96083163deb22",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/EMS3180/Renault Zoe 108.8hp MY18 - Siemens EMS3180.zip.contents/Renault Zoe EMS3180/RH4A101661.s19",
+      "path": "files/Renault/Renault/EMS3180/Renault Zoe 108.8hp MY18 - Siemens EMS3180.zip!/Renault Zoe EMS3180/RH4A101661.s19",
+      "source_archive": "files/Renault/Renault/EMS3180/Renault Zoe 108.8hp MY18 - Siemens EMS3180.zip",
+      "source_group": "Renault",
+      "extension": ".s19",
+      "size_bytes": 346988,
+      "sha256": "988d733a0448fe4d265a864b26d0a3a65a5c8222f8b74d0c0b189bc2f8afe058",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Saab/Saab/ME 9.6/Saab 9-3 - BOSCH ME 9.6.rar.contents/B00lhx000.a2l",
+      "path": "files/Saab/Saab/ME 9.6/Saab 9-3 - BOSCH ME 9.6.rar!/B00lhx000.a2l",
+      "source_archive": "files/Saab/Saab/ME 9.6/Saab 9-3 - BOSCH ME 9.6.rar",
+      "source_group": "Saab",
+      "extension": ".a2l",
+      "size_bytes": 11412364,
+      "sha256": "c88a86d391517f2d24ed5982e50624c6c5a6890db0ed9933134f5b65b1543440",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Saab/Saab/Saab_9-3_II_Typ_YS3F_2.0T_B207_Opel_Z20NET_Vectra_Trionic8/Saab_9-3_II_Typ_YS3F_2.0T_B207_Opel_Z20NET_Vectra_Trionic8.ols",
+      "path": "Saab.7z!/Saab/Saab_9-3_II_Typ_YS3F_2.0T_B207_Opel_Z20NET_Vectra_Trionic8/Saab_9-3_II_Typ_YS3F_2.0T_B207_Opel_Z20NET_Vectra_Trionic8.ols",
+      "source_archive": "Saab.7z",
+      "source_group": "Saab",
+      "extension": ".ols",
+      "size_bytes": 8891033,
+      "sha256": "7407e289b783912411254a7d92cbbedd8043fc68f36ed7d1062f3cad467d6168",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Sennebogen/Sennebogen/CM 2350/B105_ER80091.05_Sennebogen_830E_6.7_D_Cummins.zip.contents/B105_ER80091.05_Sennebogen_830E_6.7_D_Cummins.ols",
+      "path": "files/Sennebogen/Sennebogen/CM 2350/B105_ER80091.05_Sennebogen_830E_6.7_D_Cummins.zip!/B105_ER80091.05_Sennebogen_830E_6.7_D_Cummins.ols",
+      "source_archive": "files/Sennebogen/Sennebogen/CM 2350/B105_ER80091.05_Sennebogen_830E_6.7_D_Cummins.zip",
+      "source_group": "Sennebogen",
+      "extension": ".ols",
+      "size_bytes": 15571848,
+      "sha256": "7109880a563aba96d5aac9feeeb4115533b2979228a5251a71728535bce3e28d",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar.contents/smart15.a2l",
+      "path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar!/smart15.a2l",
+      "source_archive": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar",
+      "source_group": "Smart",
+      "extension": ".a2l",
+      "size_bytes": 11222248,
+      "sha256": "e940c8239ee3967e6a1f354f8f1b862b6f2386098681e65a5f36fa4f5ccb6213",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar.contents/smart15.BIN",
+      "path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar!/smart15.BIN",
+      "source_archive": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar",
+      "source_group": "Smart",
+      "extension": ".bin",
+      "size_bytes": 1048576,
+      "sha256": "766f95c77c5c3941c123d55bfe4a060bc62316c829a089344a4497a1a142cd4f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar.contents/P3069292.dam",
+      "path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar!/P3069292.dam",
+      "source_archive": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar",
+      "source_group": "Smart",
+      "extension": ".dam",
+      "size_bytes": 901567,
+      "sha256": "7f63ccd97733d8cb57b11ddbd0d7522dfe675760879963ff66b466499ae32569",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar.contents/smart15.hex",
+      "path": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar!/smart15.hex",
+      "source_archive": "files/Smart/Smart/EDC 16/Bosch EDC16C33.rar",
+      "source_group": "Smart",
+      "extension": ".hex",
+      "size_bytes": 6101571,
+      "sha256": "aa136fb2343e6e61cd0b95792e5d8cafc668d8cd0d3cd1841c27855af09109e7",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/Smart_Roadster_365163_OLS_Project.rar.contents/Smart_Roadster_365163_OLS_Project.ols",
+      "path": "files/Smart/Smart/Meg 1.1/Smart_Roadster_365163_OLS_Project.rar!/Smart_Roadster_365163_OLS_Project.ols",
+      "source_archive": "files/Smart/Smart/Meg 1.1/Smart_Roadster_365163_OLS_Project.rar",
+      "source_group": "Smart",
+      "extension": ".ols",
+      "size_bytes": 2495064,
+      "sha256": "38f55de650e08c296050de53fa7a67c5b8958fd87db6bda4ddb2c5cea714e966",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar.contents/P3069292.ori",
+      "path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar!/P3069292.ori",
+      "source_archive": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar",
+      "source_group": "Smart",
+      "extension": ".ori",
+      "size_bytes": 32768,
+      "sha256": "deb71a1edb4c736684dcd8b571f7ea3319a4d73b48e6fc542b3578b191c0afd6",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Suzuki/Suzuki/Marelli MJ6F3/WinOLS (DAMOS Suzuki Swift (Original) - 36B4P832).rar.contents/WinOLS (DAMOS Suzuki Swift (Original) - 36B4P832).ols",
+      "path": "files/Suzuki/Suzuki/Marelli MJ6F3/WinOLS (DAMOS Suzuki Swift (Original) - 36B4P832).rar!/WinOLS (DAMOS Suzuki Swift (Original) - 36B4P832).ols",
+      "source_archive": "files/Suzuki/Suzuki/Marelli MJ6F3/WinOLS (DAMOS Suzuki Swift (Original) - 36B4P832).rar",
+      "source_group": "Suzuki",
+      "extension": ".ols",
+      "size_bytes": 4872667,
+      "sha256": "4c758e286a4e0fca710326350d80b437c315a017ab4b9097d3ab0ae314826317",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/RE360050G54/RE360050G54.A2L",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/RE360050G54/RE360050G54.A2L",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".a2l",
+      "size_bytes": 1026681,
+      "sha256": "7cae245c5ee4169bc10aab58d80879b50d3e57f08c51aa8696ec9e4ba92591be",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.5/VAG ME7.5 29F400/ME7.5.bin",
+      "path": "VAG.7z!/VAG/ME 7.5/VAG ME7.5 29F400/ME7.5.bin",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".bin",
+      "size_bytes": 524288,
+      "sha256": "f05531df1c3a40e99d7254f1c38a6fe96b8feba6211a551a4ca501fc0523fa05",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 22 EA890ROB (SC4) SC4800/Daten_20l_49AEx/dcm/SC4800_changed_labels_49AEfF.CDFX",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 22 EA890ROB (SC4) SC4800/Daten_20l_49AEx/dcm/SC4800_changed_labels_49AEfF.CDFX",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".cdfx",
+      "size_bytes": 229841,
+      "sha256": "5f2c5195fe68a60c3e6a5f3b8a552954463ce9f5d3a9b2263e4925a20c54f0c6",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/Audi RS4.rar.contents/41_1_ME7_1_5_6024_02__X23g6_Dst00_240200/NS23g6.dam",
+      "path": "files/VAG/VAG/ME 7.1/Audi RS4.rar!/41_1_ME7_1_5_6024_02__X23g6_Dst00_240200/NS23g6.dam",
+      "source_archive": "files/VAG/VAG/ME 7.1/Audi RS4.rar",
+      "source_group": "VAG",
+      "extension": ".dam",
+      "size_bytes": 2004764,
+      "sha256": "158f5b0e75603889dce1cc481ef55e1f47d824fa8c18e839ab09dbfd9f255e1f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Datensätze/dcm/Neue_Labels_Neutralbedatung/SCFS0031Ce_MISF_Label_2015_10_22_AnGa.DCM",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Datensätze/dcm/Neue_Labels_Neutralbedatung/SCFS0031Ce_MISF_Label_2015_10_22_AnGa.DCM",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 2763,
+      "sha256": "57aa7e8bb33bdb35d1215cf6a6d7b91117ad14e1e030db12cdb17ed091fb8123",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/R8E2_xxxx_HEX-Stände/Audi_Q5NF/2,0lTDI/AQHDNKExx_120kW_evo_MHEV_front/AQHDNKEGH/R8E2_xxxx_AQHDNKEGH_SAA_100KW.hex",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/R8E2_xxxx_HEX-Stände/Audi_Q5NF/2,0lTDI/AQHDNKExx_120kW_evo_MHEV_front/AQHDNKEGH/R8E2_xxxx_AQHDNKEGH_SAA_100KW.hex",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".hex",
+      "size_bytes": 5046864,
+      "sha256": "9e7dadbcf59eb930a2fad7c79903417dc674423c2eea8f1dd22042b7bf733a51",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/Siemens Simos 18.1/SC800H5100000 5G0906259B 0002 Simos 18.1 2.0l TFSI Golf 7R kp Marek/5G0906259B.kp",
+      "path": "VAG.7z!/VAG/Siemens Simos 18.1/SC800H5100000 5G0906259B 0002 Simos 18.1 2.0l TFSI Golf 7R kp Marek/5G0906259B.kp",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".kp",
+      "size_bytes": 1877662,
+      "sha256": "a92c54e4e6277f50f6249a3c1db1ed73d48303b67dbab1af63807097edbaf31b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/05 Various (Sorted By SW)/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2.pdx.contents/EV_ECM20TDI03L906019BD_A01002.odx",
+      "path": "files/VAG/VAG/05 Various (Sorted By SW)/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2.pdx!/EV_ECM20TDI03L906019BD_A01002.odx",
+      "source_archive": "files/VAG/VAG/05 Various (Sorted By SW)/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2/03L906019BD_5220_503991_P598_G3W8_EDC17CP14_2.2.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 2532007,
+      "sha256": "7e69cafc130587d7462b0d5f2aca56b74767fabe51204fc35e63b1733d4d638f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/Audi RS4.rar.contents/1002.ols",
+      "path": "files/VAG/VAG/ME 7.1/Audi RS4.rar!/1002.ols",
+      "source_archive": "files/VAG/VAG/ME 7.1/Audi RS4.rar",
+      "source_group": "VAG",
+      "extension": ".ols",
+      "size_bytes": 1123352,
+      "sha256": "b3837efc248cc04618e46ace929c96b39739c6c2a9f56112d4ff8d7c00bef3b2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1.1/VAG ME7.1.1 AUDI ALLROAD 2.7.rar.contents/Allroad.org",
+      "path": "files/VAG/VAG/ME 7.1.1/VAG ME7.1.1 AUDI ALLROAD 2.7.rar!/Allroad.org",
+      "source_archive": "files/VAG/VAG/ME 7.1.1/VAG ME7.1.1 AUDI ALLROAD 2.7.rar",
+      "source_group": "VAG",
+      "extension": ".org",
+      "size_bytes": 1048576,
+      "sha256": "08006be8be401f0852998302bc732c1c8dca5415f20698b7a7a9122f2fd8cafc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/03 EDC 16/VAG EDC16U31 AUDI A3 1.9TDI OLS/038906016H .ORI",
+      "path": "VAG.7z!/VAG/03 EDC 16/VAG EDC16U31 AUDI A3 1.9TDI OLS/038906016H .ORI",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".ori",
+      "size_bytes": 1048576,
+      "sha256": "4e321de2e62ad67f6232cab13deed60258d265bfa1b31a8a70a1102decbe2601",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.1 SC8 2/48AEd-8L70_X548_E06_174kW_Macan.s19",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 18.1 SC8 2/48AEd-8L70_X548_E06_174kW_Macan.s19",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".s19",
+      "size_bytes": 1310754,
+      "sha256": "3e3a9921e91cd1ce612ad0fc83fa897446b5c7011a02805198dbd495cd548ee0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/opeldelcoe39/Orig was OSE12P V112 Modified for DELCOE39 damos tunerpro.xdf",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/opeldelcoe39/Orig was OSE12P V112 Modified for DELCOE39 damos tunerpro.xdf",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".xdf",
+      "size_bytes": 380213,
+      "sha256": "04c3b461f4182a815f012e35b0dcfefa9202e914f622890a865aa3f90a5fc1de",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Vermeer/Vermeer/EDC 7UC31/WinOLS (Vermeer (Original) - 380697).ols",
+      "path": "Vermeer.7z!/Vermeer/EDC 7UC31/WinOLS (Vermeer (Original) - 380697).ols",
+      "source_archive": "Vermeer.7z",
+      "source_group": "Vermeer",
+      "extension": ".ols",
+      "size_bytes": 12238947,
+      "sha256": "2b5fad97afc9adf63c82d156af1a33d0ea01c4f1a0880f9fba165574d4e46a8e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo ME7/1xEbvsde.a2l",
+      "path": "Volvo.7z!/Volvo/Volvo ME7/1xEbvsde.a2l",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".a2l",
+      "size_bytes": 4108144,
+      "sha256": "8951348a0999ff6a900fb2d221435ed4deeeadb427c7a282372eb62d1caf74bc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/ME 7.0/Bosch ME7.0.rar.contents/F1EBI.BIN",
+      "path": "files/Volvo/Volvo/ME 7.0/Bosch ME7.0.rar!/F1EBI.BIN",
+      "source_archive": "files/Volvo/Volvo/ME 7.0/Bosch ME7.0.rar",
+      "source_group": "Volvo",
+      "extension": ".bin",
+      "size_bytes": 1048576,
+      "sha256": "d6d21cedd61b6d8b82e7e7eee69e3f6839720a87be2c6f9d554dcae1e832c2c5",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo/V70 T5 Damos/Volvo M4.4 11828 204449 -357519 Damos 13(1300.dam).dam",
+      "path": "Volvo.7z!/Volvo/Volvo/V70 T5 Damos/Volvo M4.4 11828 204449 -357519 Damos 13(1300.dam).dam",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".dam",
+      "size_bytes": 515106,
+      "sha256": "d350405c8232620da10208aa412951c21b5a4c25fbdd4923f9fdc7ea8c6d607e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Denso/Volvo 2018 V60 2.0 T3 2018 152.0PS denso.rar.contents/VEP_15C100.hex",
+      "path": "files/Volvo/Volvo/Denso/Volvo 2018 V60 2.0 T3 2018 152.0PS denso.rar!/VEP_15C100.hex",
+      "source_archive": "files/Volvo/Volvo/Denso/Volvo 2018 V60 2.0 T3 2018 152.0PS denso.rar",
+      "source_group": "Volvo",
+      "extension": ".hex",
+      "size_bytes": 8989655,
+      "sha256": "f9abc9082119c5a66ac4cbc0f2f165f5d0169b12684bce1c5ba95885f1868206",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo/V70 T5 Damos/(Volvo V70R (Original) - 357519).ols",
+      "path": "Volvo.7z!/Volvo/Volvo/V70 T5 Damos/(Volvo V70R (Original) - 357519).ols",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".ols",
+      "size_bytes": 938572,
+      "sha256": "c95bdc85c9233add1dee6e713b905ba2aad699e2dc314ba998570bfa997294bb",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Wuling/Wuling/wuling.s19",
+      "path": "Wuling.7z!/Wuling/wuling.s19",
+      "source_archive": "Wuling.7z",
+      "source_group": "Wuling",
+      "extension": ".s19",
+      "size_bytes": 819202,
+      "sha256": "3944c8e10f97df4e128d703e7dcae52a757539db344ddb2124fdadd8492451ee",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/DAF/Delphi DCMI/NC3__1133R03B_/NC3__1133R03B_.A2L",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/DAF/Delphi DCMI/NC3__1133R03B_/NC3__1133R03B_.A2L",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".a2l",
+      "size_bytes": 2446605,
+      "sha256": "0a514a8cf34cfc2119899b333cdd748d2807c643927981c9d3a98494279a9e43",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Peterbilt/Delphi ETC3/1894875_PC22_1201R08.BIN",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Peterbilt/Delphi ETC3/1894875_PC22_1201R08.BIN",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".bin",
+      "size_bytes": 3145728,
+      "sha256": "ab4c8281fd713d2e5ea8a315f51f19a921df04df636db546d8e661f1f7230203",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar.contents/P31533keltrac.dam",
+      "path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar!/P31533keltrac.dam",
+      "source_archive": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar",
+      "source_group": "01 Damos Equpment",
+      "extension": ".dam",
+      "size_bytes": 86984,
+      "sha256": "b0409bab2c7d9f7cc2821401df1e5c6031f88d0b27dacc9e17d8e0e88d2940b4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (New Holland)/EDC 16C39 agri 30xdamos new holland and tractors/EDC 16C39/Case IH Puma 195 _ New Holland T7050 (Power Boost) Tractors 172KW F4DE9684LJ100/8183.hex",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (New Holland)/EDC 16C39 agri 30xdamos new holland and tractors/EDC 16C39/Case IH Puma 195 _ New Holland T7050 (Power Boost) Tractors 172KW F4DE9684LJ100/8183.hex",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".hex",
+      "size_bytes": 5767692,
+      "sha256": "f061a6bcfb59dc8fdfed58394806c7b8a492e12b7cd017eaa73858de94c9554e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Iveco)/WinOLS (Iveco Tector 220 (Original) - 1037374255).ols",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Iveco)/WinOLS (Iveco Tector 220 (Original) - 1037374255).ols",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".ols",
+      "size_bytes": 12167266,
+      "sha256": "f67669aa0192a44293712b20f93fdfd8541a739ad785440ab468d7940cf84683",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/DAF/Delphi DCMI/PC3__1136R04A_/1742437.S19",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/DAF/Delphi DCMI/PC3__1136R04A_/1742437.S19",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".s19",
+      "size_bytes": 323338,
+      "sha256": "244965d2a157961ac725244639151f2269f3a65438c5b167b00b207885a7498c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA M7.3.1 2.0 147/08d0.dam",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA M7.3.1 2.0 147/08d0.dam",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".dam",
+      "size_bytes": 1647385,
+      "sha256": "117e8e3e0671bd592fe232735a4d344c94b9420ee1a247d01319d32450f7efba",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA EDC15C 147 1.9JTD/C7093701.HEX",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA EDC15C 147 1.9JTD/C7093701.HEX",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".hex",
+      "size_bytes": 1389863,
+      "sha256": "0728cefc0c7e205fdb6376818b571cf521cf2791d8c236aef1d7189f5d31a0ae",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA 1.4 TURBO 170 MULTIAIR 8GMF/ALFA 1.4 TURBO 170 MULTIAIR 8GMF.ols",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA 1.4 TURBO 170 MULTIAIR 8GMF/ALFA 1.4 TURBO 170 MULTIAIR 8GMF.ols",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".ols",
+      "size_bytes": 4167618,
+      "sha256": "f499fe11d6db6f1ccb870b2d5c051528e24c4794d9c004e1e4a947ca0ff0e221",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW ME7.2 X5 4.4 V8/E5A0_000.a2l",
+      "path": "BMW.7z!/BMW/BMW ME7.2 X5 4.4 V8/E5A0_000.a2l",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".a2l",
+      "size_bytes": 4348711,
+      "sha256": "dacffa70265bf75bba585be2ffb790a4737d1c659bac106ada9a11ff62a19c03",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/swfl_0000017c_072_003_001.bsw.contents/swfl_0000017c_072_003_001.bin",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/swfl_0000017c_072_003_001.bsw!/swfl_0000017c_072_003_001.bin",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/swfl_0000017c_072_003_001.bsw",
+      "source_group": "BMW",
+      "extension": ".bin",
+      "size_bytes": 707739,
+      "sha256": "689e37046f237e3f2a7fbcceff801a3a9874d69dc12d30658d8b08c400352db0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW M5.2 E39 540I/167_3000.DAM",
+      "path": "BMW.7z!/BMW/BMW M5.2 E39 540I/167_3000.DAM",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".dam",
+      "size_bytes": 482434,
+      "sha256": "a8dc9df72269c229fc95b7e16564d3193d7e84b071a1328ab87ad6205a744db6",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/DME8.6/B58/BN2020/DME861_R1C2A005B/DME861_R1C2A005B.hex",
+      "path": "BMW.7z!/BMW/DME8.6/B58/BN2020/DME861_R1C2A005B/DME861_R1C2A005B.hex",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".hex",
+      "size_bytes": 15677546,
+      "sha256": "189010fe9a3bb2e2fc9442b949778a935edf24e106b9b8dc1dd580fea5ab712a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/03 EDC17xx/BMW EDC17_CP02 P595/BMW E90-E91 320D384361.kp",
+      "path": "BMW.7z!/BMW/03 EDC17xx/BMW EDC17_CP02 P595/BMW E90-E91 320D384361.kp",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".kp",
+      "size_bytes": 6884359,
+      "sha256": "21f089eee31fe2801834ca3df554af2ff5548fd7d70884747a1fe758d3898f44",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/comparam/KWP_BMW_CPS.odx-c",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/comparam/KWP_BMW_CPS.odx-c",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-c",
+      "size_bytes": 111144,
+      "sha256": "44885d032c18d868d0d4b50f07110421ee678dce62ac2181eb5d546aa383a7db",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/COD_UDS.odx-d",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/COD_UDS.odx-d",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-d",
+      "size_bytes": 48185,
+      "sha256": "c6fd42e7de0f3c0b466dec00e3ad9327d33a18d2678226461760590d3a90734d",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/flash/MSD87_6.odx-f",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/flash/MSD87_6.odx-f",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-f",
+      "size_bytes": 8590,
+      "sha256": "d3b535c776917221c5d5f6aab640c1e6bf6a726f3ffd51efc3e7736b195c6f5c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/multipleecujob/PROG_UDS_MEJ.odx-m",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/multipleecujob/PROG_UDS_MEJ.odx-m",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-m",
+      "size_bytes": 43869,
+      "sha256": "761ca09b37bb28a2df7208cb0e82b45e44660d4bb5eb8af21e0c43f539376a59",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/vehicleinfo/F001_08_09_500.odx-v",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/vehicleinfo/F001_08_09_500.odx-v",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-v",
+      "size_bytes": 849336,
+      "sha256": "9485fc5ed10ca17f319d6663ed7f913948813b8175dbdb378ae4fc5eb327c5fd",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSS54/DKP_BMW_3er_M3_211322000901_Original.ols",
+      "path": "BMW.7z!/BMW/Siemens MSS54/DKP_BMW_3er_M3_211322000901_Original.ols",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".ols",
+      "size_bytes": 1409203,
+      "sha256": "7ac36bc67afecb585302b412ef9f0a110b97d5d0d30d8cd20e6f20b99c030ccc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/01 EDC 15/BMW EDC15C E39 530D/4ZB1379.ori",
+      "path": "BMW.7z!/BMW/01 EDC 15/BMW EDC15C E39 530D/4ZB1379.ori",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".ori",
+      "size_bytes": 524288,
+      "sha256": "d7cec145002678eceb6f0ca5fb18074a0096485f35b909023f5f444d465f612e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZF/N54/F01/LEV2_AG_LL_KOREA/866FABZF.s19",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip!/9SN8663S/applik/Index_ZF/N54/F01/LEV2_AG_LL_KOREA/866FABZF.s19",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip",
+      "source_group": "BMW",
+      "extension": ".s19",
+      "size_bytes": 716124,
+      "sha256": "8728f39df311f878825df791c4a85c96dc26bdec875ea6b56e736dc6e5970ef2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar.contents/C125J113_Freemont_customer_full damos/FREEMONT EDC17C49 170CV_1037519867_P1060.a2l",
+      "path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar!/C125J113_Freemont_customer_full damos/FREEMONT EDC17C49 170CV_1037519867_P1060.a2l",
+      "source_archive": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar",
+      "source_group": "Fiat",
+      "extension": ".a2l",
+      "size_bytes": 12623432,
+      "sha256": "1787fe9aa6584909479b204a318063622a3451e98c65c935221e1ff34e216008",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar.contents/C125J113_Freemont_customer_full damos/JCBAHC125X03_HPT.hex",
+      "path": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar!/C125J113_Freemont_customer_full damos/JCBAHC125X03_HPT.hex",
+      "source_archive": "files/Fiat/Fiat/EDC 17C49/FREEMONT EDC17C49 170CV_1037519867.rar",
+      "source_group": "Fiat",
+      "extension": ".hex",
+      "size_bytes": 5638320,
+      "sha256": "074aa5614fc250c5987ceffcf16c7ce5fd5b8960084d87117aff7befa8379223",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/fiat-500-MM9GF/fiat-500-MM9GF/WinOLS (Fiat 500 (mod) - ).kp",
+      "path": "Fiat.7z!/Fiat/fiat-500-MM9GF/fiat-500-MM9GF/WinOLS (Fiat 500 (mod) - ).kp",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".kp",
+      "size_bytes": 10565,
+      "sha256": "65fc04a080ee9f381044006e978ce605f44c29c24620c4c8fb4750bc6f355b8a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Fiat/Fiat/Gearbox/Fiat 500X  1.6 JTD Multijet 120PS - Marelli 8TDC UN16E210 CFC 8TDW.01 - 46338374 52105260-gearbox.ols",
+      "path": "Fiat.7z!/Fiat/Gearbox/Fiat 500X  1.6 JTD Multijet 120PS - Marelli 8TDC UN16E210 CFC 8TDW.01 - 46338374 52105260-gearbox.ols",
+      "source_archive": "Fiat.7z",
+      "source_group": "Fiat",
+      "extension": ".ols",
+      "size_bytes": 10428409,
+      "sha256": "091854bb41fbc0e4144da8ce241b29c3be31032bc23ddfc1f6cfef920c2682be",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/ford fiesta 1.0 med1707 h1b1_14c204_mk/H1B1_14C204_MK.a2l",
+      "path": "Ford.7z!/Ford/ford fiesta 1.0 med1707 h1b1_14c204_mk/H1B1_14C204_MK.a2l",
+      "source_archive": "Ford.7z",
+      "source_group": "Ford",
+      "extension": ".a2l",
+      "size_bytes": 12758184,
+      "sha256": "306b8f9762a59973b4c5d50ad207e5c48be6783680281f163a9059b52329d075",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/MSA 15/MSA15.rar.contents/MSA-15.6  Damos File for Ford Turbo Diesels Vehicles E0392123.dam",
+      "path": "files/Ford/Ford/MSA 15/MSA15.rar!/MSA-15.6  Damos File for Ford Turbo Diesels Vehicles E0392123.dam",
+      "source_archive": "files/Ford/Ford/MSA 15/MSA15.rar",
+      "source_group": "Ford",
+      "extension": ".dam",
+      "size_bytes": 557506,
+      "sha256": "38731a11853c876e0eff5ea530b6d5fed1138a7c31bb2d1a218ca299beff97b2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/MSA 15/MSA15.rar.contents/BE146B05.HEX",
+      "path": "files/Ford/Ford/MSA 15/MSA15.rar!/BE146B05.HEX",
+      "source_archive": "files/Ford/Ford/MSA 15/MSA15.rar",
+      "source_group": "Ford",
+      "extension": ".hex",
+      "size_bytes": 630849,
+      "sha256": "47c65a3c105cb3690be5a4ccad00271bc0a6f17bb70e039178c5149a9773c1d0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/Siemens SID902/Ford_US_F250_6.4L_TD_V8_32V_SID902-904_FS092H3000000__(Original).rar.contents/Ford_US_F250_6.4L_TD_V8_32V_SID902-904_FS092H3000000__(Original).ols",
+      "path": "files/Ford/Ford/Siemens SID902/Ford_US_F250_6.4L_TD_V8_32V_SID902-904_FS092H3000000__(Original).rar!/Ford_US_F250_6.4L_TD_V8_32V_SID902-904_FS092H3000000__(Original).ols",
+      "source_archive": "files/Ford/Ford/Siemens SID902/Ford_US_F250_6.4L_TD_V8_32V_SID902-904_FS092H3000000__(Original).rar",
+      "source_group": "Ford",
+      "extension": ".ols",
+      "size_bytes": 15423427,
+      "sha256": "09586e63706236502a87c745740643887f2c2838c32c5412aef46211c6fc378e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Ford/Ford/FORD Puma/PUMA32c_A2_FRP020_ra.s19",
+      "path": "Ford.7z!/Ford/FORD Puma/PUMA32c_A2_FRP020_ra.s19",
+      "source_archive": "Ford.7z",
+      "source_group": "Ford",
+      "extension": ".s19",
+      "size_bytes": 1292846,
+      "sha256": "3282abc13c2131a670f72703475f5f762e42700a4a43b4bc80d217ff09529991",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Honda/Honda/HONDA EDC15C7 CIVIC 1.7 CDTI OLS/HondaCivic_CTDI.ols",
+      "path": "Honda.7z!/Honda/HONDA EDC15C7 CIVIC 1.7 CDTI OLS/HondaCivic_CTDI.ols",
+      "source_archive": "Honda.7z",
+      "source_group": "Honda",
+      "extension": ".ols",
+      "size_bytes": 6033221,
+      "sha256": "ed49df5765f8fdb65a1b9b8aab0d24034e460bfdb4bea8026f6ffa59b1b11ac4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Hyundai Kia/Hyundai  Kia/Hyundai_TucsonIX__2.0_CRDI_EDC17_517272/Hyundai_TucsonIX__2.0_CRDI_EDC17_517272.ols",
+      "path": "Hyundai Kia.7z!/Hyundai  Kia/Hyundai_TucsonIX__2.0_CRDI_EDC17_517272/Hyundai_TucsonIX__2.0_CRDI_EDC17_517272.ols",
+      "source_archive": "Hyundai Kia.7z",
+      "source_group": "Hyundai Kia",
+      "extension": ".ols",
+      "size_bytes": 14014866,
+      "sha256": "5271505ae19d5e84e82cbd8464ef13e1f5a506cc1a9b5efc38db66f8887c054c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/JAGUAR XK-TYPE DENSO/J_B8N42@@_@41_16K0.a2l",
+      "path": "Jaguar.7z!/Jaguar/JAGUAR XK-TYPE DENSO/J_B8N42@@_@41_16K0.a2l",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".a2l",
+      "size_bytes": 7929419,
+      "sha256": "16b84f36edf545b86b3efbe73a4a0da61a9d01d28dbab6b9d8c418f73b30684f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Jaguar/Jaguar/JAGUAR XK-TYPE DENSO/WinOLS (Jaguar XK-Type (Original) - ).ols",
+      "path": "Jaguar.7z!/Jaguar/JAGUAR XK-TYPE DENSO/WinOLS (Jaguar XK-Type (Original) - ).ols",
+      "source_archive": "Jaguar.7z",
+      "source_group": "Jaguar",
+      "extension": ".ols",
+      "size_bytes": 7663634,
+      "sha256": "24df489a5b08140f7f8d99def6a782802ca7858e7001fdccf14896b25cda7301",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lamborghini/Lamborghini/Lamborghini Gallardo  400907552   400036 Original/Lamborghini Gallardo  400907552   400036 Original .ols",
+      "path": "Lamborghini.7z!/Lamborghini/Lamborghini Gallardo  400907552   400036 Original/Lamborghini Gallardo  400907552   400036 Original .ols",
+      "source_archive": "Lamborghini.7z",
+      "source_group": "Lamborghini",
+      "extension": ".ols",
+      "size_bytes": 8469404,
+      "sha256": "318be1dde7b0d64e786aabe8b4e2aa8664f01c96d85b24c225d25a6572115bbe",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Lancia/Lancia/MED 17.3.1/WinOLS (Lancia DAM Delta III (Original) - )MED17.3.1.rar.contents/WinOLS (Lancia DAM Delta III (Original) - ).ols",
+      "path": "files/Lancia/Lancia/MED 17.3.1/WinOLS (Lancia DAM Delta III (Original) - )MED17.3.1.rar!/WinOLS (Lancia DAM Delta III (Original) - ).ols",
+      "source_archive": "files/Lancia/Lancia/MED 17.3.1/WinOLS (Lancia DAM Delta III (Original) - )MED17.3.1.rar",
+      "source_group": "Lancia",
+      "extension": ".ols",
+      "size_bytes": 6351695,
+      "sha256": "fe2b6f7f62664d62ae5882f2b9cb6171ccac283d05af945c082f2be65bdf6dd5",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar.contents/6gd6cf10.a2l",
+      "path": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar!/6gd6cf10.a2l",
+      "source_archive": "files/Maserati/Maserati/ME 7.3.2/Bosch ME7.3.2.rar",
+      "source_group": "Maserati",
+      "extension": ".a2l",
+      "size_bytes": 6507178,
+      "sha256": "af3a939160265455cbff36c6522ba6de706bdacff7a2a47714c6d6277ea01765",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES DELPHI E 220CDI/NMA48.a2l",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES DELPHI E 220CDI/NMA48.a2l",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".a2l",
+      "size_bytes": 10668469,
+      "sha256": "f9d043d92a4d1d676f50e4a05a7fcd18a21194ab4fa5517fa7549da0498e742b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES MED17.1/_B_463_166/8d39030t83A0006.hex",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES MED17.1/_B_463_166/8d39030t83A0006.hex",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".hex",
+      "size_bytes": 9896808,
+      "sha256": "9b4b93b50890d7c0a8aa0f416ebe989eda08cb0c13e086ebc67fedda722c96e2",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/01 Mercedes Truck/Temic ZGS003/DKP_MB_Actros__E51_Original.ols",
+      "path": "Mercedes.7z!/Mercedes/01 Mercedes Truck/Temic ZGS003/DKP_MB_Actros__E51_Original.ols",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".ols",
+      "size_bytes": 329035,
+      "sha256": "56537a1a751b4c837e2760f8550351a797c6bacb69a6b7b984227a76b6ac1fe3",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Mercedes/Mercedes/MERCEDES MED9 C350CGI/6D14070SS0000.s19",
+      "path": "Mercedes.7z!/Mercedes/MERCEDES MED9 C350CGI/6D14070SS0000.s19",
+      "source_archive": "Mercedes.7z",
+      "source_group": "Mercedes",
+      "extension": ".s19",
+      "size_bytes": 14131234,
+      "sha256": "af17fb3711a1eea30686e99e1397f1f5ca27c84f9c642a44dfeb778a9f8e38d4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Nissan/Nissan/EDC 16/Nissan    Bosch EDC16CP42    EGR.rar.contents/Nissan    Bosch EDC16CP42    EGR.ols",
+      "path": "files/Nissan/Nissan/EDC 16/Nissan    Bosch EDC16CP42    EGR.rar!/Nissan    Bosch EDC16CP42    EGR.ols",
+      "source_archive": "files/Nissan/Nissan/EDC 16/Nissan    Bosch EDC16CP42    EGR.rar",
+      "source_group": "Nissan",
+      "extension": ".ols",
+      "size_bytes": 15683370,
+      "sha256": "22b68e07274631854ac52f1522adc360b9f3f99e92cc88efdb453111498a6a89",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Nissan/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/9APCTDEM07.s19",
+      "path": "Nissan.7z!/Nissan/Hitachi/Nissan Juke 1.6 DIG-T R4 Hitachi - F4M5MDTDE311 S7253331N sh7058/9APCTDEM07.s19",
+      "source_archive": "Nissan.7z",
+      "source_group": "Nissan",
+      "extension": ".s19",
+      "size_bytes": 3006464,
+      "sha256": "765ae323a9c3dcb45f24b1632cfa192398037eaf78360b785bbd46bb31fe956c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar.contents/Opel EDC17C59(best).ols",
+      "path": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar!/Opel EDC17C59(best).ols",
+      "source_archive": "files/Opel/Opel/EDC 17C59/Opel EDC17C59(best).rar",
+      "source_group": "Opel",
+      "extension": ".ols",
+      "size_bytes": 11469591,
+      "sha256": "920302f18bb61938be810e1768615e9046de3c95a919d2ec22a8c7ccfdb7b6dc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar.contents/ME 7.4.4/15Tb00000sw.a2l",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar!/ME 7.4.4/15Tb00000sw.a2l",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/ME 7.4.4/ME 7.4.4.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".a2l",
+      "size_bytes": 5235124,
+      "sha256": "fd785316b3df01e8416a3f253792da2496d0da7b8d59c86367b3d0a02502406a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/Valeo VD46/Valeo VD46_1.2T.rar.contents/E00812_A3AMSAA_0613F.hex",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/Valeo VD46/Valeo VD46_1.2T.rar!/E00812_A3AMSAA_0613F.hex",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/Valeo VD46/Valeo VD46_1.2T.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".hex",
+      "size_bytes": 11024233,
+      "sha256": "9069791f316081176cb718d029037ac9bd4dd1facacb22d840242d67e7516d65",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar.contents/SID807/PR187031.mot",
+      "path": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar!/SID807/PR187031.mot",
+      "source_archive": "files/Peugeot-Citroen/Peugeot-Citroen/Siemens SID807/SID807.rar",
+      "source_group": "Peugeot-Citroen",
+      "extension": ".mot",
+      "size_bytes": 2603548,
+      "sha256": "756b799acc5e5a8decbe54b90e1aacd18f247b15411c5d8ff8b3b6789f7fa3fd",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar.contents/E670_000.a2l",
+      "path": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar!/E670_000.a2l",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar",
+      "source_group": "Porsche",
+      "extension": ".a2l",
+      "size_bytes": 3567825,
+      "sha256": "c11c290f8324318d55ede26deeb1fe553a730c1cf516b00fcdaafcb93d9e07bf",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar.contents/PO GT2 EU 2 6700_682B.BIN",
+      "path": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar!/PO GT2 EU 2 6700_682B.BIN",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/Porsche 911 3600 996 GT2 EU 2005.rar",
+      "source_group": "Porsche",
+      "extension": ".bin",
+      "size_bytes": 9437184,
+      "sha256": "1964f55ce70b9d7459f4d1eff9e4040cbcbcd8699c301028f42a140a0afa5adc",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/MED 17.1.6HY/Porsche Cayenne 3.0tfsi Hybrid MED17.1.6HY 06E906025  507180.rar.contents/MED17.1.6HY 06E906025 06E906023A 507180.HEX",
+      "path": "files/Porsche/Porsche/MED 17.1.6HY/Porsche Cayenne 3.0tfsi Hybrid MED17.1.6HY 06E906025  507180.rar!/MED17.1.6HY 06E906025 06E906023A 507180.HEX",
+      "source_archive": "files/Porsche/Porsche/MED 17.1.6HY/Porsche Cayenne 3.0tfsi Hybrid MED17.1.6HY 06E906025  507180.rar",
+      "source_group": "Porsche",
+      "extension": ".hex",
+      "size_bytes": 10093660,
+      "sha256": "5a2e424da663bd9333eef31c6b574668c8ed14ba611e36ed90f7a45bb9b9c174",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar.contents/_Ols/0261207714.ols",
+      "path": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar!/_Ols/0261207714.ols",
+      "source_archive": "files/Porsche/Porsche/ME 7.1.1/PORSCHE CAYENNE 3200 V6 250CV.rar",
+      "source_group": "Porsche",
+      "extension": ".ols",
+      "size_bytes": 4622999,
+      "sha256": "0f3578e262db013c26b3cf3b751e2af3432f4f4b22d5d48c5e57bcd2332b069f",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar.contents/D4F764SCPS1868/RD3860U0.a2l",
+      "path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar!/D4F764SCPS1868/RD3860U0.a2l",
+      "source_archive": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar",
+      "source_group": "Renault",
+      "extension": ".a2l",
+      "size_bytes": 4800487,
+      "sha256": "442bac806273eb7c323c81c6e86f6f6ed8af053aa17a380944f9a34dc29db0de",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar.contents/V4Y713/64810223F121200000.hex",
+      "path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar!/V4Y713/64810223F121200000.hex",
+      "source_archive": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar",
+      "source_group": "Renault",
+      "extension": ".hex",
+      "size_bytes": 2520958,
+      "sha256": "8cf39f78efc67f6ae162386454c121fcc6be4771fd624150ca7c2b4102679c0a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Renault EDC17 2.0DCI and 1.6DCI edc17C42, EDC17C19/1.6 DCI 130hp RENAULT - BOSCH EDC17C42/RENAULT 1.6 DCI 130hp - BOSCH EDC17C42.ols",
+      "path": "Renault.7z!/Renault/Renault EDC17 2.0DCI and 1.6DCI edc17C42, EDC17C19/1.6 DCI 130hp RENAULT - BOSCH EDC17C42/RENAULT 1.6 DCI 130hp - BOSCH EDC17C42.ols",
+      "source_archive": "Renault.7z",
+      "source_group": "Renault",
+      "extension": ".ols",
+      "size_bytes": 4799408,
+      "sha256": "8545d49e43a4f950441097026d869a10e4ac54f6a412f5ce18226a971daba1b7",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar.contents/D4F784F000090/D8009653.S19",
+      "path": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar!/D4F784F000090/D8009653.S19",
+      "source_archive": "files/Renault/Renault/Various ECU_s/RENAULT NISSAN DACIA.rar",
+      "source_group": "Renault",
+      "extension": ".s19",
+      "size_bytes": 161644,
+      "sha256": "8507e725456b5cb22b8b3b307357f707beefd74c38e3299944e8a455f8514b09",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar.contents/P3074011.dam",
+      "path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar!/P3074011.dam",
+      "source_archive": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar",
+      "source_group": "Smart",
+      "extension": ".dam",
+      "size_bytes": 907248,
+      "sha256": "9c830645158fa97907127887b0e779e1760909abc212cae016857fdf3d17431c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/WinOLS (Smart DAM Roadster 700cc (Original) - 365163)Meg1.1.rar.contents/WinOLS (Smart DAM Roadster 700cc (Original) - 365163).ols",
+      "path": "files/Smart/Smart/Meg 1.1/WinOLS (Smart DAM Roadster 700cc (Original) - 365163)Meg1.1.rar!/WinOLS (Smart DAM Roadster 700cc (Original) - 365163).ols",
+      "source_archive": "files/Smart/Smart/Meg 1.1/WinOLS (Smart DAM Roadster 700cc (Original) - 365163)Meg1.1.rar",
+      "source_group": "Smart",
+      "extension": ".ols",
+      "size_bytes": 3077891,
+      "sha256": "b05a22105ef236ed44d19863583bf16fab0151e59393822a0b1986a876c5eeab",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar.contents/P3074011.ori",
+      "path": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar!/P3074011.ori",
+      "source_archive": "files/Smart/Smart/Meg 1.1/Meg 1.1.rar",
+      "source_group": "Smart",
+      "extension": ".ori",
+      "size_bytes": 524288,
+      "sha256": "3cc4ec8ff1a3c97d11016ee2f99f3fd422698c03db2b224730c2bbe36747c897",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/05 Various (Sorted By SW)/8K0907401_0002_387099_P531_CP3E8_EDC17CP04_4.1/8K0907401_0002_387099_P531_CP3E8_EDC17CP04_4.1.a2l",
+      "path": "VAG.7z!/VAG/05 Various (Sorted By SW)/8K0907401_0002_387099_P531_CP3E8_EDC17CP04_4.1/8K0907401_0002_387099_P531_CP3E8_EDC17CP04_4.1.a2l",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".a2l",
+      "size_bytes": 10977632,
+      "sha256": "4283d3b7d47bb23ab2752ef0eef585f4033d0934683cbf7a896cdaf867e01657",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/MG1CS002 2.6IFX 3,0l V6 TFSI, EA839, AU65 D5 PHEV, 250kW, EU6, AL553E-8Q_4N0907559C_X705/INCA/Prof_IFXDev4_KoVOMo_MG1CS00x_ES891/Prof/FlashDriver.bin",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/MG1CS002 2.6IFX 3,0l V6 TFSI, EA839, AU65 D5 PHEV, 250kW, EU6, AL553E-8Q_4N0907559C_X705/INCA/Prof_IFXDev4_KoVOMo_MG1CS00x_ES891/Prof/FlashDriver.bin",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".bin",
+      "size_bytes": 28672,
+      "sha256": "fcd2b27a3be2e4f53ca931ad9ac5715b43cadf7340cd0f7a7308aa895e6b98fe",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 22 EA890ROB (SC4) SC4800/Daten_20l_49AEx/dcm/SC4800_changed_labels_49AEbP.CDFX",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 22 EA890ROB (SC4) SC4800/Daten_20l_49AEx/dcm/SC4800_changed_labels_49AEbP.CDFX",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".cdfx",
+      "size_bytes": 230883,
+      "sha256": "c411979c2e05c148334c24a1b4019b1d11bd61b5a2dce8e21db67b7b7f76bb34",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/Bosch ME7.1.rar.contents/A19L700.DAM",
+      "path": "files/VAG/VAG/ME 7.1/Bosch ME7.1.rar!/A19L700.DAM",
+      "source_archive": "files/VAG/VAG/ME 7.1/Bosch ME7.1.rar",
+      "source_group": "VAG",
+      "extension": ".dam",
+      "size_bytes": 1574143,
+      "sha256": "5d55ff2312c4b15538ccb48077799ec509a5c73e35b5f8cf082918c11015ab49",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/DMG1002A01C1303_MY17IC0/BASSVRAPPL_RDSG-4-9-0-EA839-V6MoBiT1DK-NPSTMY17IC0-170920.dcm",
+      "path": "VAG.7z!/VAG/DMG1002A01C1303_MY17IC0/BASSVRAPPL_RDSG-4-9-0-EA839-V6MoBiT1DK-NPSTMY17IC0-170920.dcm",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 55696,
+      "sha256": "43f64c514b235ab8cb806bb9962019948574c468924e7e6bc3c58a2c224d6185",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/05 Various (Sorted By SW)/03L906022P_2078_392963_P598_G3V5_EDC17CP14_2.2/03L906022P_2078_392963_P598_G3V5_EDC17CP14_2.2_uncleaned.hex",
+      "path": "VAG.7z!/VAG/05 Various (Sorted By SW)/03L906022P_2078_392963_P598_G3V5_EDC17CP14_2.2/03L906022P_2078_392963_P598_G3V5_EDC17CP14_2.2_uncleaned.hex",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".hex",
+      "size_bytes": 5050389,
+      "sha256": "1721f3dc4b90769ce245ed9afb3d6a8c893909fa7cf401d7f6b292fa5f4c4d22",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/Peugeot 308 1.2T Puretech Valeo VD46/9692164080.kp",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/Peugeot 308 1.2T Puretech Valeo VD46/9692164080.kp",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".kp",
+      "size_bytes": 1672394,
+      "sha256": "b3c74431677f9f887a67a476a36b4a2f8341ce76b8795c70ff738338a85447b0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/05 Various (Sorted By SW)/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5.pdx.contents/BV_TransContrModulUDS_A01013.odx",
+      "path": "files/VAG/VAG/05 Various (Sorted By SW)/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5.pdx!/BV_TransContrModulUDS_A01013.odx",
+      "source_archive": "files/VAG/VAG/05 Various (Sorted By SW)/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5/03L906018AJ_4761_501489_P643_X501_EDC17C46_2.5.pdx",
+      "source_group": "VAG",
+      "extension": ".odx",
+      "size_bytes": 337025,
+      "sha256": "304ecadfac70f7abcc654d195cb09f5e47ec87ba15ab3b192c9c9d16b208b1aa",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI RS4 + A4 1.8T.rar.contents/Audi-A4-18T-ME7.5.ols",
+      "path": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI RS4 + A4 1.8T.rar!/Audi-A4-18T-ME7.5.ols",
+      "source_archive": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI RS4 + A4 1.8T.rar",
+      "source_group": "VAG",
+      "extension": ".ols",
+      "size_bytes": 5158211,
+      "sha256": "fa930714f63f229331950163d715aa298adf14980a9b0d2b64de99e11ff2bc48",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/Audi RS4.rar.contents/41_1_ME7_1_5_6024_02__X23g6_Dst00_240200/RS4.org",
+      "path": "files/VAG/VAG/ME 7.1/Audi RS4.rar!/41_1_ME7_1_5_6024_02__X23g6_Dst00_240200/RS4.org",
+      "source_archive": "files/VAG/VAG/ME 7.1/Audi RS4.rar",
+      "source_group": "VAG",
+      "extension": ".org",
+      "size_bytes": 2097152,
+      "sha256": "71cb9f9cb2766c3ebd851fed34d7c40e9ba3f84ccdc17f7948b17d87b314c7f0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI TT 225.rar.contents/TT_225.ORI",
+      "path": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI TT 225.rar!/TT_225.ORI",
+      "source_archive": "files/VAG/VAG/ME 7.1/VAG ME7.1 AUDI TT 225.rar",
+      "source_group": "VAG",
+      "extension": ".ori",
+      "size_bytes": 524288,
+      "sha256": "e67c9af1232b1b82afacf74f140b6130548162e4b3dbecbf37c4694ca04562ae",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18 (Flashing)/S3SZa-G500_CG_X636_BP01_AVL_grosser _ATL_161114Cal01_2.s19",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 18 (Flashing)/S3SZa-G500_CG_X636_BP01_AVL_grosser _ATL_161114Cal01_2.s19",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".s19",
+      "size_bytes": 1638446,
+      "sha256": "2e2e7c5f9f8c87c5c881f306277b060814162568d99f4004cbbd34a6ca710cf4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo/V70 2.4 Turbo Damos/1xEbvsde.a2l",
+      "path": "Volvo.7z!/Volvo/Volvo/V70 2.4 Turbo Damos/1xEbvsde.a2l",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".a2l",
+      "size_bytes": 4108132,
+      "sha256": "a368a86ab17b86313d763adfb74cc3495ebefc6eee21e616ba4d9b2739929eb7",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/M 4.4/VOLVO M4.4 V70 2.5 SUG.rar.contents/0261204570_1037358289.bin",
+      "path": "files/Volvo/Volvo/M 4.4/VOLVO M4.4 V70 2.5 SUG.rar!/0261204570_1037358289.bin",
+      "source_archive": "files/Volvo/Volvo/M 4.4/VOLVO M4.4 V70 2.5 SUG.rar",
+      "source_group": "Volvo",
+      "extension": ".bin",
+      "size_bytes": 131072,
+      "sha256": "ddaee2534eb5bb4f9c6bcb067ee3a7573ae7fe66bb5aff09070ceb2f18aad995",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo V70R 98 - 0261204449 DAM+BIN/Volvo V70R 98 - 0261204449 DAM+BIN/0261204449_1037357519_Damos13.dam",
+      "path": "Volvo.7z!/Volvo/Volvo V70R 98 - 0261204449 DAM+BIN/Volvo V70R 98 - 0261204449 DAM+BIN/0261204449_1037357519_Damos13.dam",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".dam",
+      "size_bytes": 499467,
+      "sha256": "dccb0c1d4b826ab3eec6a1eda93aefbb2af6f36e6920d58a73112ed04f83cbb0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo/V70 2.4 Turbo Damos/test 53FHE.hex",
+      "path": "Volvo.7z!/Volvo/Volvo/V70 2.4 Turbo Damos/test 53FHE.hex",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".hex",
+      "size_bytes": 1399814,
+      "sha256": "e4666cc54295b10521750ed646dc8ef617acb5829a69494bdb8dbabae74df39c",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Volvo/Volvo/Volvo/V70 2.4 Turbo Damos/S60R.ols",
+      "path": "Volvo.7z!/Volvo/Volvo/V70 2.4 Turbo Damos/S60R.ols",
+      "source_archive": "Volvo.7z",
+      "source_group": "Volvo",
+      "extension": ".ols",
+      "size_bytes": 2693037,
+      "sha256": "8b4bfaa231f6f8719373e8411111b38733389829cc85075ff8427b2ed47aede4",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/DAF/Delphi DCMI/NC1__1133R02__/NC1__1133R02__ old.A2L",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/DAF/Delphi DCMI/NC1__1133R02__/NC1__1133R02__ old.A2L",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".a2l",
+      "size_bytes": 2449389,
+      "sha256": "457f8b257659e10f9d02bc731d142673bf1c85cb9a9c35d1dde72dfa88820f53",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Peterbilt/Delphi ETC3/1935693_PC4_1284P3C.BIN",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Peterbilt/Delphi ETC3/1935693_PC4_1284P3C.BIN",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".bin",
+      "size_bytes": 3145728,
+      "sha256": "bb1bdbbdfefc609cda0b837e672816ade1ca38aa451410a99531e48d57981b5b",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar.contents/p315s46keltrac.dam",
+      "path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar!/p315s46keltrac.dam",
+      "source_archive": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar",
+      "source_group": "01 Damos Equpment",
+      "extension": ".dam",
+      "size_bytes": 96859,
+      "sha256": "b8917e17fb5c46b6698ff8f94c82416b372c8aa25fb59e223ce5dc59e0277de8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (Case IH)/Case IH Maxxum 140 _ New Holland T6070 _ Steyr Profi 6140 104KW F4DE9687RJ00x/8395.hex",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 16C39 (Case IH)/Case IH Maxxum 140 _ New Holland T6070 _ Steyr Profi 6140 104KW F4DE9687RJ00x/8395.hex",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".hex",
+      "size_bytes": 5767692,
+      "sha256": "a56f155866d438b5d429b19caf5b7e277bc27903f0cb9469c4fd56cf892b980a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Iveco)/WinOLS (Iveco Tector 300(Original) - 1037374255).ols",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7UC31 (Iveco)/WinOLS (Iveco Tector 300(Original) - 1037374255).ols",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".ols",
+      "size_bytes": 12164819,
+      "sha256": "703f44a470d88ae437a02b63e7c75f83774352c8d0164534e152bf7be78230f8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/DAF/Delphi DCMI/PC4__1284P3A1A/1945578 PC4__1284P3A1A.S19",
+      "path": "01 Damos Equpment.7z!/01 Damos Equpment/DAF/Delphi DCMI/PC4__1284P3A1A/1945578 PC4__1284P3A1A.S19",
+      "source_archive": "01 Damos Equpment.7z",
+      "source_group": "01 Damos Equpment",
+      "extension": ".s19",
+      "size_bytes": 2611246,
+      "sha256": "3a55a27b502862649b8da312ea62caf505eeacaf475ac48920e35c2dfb26ed5d",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/Alfa Romeo/Alfa Romeo/ALFA EDC15C 147 1.9JTD/C70F4_LD.DAM",
+      "path": "Alfa Romeo.7z!/Alfa Romeo/ALFA EDC15C 147 1.9JTD/C70F4_LD.DAM",
+      "source_archive": "Alfa Romeo.7z",
+      "source_group": "Alfa Romeo",
+      "extension": ".dam",
+      "size_bytes": 1421570,
+      "sha256": "9950d6d17be172b566fc3cf3f7f98061751bbe674c7865e0262f9f368513caa5",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZB/N54/F01/LEV2_AG_LL_KOREA/swfl_0000017e_112_005_012.bsw.contents/swfl_0000017e_112_005_012.bin",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZB/N54/F01/LEV2_AG_LL_KOREA/swfl_0000017e_112_005_012.bsw!/swfl_0000017e_112_005_012.bin",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZB/N54/F01/LEV2_AG_LL_KOREA/swfl_0000017e_112_005_012.bsw",
+      "source_group": "BMW",
+      "extension": ".bin",
+      "size_bytes": 91293,
+      "sha256": "16da4343b37793fdda2a9d895ffd08e60a64c521388e4a514207b8591d71c52a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/BMW M5.2.1 540I/M521.DAM",
+      "path": "BMW.7z!/BMW/BMW M5.2.1 540I/M521.DAM",
+      "source_archive": "BMW.7z",
+      "source_group": "BMW",
+      "extension": ".dam",
+      "size_bytes": 587528,
+      "sha256": "7844b39ddc16e7a216582937a6afb6cee55f67b58675176f42a8e39f4b16a4ae",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/comparam/UDS_BMW_CPS.odx-c",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/comparam/UDS_BMW_CPS.odx-c",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-c",
+      "size_bytes": 95734,
+      "sha256": "e4db7e79e44e311271da7a3d3aa844a32cea4ff25b5c3a901ae09137ef1cca9a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/diaglayer/RK.odx-d",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/diaglayer/RK.odx-d",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-d",
+      "size_bytes": 2582,
+      "sha256": "8f058c9b61a6b9f1fcf874e65a99c618489ad6a9ef26e0983c1dbda63e393bd8",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/DMG1002A01C1303_MY17IC0/Neutralb._DMG1002A01P1303_MY17IC0_V17.2.0-V100.1.0__Q5_ULEV_LK2_Basis_U7IB0f2m4-S35_X725.dcm",
+      "path": "VAG.7z!/VAG/DMG1002A01C1303_MY17IC0/Neutralb._DMG1002A01P1303_MY17IC0_V17.2.0-V100.1.0__Q5_ULEV_LK2_Basis_U7IB0f2m4-S35_X725.dcm",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 2173,
+      "sha256": "5d7b8bb719697728b2d75f29666d4b571d3a0b52992e85a26cf0d64854465544",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar.contents/p315s4Akeltrac.dam",
+      "path": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar!/p315s4Akeltrac.dam",
+      "source_archive": "files/01 Damos Equpment/01 Damos Equpment/Iveco-New Holland-Case IH/EDC 7C1 (New Holland)/EDC 7C1_C2 (New Holland).rar",
+      "source_group": "01 Damos Equpment",
+      "extension": ".dam",
+      "size_bytes": 97882,
+      "sha256": "ca754e59ae27ef88247874ef034257a61956ded7f0c06b61b180ec0e28930ef9",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZE/N54/F01/EU4_AG_LL_Pruefstand/swfl_ffff0020_112_005_015.bsw.contents/swfl_ffff0020_112_005_015.bin",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZE/N54/F01/EU4_AG_LL_Pruefstand/swfl_ffff0020_112_005_015.bsw!/swfl_ffff0020_112_005_015.bin",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8663S.zip.contents/9SN8663S/applik/Index_ZE/N54/F01/EU4_AG_LL_Pruefstand/swfl_ffff0020_112_005_015.bsw",
+      "source_group": "BMW",
+      "extension": ".bin",
+      "size_bytes": 91060,
+      "sha256": "1e57de057128e4817b5b9eef80973398ebe9d5e19404201da4ec9cca89ca60a0",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx.contents/F001_template_002_002_038/odx/src/diaglayer/DME.odx-d",
+      "path": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx!/F001_template_002_002_038/odx/src/diaglayer/DME.odx-d",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N74/9SP8110S.zip.contents/9SP8110S/reprog/F001_DME_MSD87_12.400_000_001.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-d",
+      "size_bytes": 12018,
+      "sha256": "1c82397ed2c70088c665ecf22680d4522746c1fa74e5669077711eeef3a1f975",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/DMG1001A01C1394_MY19F00_ETK/DMG1001A01C1394_MY19F00_ETK/MDG1_ETKS_ProF_AUDI_v2_1_16/Profe/HWConf_Driver.zip.contents/HWConf_Driver/FlashDriverPllOnlyDev4.bin",
+      "path": "files/VAG/VAG/DMG1001A01C1394_MY19F00_ETK/DMG1001A01C1394_MY19F00_ETK/MDG1_ETKS_ProF_AUDI_v2_1_16/Profe/HWConf_Driver.zip!/HWConf_Driver/FlashDriverPllOnlyDev4.bin",
+      "source_archive": "files/VAG/VAG/DMG1001A01C1394_MY19F00_ETK/DMG1001A01C1394_MY19F00_ETK/MDG1_ETKS_ProF_AUDI_v2_1_16/Profe/HWConf_Driver.zip",
+      "source_group": "VAG",
+      "extension": ".bin",
+      "size_bytes": 20480,
+      "sha256": "65cef8bd75e09e28ef332902613eb9f8ca2c5bd9c31749f4c596d1a379a292f9",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Datensätze/dcm/Neue_Labels_Neutralbedatung/SCFS0031Ce_ERRM_Label_2015_10_22_ChSc.DCM",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Datensätze/dcm/Neue_Labels_Neutralbedatung/SCFS0031Ce_ERRM_Label_2015_10_22_ChSc.DCM",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 1084,
+      "sha256": "2e03fcc052d6ddf4eaae4700bc28873da1f676ff8dc584ee62afe9a3aa44785a",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/swfl_0000011a_132_001_000.bsw.contents/swfl_0000011a_132_001_000.bin",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/swfl_0000011a_132_001_000.bsw!/swfl_0000011a_132_001_000.bin",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/swfl_0000011a_132_001_000.bsw",
+      "source_group": "BMW",
+      "extension": ".bin",
+      "size_bytes": 35205,
+      "sha256": "700a65cc7619a14543bbb39b3cf157518916513f1146f3506909d5e848cf8076",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/Simos 16_18 ETK Flashing/ProF/SCG ETK Flashing for CAL Seat/cboot_up.bin",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/Simos 16_18 ETK Flashing/ProF/SCG ETK Flashing for CAL Seat/cboot_up.bin",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".bin",
+      "size_bytes": 4096,
+      "sha256": "e7f5075991d46448aa11d96d149bd4bf248455d7fbd012c7565883c689878032",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Unterlagen/different_variables___73AEb-FS00_C2_X543_MS1.DCM",
+      "path": "VAG.7z!/VAG/06 Various Unsorted/SIMOS 18.5 2,0 TFSI EA888Gen3, AU536 PHEV, 185kW, EU6, AL552E-8Q_4M0906259B_X423/Daten_20l_73AE/Unterlagen/different_variables___73AEb-FS00_C2_X543_MS1.DCM",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 4311,
+      "sha256": "e4e5164340d8694d6fa4d7a232d6f673761650a6a7abc7953bd4e4742f4abc10",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx.contents/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/ACSM.odx-d",
+      "path": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx!/F001_DME__MSD87_6_016_001_012/odx/src/diaglayer/ACSM.odx-d",
+      "source_archive": "files/BMW/BMW/Siemens MSD87/N54/9SN8800S.zip.contents/9SN8800S/reprog/F001_DME__MSD87_6.016_001_012.pdx",
+      "source_group": "BMW",
+      "extension": ".odx-d",
+      "size_bytes": 13672,
+      "sha256": "7ad5d83c463f19a73813a67ce344bb56b3eb26414dbfc417476edea400a3160e",
+      "read_type": "unspecified"
+    },
+    {
+      "sample_path": "files/VAG/VAG/DMG1002A01C1303_MY17IC0/IBN_1303_MY17IC0_neue_Label_HgM_170927.dcm",
+      "path": "VAG.7z!/VAG/DMG1002A01C1303_MY17IC0/IBN_1303_MY17IC0_neue_Label_HgM_170927.dcm",
+      "source_archive": "VAG.7z",
+      "source_group": "VAG",
+      "extension": ".dcm",
+      "size_bytes": 860,
+      "sha256": "234ada3bcb5d136a09cd964915afe32a1dc89cb7d32f288f72044993327546fb",
+      "read_type": "unspecified"
+    }
+  ]
+}

@@ -1,0 +1,1612 @@
+*** Created by ASAP2DAM Version 6.29b 13.09.1999 ***      Modificato per esigenze ELTRAC
+/EPR,[C315],[P_315],DAMPAR_03
+/EAD,$FFFFFFFF
+/EPK,[]
+/PNR,[C315]
+/KNR,[]
+/PRO,[]
+/BEA,[]
+/DST,[],[],[]
+/TEL,[]
+/SPC,40
+/UMR,515
+/UTB,0
+/SRC,181
+/UMV,0
+/PBA,$0
+/UP, []
+/SGB,[]
+/ABL,3
+/RFG,0
+/DAB,8
+/SND,TRGSEGAD $FFFFFFFF
+/SND,DAT_MOD -1
+/SND,TRG_MOD $FFFF
+/SND,DSPTAB 0
+/MCK,PROT_TYP MCMESS
+;
+1,/SPZ,ACCD_DebExcTempDef_C,[Defect time for EXC_TEMP error],1,$8E10EC,$8E10EC
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+2,/SPZ,ACCD_DebExcTempOk_C,[Healing time for EXC_TEMP error],1,$8E10EE,$8E10EE
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+3,/SPZ,ACCD_DebNoLoadDef_C,[Defect time for NO_LOAD error],1,$8E10F0,$8E10F0
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+4,/SPZ,ACCD_DebNoLoadOk_C,[Healing time for NO_LOAD error],1,$8E10F2,$8E10F2
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+5,/SPZ,ACCD_DebNplDef_C,[Defect debounce time for Non-Plausible CAN Msg. error.],1,$8E1102,$8E1102
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+6,/SPZ,ACCD_DebNplOK_C,[Intact  debounce time for CAN Msg. Non-Plausible error.],1,$8E1104,$8E1104
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+7,/SPZ,ACCD_DebShortCircBatDef_C,[Defect time for SHORT_CIRC_BAT error],1,$8E10F4,$8E10F4
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+8,/SPZ,ACCD_DebShortCircBatOk_C,[Healing time for SHORT_CIRC_BAT error],1,$8E10F6,$8E10F6
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+9,/SPZ,ACCD_DebShortCircGndDef_C,[Defect time for SHORT_CIRC_GND error],1,$8E10F8,$8E10F8
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+10,/SPZ,ACCD_DebShortCircGndOk_C,[Healing time for SHORT_CIRC_GND error],1,$8E10FA,$8E10FA
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+11,/SPZ,ACCD_DebSigDef_C,[debounce time (error) for CAN signal defect],1,$8E1106,$8E1106
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+12,/SPZ,ACCD_DebSigOk_C,[debounce time (healing) for CAN singal defect],1,$8E1108,$8E1108
+/SPW,438,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+13,/SPZ,ACCD_numDia_C,[application parameter for AC compressor diagnostic signal],1,$8E10FC,$8E10FC
+/SPW,219,1,0,23
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+14,/SPZ,ACCD_numDioIn_C,[application parameter for AC main switch],1,$8E110E,$8E110E
+/SPW,221,1,0,17
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+15,/SPZ,ACCD_numDioOut_C,[application parameter for AC compressor signal],1,$8E10FD,$8E10FD
+/SPW,223,1,0,14
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+16,/SPZ,ACCD_stDflVal_C,[Default value for AC present,in case of DSM errors.],1,$8E110F,$8E110F
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+17,/SPZ,ACCD_stDigInvOut_C,[AC digital output invert information],1,$8E10FE,$8E10FE
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+18,/SPZ,ACCD_stMnSwtInvIn_C,[Main AC switch invert information],1,$8E1110,$8E1110
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+19,/SPZ,ACCD_stPwrStgActv_C,[specification of deactivation behaviour of the power stage],1,$8E10FF,$8E10FF
+/SPW,243,1,0,255
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+20,/SPZ,ACCD_stPwrStgDia_C,[specification of diagnostics deactivation behaviour of the power stage],1,$8E1100,$8E1100
+/SPW,243,1,0,255
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+21,/SPZ,ACCD_swtSigMnSwtVal_C,[Signal A/C main switch via digital input (0) or CAN (1)],1,$8E1111,$8E1111
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+22,/SPZ,ACCD_tiMnSwtDebNeg_C,[debounce time for negative edge of main AC switch],1,$8E110A,$8E110A
+/SPW,384,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+23,/SPZ,ACCD_tiMnSwtDebPos_C,[debounce time for positive edge of main AC switch],1,$8E110C,$8E110C
+/SPW,384,2,0,655350
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+24,/SPZ,AccPed_drAPPUnFltLim_C,[threshold for drAPP/dt to skip plausibility check APP/Brk],1,$8E1114,$8E1114
+/SPW,268,-2,0,5000
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+25,/SPZ,AccPed_drLimDwn_C,[delta ratio to step down AccPed ratio on unplausibility accped-brake],1,$8E111C,$8E111C
+/SPW,328,4,0,799999.999814
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+26,/SPZ,AccPed_drLimUp_C,[delta ratio to step up AccPed ratio on healing or detection of unplausibilty accped-brake],1,$8E1118,$8E1118
+/SPW,328,4,0,799999.999814
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+27,/SPZ,AccPed_nErr_C,[substitute value of low idle set point on AccPed error],1,$8E1120,$8E1120
+/SPW,62,-2,0,6000
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+28,/SPZ,AccPed_nLimNMR_C,[Engine speed limit in not monitored range],1,$8E1122,$8E1122
+/SPW,62,-2,0,6000
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+29,/SPZ,AccPed_nLim_C,[threshold for engine speed to skip security check],1,$8E1124,$8E1124
+/SPW,62,-2,0,6000
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+30,/SPZ,AccPed_nSecCase_C,[substitute value of low idle set point on unplausibility AccPed-Brake],1,$8E1126,$8E1126
+/SPW,62,-2,0,6000
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+31,/SPZ,AccPed_rChkdVal_C,[AccPed ratio after security check],1,$8E3026,$8E3026
+/SPW,270,-2,0,100
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+32,/SPZ,AccPed_rErrValPlaus_C,[substitute value for AccPed ratio on security case],1,$8E112C,$8E112C
+/SPW,270,-2,0,100
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+33,/SPZ,AccPed_rThPlaus_C,[Threshold for enabling AccPed plausibility check],1,$8E112E,$8E112E
+/SPW,270,-2,0,100
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+34,/SPZ,AccPed_rThresPrp_C,[Threshold between overrun and propulsion],1,$8E1130,$8E1130
+/SPW,270,-2,0,100
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+35,/SPZ,AccPed_rThresSfty_C,[Threshold for the activation of the plausibility check AccPed - brake],1,$8E1132,$8E1132
+/SPW,270,-2,0,100
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+36,/SPZ,AccPed_rZero_C,[ratio of APP,below which the resulting fuel quantity should be zero],1,$8E1134,$8E1134
+/SPW,270,-2,0,399.9878
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+37,/SPZ,AccPed_swtPlausCheck_C,[1:unplausibility check released],1,$8E1136,$8E1136
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+38,/SPZ,AccPed_swtRChkdVal_C,[switch for remote control of desired PWG value],1,$8E3028,$8E3028
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+39,/SPZ,AccPed_swtRstCon_C,[1: Reset unplausibility on AccPed OR Brake],1,$8E1137,$8E1137
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+40,/SPZ,AccPed_swtVehDynReqd_C,[1: check for vehicle dynamics intervention active],1,$8E1138,$8E1138
+/SPW,241,1,0,1
+/SPX,0,0,0,0,0
+/SPY,0,0,0,0,0
+/FKX,0,0,0
+/FKY,0,0,0
+/ABL,0;
+1,/REG,Acc,[vehicle acceleration],6,0,[m/s^2],0,5,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+2,/REG,Acc_@@_2_7,[vehicle acceleration],6,0,[m/s^2],2,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+3,/REG,AirMassPerCyl,[air mass per cylinder],6,0,[mg/Hub],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+4,/REG,AirMassPerCyl_@@_4_7,[air mass per cylinder],6,0,[mg/Hub],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+5,/REG,AirMassPerTime,[air mass flow],6,0,[Kg/h],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+6,/REG,AirMassPerTime_@@_4_7,[air mass flow],6,0,[Kg/h],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+7,/REG,AirVolPerTime,[Float conversion formula for air volume flow],6,0,[m^3/h],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+8,/REG,AirVolPerTime_@@_4_7,[Float conversion formula for air volume flow],6,0,[m^3/h],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+9,/REG,AngleCaS,[camshaft angle],6,0,[deg CaS],1,5,-384,383.98828125
+/REP,85.333333333333,0,0,1,0,0;
+10,/REG,AngleCaS_@@_3_7,[camshaft angle],6,0,[deg CaS],3,7,-384,383.98828125
+/REP,85.333333333333,0,0,1,0,0;
+11,/REG,AngleCrS,[crankshaft angle],6,0,[deg CrS],1,5,-768,767.9765625
+/REP,42.666666666667,0,0,1,0,0;
+12,/REG,AngleCrS_@@_2_7,[crankshaft angle],6,0,[deg CrS],2,7,-768,767.9765625
+/REP,42.666666666667,0,0,1,0,0;
+13,/REG,AngleCrS_@@_3_7,[crankshaft angle],6,0,[deg CrS],3,7,-768,767.9765625
+/REP,42.666666666667,0,0,1,0,0;
+14,/REG,AngleCrS_@_SL,[crankshaft angle],6,0,[deg CrS],1,5,-50331648,50331647.976562
+/REP,42.666666666667,0,0,1,0,0;
+15,/REG,AngleCrS_@_SL_@@_3_12,[crankshaft angle],6,0,[deg CrS],3,12,-50331648,50331647.976562
+/REP,42.666666666667,0,0,1,0,0;
+16,/REG,AngleCrS_@_UW,[crankshaft angle],6,0,[deg CrS],1,5,0,1535.9765625
+/REP,42.666666666667,0,0,1,0,0;
+17,/REG,AngleCrS_@_UW_@@_3_7,[crankshaft angle],6,0,[deg CrS],3,7,0,1535.9765625
+/REP,42.666666666667,0,0,1,0,0;
+18,/REG,ASD_GvrnDT1Kd_float,[derivative gain (engine speed EngN to engine torque Trq)],6,0,[(Nm/rpm)^0.5],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+19,/REG,ASD_GvrnDT1Kd_float_@@_1_9,[derivative gain (engine speed EngN to engine torque Trq)],6,0,[(Nm/rpm)^0.5],1,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+20,/REG,ASD_GvrnDT1Kd_float_@@_3_9,[derivative gain (engine speed EngN to engine torque Trq)],6,0,[(Nm/rpm)^0.5],3,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+21,/REG,ASD_GvrnDT1T1_float,[time constant T1 (in s) for PT1,DT1 in ASD],6,0,[s],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+22,/REG,ASD_GvrnDT1T1_float_@@_1_9,[time constant T1 (in s) for PT1,DT1 in ASD],6,0,[s],1,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+23,/REG,ASD_GvrnDT1T1_float_@@_3_9,[time constant T1 (in s) for PT1,DT1 in ASD],6,0,[s],3,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+24,/REG,Can,[Conversion factor for Can related quantities],6,0,[-],0,5,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+25,/REG,Can_@@_1_8,[Conversion factor for Can related quantities],6,0,[-],1,8,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+26,/REG,ClassTrigger,[verbal conversion for DSM_Class%TFlc_C and DSM_Class%THlc_C],10,1,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+27,/REG,ClassTriggerTDlc,[verbal conversion for DSM_Class%TDlc_C and DSM_Class%TDlcPen_C],10,2,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+28,/REG,ClassTriggerTDlc_@@_1_12,[verbal conversion for DSM_Class%TDlc_C and DSM_Class%TDlcPen_C],10,2,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+29,/REG,ClassTrigger_@@_1_12,[verbal conversion for DSM_Class%TFlc_C and DSM_Class%THlc_C],10,1,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+30,/REG,CoeffA,[Coefficient A in parable dTrq = A * Trq^2 + Trq],6,0,[1/(s*Nm)],1,5,-160,159.9951171875
+/REP,204.8,0,0,1,0,0;
+31,/REG,CoeffA_@@_3_7,[Coefficient A in parable dTrq = A * Trq^2 + Trq],6,0,[1/(s*Nm)],3,7,-160,159.9951171875
+/REP,204.8,0,0,1,0,0;
+32,/REG,Curr,[current],6,0,[mA],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+33,/REG,Curr_@@_4_7,[current],6,0,[mA],4,7,-32768,32767
+/REP,1,0,0,1,0,0;
+34,/REG,Curr_@@_5_7,[current],6,0,[mA],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+35,/REG,default,[],6,0,[],3,5,0,255
+/REP,1,0,0,1,0,0;
+36,/REG,defaultAscii,[],6,0,[],3,5,0,255
+/REP,1,0,0,1,0,0;
+37,/REG,default_@@_1_4,[],6,0,[],1,4,0,255
+/REP,1,0,0,1,0,0;
+38,/REG,default_@@_3_4,[],6,0,[],3,4,0,255
+/REP,1,0,0,1,0,0;
+39,/REG,dFlConsum,[derivation of fuel consumption],6,0,[l/h/s],1,5,0,2.55
+/REP,100,0,0,1,0,0;
+40,/REG,DfpName,[Verbal conversion for dfp numbers],6,0,[[-]],2,5,0,65535
+/REP,1,0,0,1,0,0;
+41,/REG,DfpName_@@_3_12,[Verbal conversion for dfp numbers],6,0,[[-]],3,12,0,65535
+/REP,1,0,0,1,0,0;
+42,/REG,Dist_20ms,[distance by summation vehicle speed (Vel/VelSI) in 20 ms cycle],6,0,[m],0,6,-119304.64711111,119304.64705556
+/REP,18000,0,0,1,0,0;
+43,/REG,Dist_20ms_@@_6_12,[distance by summation vehicle speed (Vel/VelSI) in 20 ms cycle],6,0,[m],6,12,-119304.64711111,119304.64705556
+/REP,18000,0,0,1,0,0;
+44,/REG,dn_dZ20,[engine acceleration per time (dn/dt) every 20ms],6,0,[rpm/s],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+45,/REG,dn_dZ20_@@_4_7,[engine acceleration per time (dn/dt) every 20ms],6,0,[rpm/s],4,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+46,/REG,dn_dZ20_@@_6_7,[engine acceleration per time (dn/dt) every 20ms],6,0,[rpm/s],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+47,/REG,dTrq,[conversion formula for dTrq/dTime],6,0,[Nm/s],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+48,/REG,dTrqPrp_20ms,[slope of propulsional torque in 20 ms cycle],6,0,[Nm/s],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+49,/REG,dTrqPrp_20ms_@@_6_7,[slope of propulsional torque in 20 ms cycle],6,0,[Nm/s],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+50,/REG,dTrq_@@_4_7,[conversion formula for dTrq/dTime],6,0,[Nm/s],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+51,/REG,dTrq_@_SL,[conversion formula for dTrq/dTime],6,0,[Nm/s],2,5,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+52,/REG,dTrq_@_SL_@@_9_12,[conversion formula for dTrq/dTime],6,0,[Nm/s],9,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+53,/REG,DtyCyc,[duty cycle],6,0,[%],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+54,/REG,DtyCyc_@@_3_7,[duty cycle],6,0,[%],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+55,/REG,dVel_20ms,[slope of vehicle speed in 20 ms cycle],6,0,[(km/h)/s],2,5,0,127.5
+/REP,2,0,0,1,0,0;
+56,/REG,Dxs,[Percentage for DXs (-100% ... 100%)],6,0,[%],0,6,-0.8192,0.819175
+/REP,40000,0,0,1,0,0;
+57,/REG,Dxs_@@_1_8,[Percentage for DXs (-100% ... 100%)],6,0,[%],1,8,-0.8192,0.819175
+/REP,40000,0,0,1,0,0;
+58,/REG,EGTSwt,[compu method EGT ramp switch ( 1/ 1000* 2^14 )],6,0,[-],0,9,0,262.14399993896
+/REP,16384000,0,0,1,0,0;
+59,/REG,EGTSwt_@@_3_12,[compu method EGT ramp switch ( 1/ 1000* 2^14 )],6,0,[-],3,12,0,262.14399993896
+/REP,16384000,0,0,1,0,0;
+60,/REG,EngN,[engine speed],6,0,[rpm],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+61,/REG,EngN_@@_3_7,[engine speed],6,0,[rpm],3,7,-32768,32767
+/REP,1,0,0,1,0,0;
+62,/REG,EngN_@@_4_7,[engine speed],6,0,[rpm],4,7,-32768,32767
+/REP,1,0,0,1,0,0;
+63,/REG,EngN_@@_5_7,[engine speed],6,0,[rpm],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+64,/REG,EngN_@_UW,[engine speed],6,0,[rpm],3,5,0,65535
+/REP,1,0,0,1,0,0;
+65,/REG,EngN_@_UW_@@_3_7,[engine speed],6,0,[rpm],3,7,0,65535
+/REP,1,0,0,1,0,0;
+66,/REG,EngN_@_UW_@@_4_7,[engine speed],6,0,[rpm],4,7,0,65535
+/REP,1,0,0,1,0,0;
+67,/REG,EngN_float,[formula for engine-speed (floating-point)],6,0,[rpm],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+68,/REG,EngN_float_@@_4_9,[formula for engine-speed (floating-point)],6,0,[rpm],4,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+69,/REG,EngN_HiRes,[engine speed,higher resolution then EngN],6,0,[rpm],1,5,-67108864,67108863.96875
+/REP,32,0,0,1,0,0;
+70,/REG,EngN_HiRes_@@_8_12,[engine speed,higher resolution then EngN],6,0,[rpm],8,12,-67108864,67108863.96875
+/REP,32,0,0,1,0,0;
+71,/REG,EngTempFldSel,[Verbal conversion for selection out of engine temperature field Eng_tFld],10,20,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+72,/REG,EngTempFldSel_@@_1_12,[Verbal conversion for selection out of engine temperature field Eng_tFld],10,20,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+73,/REG,Eta,[conversion formula for the torque to q conversion formula],6,0,[Nm/(mg/cyc)],1,5,-256,255.9921875
+/REP,128,0,0,1,0,0;
+74,/REG,Eta_@@_1_7,[conversion formula for the torque to q conversion formula],6,0,[Nm/(mg/cyc)],1,7,-256,255.9921875
+/REP,128,0,0,1,0,0;
+75,/REG,Eta_@@_3_7,[conversion formula for the torque to q conversion formula],6,0,[Nm/(mg/cyc)],3,7,-256,255.9921875
+/REP,128,0,0,1,0,0;
+76,/REG,Fact,[factor with resolution 1 / 8192,mainly used for factor range 0...1],6,0,[-],0,5,-4,3.9998779296875
+/REP,8192,0,0,1,0,0;
+77,/REG,Fact1,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,5,-256,255.9921875
+/REP,128,0,0,1,0,0;
+78,/REG,Fact1_@@_1_7,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,7,-256,255.9921875
+/REP,128,0,0,1,0,0;
+79,/REG,Fact1_@@_1_8,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,8,-256,255.9921875
+/REP,128,0,0,1,0,0;
+80,/REG,Fact1_@@_2_7,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],2,7,-256,255.9921875
+/REP,128,0,0,1,0,0;
+81,/REG,Fact1_@@_3_7,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],3,7,-256,255.9921875
+/REP,128,0,0,1,0,0;
+82,/REG,Fact1_@_SB,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,5,-1,0.9921875
+/REP,128,0,0,1,0,0;
+83,/REG,Fact1_@_SB_@@_1_4,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,4,-1,0.9921875
+/REP,128,0,0,1,0,0;
+84,/REG,Fact1_@_SL,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],1,5,-16777216,16777215.992188
+/REP,128,0,0,1,0,0;
+85,/REG,Fact1_@_SL_@@_3_12,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],3,12,-16777216,16777215.992188
+/REP,128,0,0,1,0,0;
+86,/REG,Fact1_@_SL_@@_8_12,[factor with resolution 0.01 (100 times higher range then Fact)],6,0,[-],8,12,-16777216,16777215.992188
+/REP,128,0,0,1,0,0;
+87,/REG,Fact2,[factor with resolution 0.001,used for factor range 0...5,46117],6,0,[-],1,5,0,15.9375
+/REP,16,0,0,1,0,0;
+88,/REG,Fact2_@@_2_4,[factor with resolution 0.001,used for factor range 0...5,46117],6,0,[-],2,4,0,15.9375
+/REP,16,0,0,1,0,0;
+89,/REG,FactHigh,[factor with resolution 1/4096,mainly used for factor range 0.1...10],6,0,[-],0,5,0,0.0311279296875
+/REP,8192,0,0,1,0,0;
+90,/REG,FactLow,[factor with resolution 1/1024,mainly used for factor range 1...50],6,0,[-],0,5,0,0.0311279296875
+/REP,8192,0,0,1,0,0;
+91,/REG,Fact_@@_1_7,[factor with resolution 1 / 8192,mainly used for factor range 0...1],6,0,[-],1,7,-4,3.9998779296875
+/REP,8192,0,0,1,0,0;
+92,/REG,Fact_@_UW,[factor with resolution 1 / 8192,mainly used for factor range 0...1],6,0,[-],0,5,0,7.9998779296875
+/REP,8192,0,0,1,0,0;
+93,/REG,Fact_@_UW_@@_1_7,[factor with resolution 1 / 8192,mainly used for factor range 0...1],6,0,[-],1,7,0,7.9998779296875
+/REP,8192,0,0,1,0,0;
+94,/REG,Fact_Inc,[increment/gap plausibility window factor],6,0,[-],1,5,-128,127.99609375
+/REP,256,0,0,1,0,0;
+95,/REG,Fact_Inc_@@_1_7,[increment/gap plausibility window factor],6,0,[-],1,7,-128,127.99609375
+/REP,256,0,0,1,0,0;
+96,/REG,fac_CrdShN,[factor for ratio of shaft speed],6,0,[rpm/km/h],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+97,/REG,fac_CrdShN_@@_2_7,[factor for ratio of shaft speed],6,0,[rpm/km/h],2,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+98,/REG,FBC_GvrnIKi_float,[Integral-factor for FBC-Governor],6,0,[mg/((1/min^2)*s)],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+99,/REG,FBC_GvrnIKi_float_@@_1_9,[Integral-factor for FBC-Governor],6,0,[mg/((1/min^2)*s)],1,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+100,/REG,FBC_GvrnPKp_float,[Proportional-factor for FBC-Governor],6,0,[mg/(1/min^2)],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+101,/REG,FBC_GvrnPKp_float_@@_1_9,[Proportional-factor for FBC-Governor],6,0,[mg/(1/min^2)],1,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+102,/REG,FBC_LrnState,[states for FBC state-machine],10,19,[-],2,5,0,0
+/REP,0,0,0,0,0,0;
+103,/REG,FBC_LrnState_@@_1_12,[states for FBC state-machine],10,19,[-],1,12,0,0
+/REP,0,0,0,0,0,0;
+104,/REG,FCMChkCause,[verbal conversion for message for DSM internal usage (assistance at DSM problemes)],10,18,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+105,/REG,FCMChkCause_@@_2_12,[verbal conversion for message for DSM internal usage (assistance at DSM problemes)],10,18,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+106,/REG,Fdbk_Nm2rpm,[Conversion from propalsion torque to engine speed (Governor feedback)],6,0,[rpm/Nm],0,6,-2.5,2.4999237060547
+/REP,13107.2,0,0,1,0,0;
+107,/REG,Fdbk_Nm2rpm_@@_1_7,[Conversion from propalsion torque to engine speed (Governor feedback)],6,0,[rpm/Nm],1,7,-2.5,2.4999237060547
+/REP,13107.2,0,0,1,0,0;
+108,/REG,FidName,[verbal conversion for Fid-names],6,0,[[-]],2,5,0,65535
+/REP,1,0,0,1,0,0;
+109,/REG,FidName_@@_5_12,[verbal conversion for Fid-names],6,0,[[-]],5,12,0,65535
+/REP,1,0,0,1,0,0;
+110,/REG,FidScdExName,[Verbal conversion for exclusion reasons],10,8,[[-]],2,5,0,0
+/REP,0,0,0,0,0,0;
+111,/REG,FidScdExName_@@_3_12,[Verbal conversion for exclusion reasons],10,8,[[-]],3,12,0,0
+/REP,0,0,0,0,0,0;
+112,/REG,FidScdName,[Verbal conversion for scheduled fid numbers],10,16,[[-]],2,5,0,0
+/REP,0,0,0,0,0,0;
+113,/REG,FidScdName_@@_1_12,[Verbal conversion for scheduled fid numbers],10,16,[[-]],1,12,0,0
+/REP,0,0,0,0,0,0;
+114,/REG,FidScdWTTName,[Verbal conversion for scheduled fids with their window time table activation mode],10,15,[[-]],2,5,0,0
+/REP,0,0,0,0,0,0;
+115,/REG,FidScdWTTName_@@_3_12,[Verbal conversion for scheduled fids with their window time table activation mode],10,15,[[-]],3,12,0,0
+/REP,0,0,0,0,0,0;
+116,/REG,FlConsum2_l_h,[Umrechnung for fuel consumption in Litres/Hour],6,0,[l/h],1,5,0,3276.75
+/REP,20,0,0,1,0,0;
+117,/REG,FlConsum2_l_h_@@_4_7,[Umrechnung for fuel consumption in Litres/Hour],6,0,[l/h],4,7,0,3276.75
+/REP,20,0,0,1,0,0;
+118,/REG,FlConsum_l_h,[fuel consumption],6,0,[l/h],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+119,/REG,FlConsum_l_h_@@_3_7,[fuel consumption],6,0,[l/h],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+120,/REG,FlConsum_l_h_@_UW,[fuel consumption],6,0,[l/h],1,5,0,655.35
+/REP,100,0,0,1,0,0;
+121,/REG,FlConsum_l_h_@_UW_@@_3_7,[fuel consumption],6,0,[l/h],3,7,0,655.35
+/REP,100,0,0,1,0,0;
+122,/REG,FlConsum_ul,[fuel consumption integral (in micro liter)],6,0,[ul],3,5,0,255
+/REP,1,0,0,1,0,0;
+123,/REG,FlConsum_ul_20ms,[fuel consumption integral (in micro liter per 20ms)],6,0,[ul/20ms],3,5,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+124,/REG,FlConsum_ul_20ms_@@_10_12,[fuel consumption integral (in micro liter per 20ms)],6,0,[ul/20ms],10,12,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+125,/REG,InjMass,[injection mass],6,0,[mg/hub],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+126,/REG,InjMassCyc,[injection mass per cycle (mg/cycle)],6,0,[mg/cyc],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+127,/REG,InjMassCyc_@@_3_7,[injection mass per cycle (mg/cycle)],6,0,[mg/cyc],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+128,/REG,InjMassInj,[injection mass per injection (mg/injection)],6,0,[mg/inj],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+129,/REG,InjMassInj_@@_2_7,[injection mass per injection (mg/injection)],6,0,[mg/inj],2,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+130,/REG,InjMassInj_@@_3_7,[injection mass per injection (mg/injection)],6,0,[mg/inj],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+131,/REG,InjMass_@@_3_7,[injection mass],6,0,[mg/hub],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+132,/REG,InjQnt,[injection fuel quantity per stroke],6,0,[mm^3/hub],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+133,/REG,InjQntInj,[injection fuel quantity of single injection],6,0,[mm^3/inj],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+134,/REG,InjQntInj_@@_1_7,[injection fuel quantity of single injection],6,0,[mm^3/inj],1,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+135,/REG,InjQntInj_@@_2_7,[injection fuel quantity of single injection],6,0,[mm^3/inj],2,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+136,/REG,InjQntInj_@@_3_7,[injection fuel quantity of single injection],6,0,[mm^3/inj],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+137,/REG,InjQnt_@@_4_7,[injection fuel quantity per stroke],6,0,[mm^3/hub],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+138,/REG,InjTime_us,[time in microseconds for injection timing],6,0,[us],3,5,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+139,/REG,InjTime_us_@@_10_12,[time in microseconds for injection timing],6,0,[us],10,12,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+140,/REG,InjTime_us_@_SW,[time in microseconds for injection timing],6,0,[us],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+141,/REG,InjTime_us_@_SW_@@_4_7,[time in microseconds for injection timing],6,0,[us],4,7,-32768,32767
+/REP,1,0,0,1,0,0;
+142,/REG,InjTime_us_@_SW_@@_5_7,[time in microseconds for injection timing],6,0,[us],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+143,/REG,InjTime_us_@_UW,[time in microseconds for injection timing],6,0,[us],3,5,0,65535
+/REP,1,0,0,1,0,0;
+144,/REG,InjTime_us_@_UW_@@_5_7,[time in microseconds for injection timing],6,0,[us],5,7,0,65535
+/REP,1,0,0,1,0,0;
+145,/REG,Kd,[derivative gain (same unit as input and output)],6,0,[1/1],0,6,-32768,32767.999984741
+/REP,65536,0,0,1,0,0;
+146,/REG,Kd16_sqr_rpm2Nm,[square root derivative gain Kd^0.5 for D2T2 (double DT1),engine speed EngN to engine torque Trq],6,0,[(Nm/rpm)^0.5],0,5,-32,31.9990234375
+/REP,1024,0,0,1,0,0;
+147,/REG,Kd16_sqr_rpm2Nm_@@_1_7,[square root derivative gain Kd^0.5 for D2T2 (double DT1),engine speed EngN to engine torque Trq],6,0,[(Nm/rpm)^0.5],1,7,-32,31.9990234375
+/REP,1024,0,0,1,0,0;
+148,/REG,Kd_1,[derivative gain (same unit as input and output; conversion for values stored in sint16-range)],6,0,[1/1],1,5,-64,63.998046875
+/REP,512,0,0,1,0,0;
+149,/REG,Kd_1_@@_2_7,[derivative gain (same unit as input and output; conversion for values stored in sint16-range)],6,0,[1/1],2,7,-64,63.998046875
+/REP,512,0,0,1,0,0;
+150,/REG,Kd_@@_5_12,[derivative gain (same unit as input and output)],6,0,[1/1],5,12,-32768,32767.999984741
+/REP,65536,0,0,1,0,0;
+151,/REG,Kd_InjMass2Ampc,[derivative gain (injection mass InjMass to air mass per cyl. AirMassPerCyl)],6,0,[(mg/Hub Luft)/(mg/Hub)],0,5,-327680,327679.99984741
+/REP,6553.6,0,0,1,0,0;
+152,/REG,Kd_InjMass2Ampc_@@_6_12,[derivative gain (injection mass InjMass to air mass per cyl. AirMassPerCyl)],6,0,[(mg/Hub Luft)/(mg/Hub)],6,12,-327680,327679.99984741
+/REP,6553.6,0,0,1,0,0;
+153,/REG,Kd_InjMass2Prc,[derivative gain (injection mass to percent)],6,0,[%/(mg/Hub)],0,6,-40000,39999.999981374
+/REP,53687.0912,0,0,1,0,0;
+154,/REG,Kd_InjMass2Prc_@@_2_12,[derivative gain (injection mass to percent)],6,0,[%/(mg/Hub)],2,12,-40000,39999.999981374
+/REP,53687.0912,0,0,1,0,0;
+155,/REG,Kd_Lin_16,[for calculation of gain Kd from linear curves/maps],6,0,[1/1],0,6,-1.0000305185095,1
+/REP,32767,0,0,1,0,0;
+156,/REG,Kd_Lin_16_@@_1_7,[for calculation of gain Kd from linear curves/maps],6,0,[1/1],1,7,-1.0000305185095,1
+/REP,32767,0,0,1,0,0;
+157,/REG,Kd_pRail2Q_1,[derivate gain with norm exponent (rail pressure to quantity)],6,0,[mm^3/s/hPa],0,6,0,0.0062255859375
+/REP,40960,0,0,1,0,0;
+158,/REG,Kd_Pres_hPa2Prc,[derivative amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],0,8,-400,399.99999981374
+/REP,5368709.12,0,0,1,0,0;
+159,/REG,Kd_Pres_hPa2Prc_@@_2_12,[derivative amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],2,12,-400,399.99999981374
+/REP,5368709.12,0,0,1,0,0;
+160,/REG,Kd_Pres_hPa2Prc_@@_3_12,[derivative amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],3,12,-400,399.99999981374
+/REP,5368709.12,0,0,1,0,0;
+161,/REG,Kd_rpm2Nm,[derivative gain (engine speed EngN to engine torque Trq)],6,0,[Nm/rpm],0,7,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+162,/REG,Kd_rpm2Nm_1,[differential gain (rpm to torque),conversion for values stored in sint16],6,0,[Nm/rpm],1,5,-102.4,102.396875
+/REP,320,0,0,1,0,0;
+163,/REG,Kd_rpm2Nm_1_@@_3_7,[differential gain (rpm to torque),conversion for values stored in sint16],6,0,[Nm/rpm],3,7,-102.4,102.396875
+/REP,320,0,0,1,0,0;
+164,/REG,Kd_rpm2Nm_@@_4_12,[derivative gain (engine speed EngN to engine torque Trq)],6,0,[Nm/rpm],4,12,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+165,/REG,Ki,[integral gain (same unit at input and output)],6,0,[1/s],0,5,0,999999.99976717
+/REP,4294.967296,0,0,1,0,0;
+166,/REG,Ki_1,[integral gain (same unit at input and output; conversion for values stored in sint16-range)],6,0,[1/s],1,5,-488.28125,488.26634883881
+/REP,67.108864,0,0,1,0,0;
+167,/REG,Ki_1_@@_3_7,[integral gain (same unit at input and output; conversion for values stored in sint16-range)],6,0,[1/s],3,7,-488.28125,488.26634883881
+/REP,67.108864,0,0,1,0,0;
+168,/REG,Ki_@@_6_12,[integral gain (same unit at input and output)],6,0,[1/s],6,12,0,999999.99976717
+/REP,4294.967296,0,0,1,0,0;
+169,/REG,Ki_Ampc2Prc,[integral gain (air mass per cyl. AirMassPerCyl to percent Prc)],6,0,[%/(mg/Hub Luft)/s],0,6,0,122070.31247158
+/REP,35184.372088832,0,0,1,0,0;
+170,/REG,Ki_Ampc2Prc_@@_1_12,[integral gain (air mass per cyl. AirMassPerCyl to percent Prc)],6,0,[%/(mg/Hub Luft)/s],1,12,0,122070.31247158
+/REP,35184.372088832,0,0,1,0,0;
+171,/REG,Ki_curr2fact,[integral gain ( current Curr to factor Fact)],6,0,[1/mA*s],0,9,0,122.07031247158
+/REP,35184372.088832,0,0,1,0,0;
+172,/REG,Ki_curr2fact_@@_3_12,[integral gain ( current Curr to factor Fact)],6,0,[1/mA*s],3,12,0,122.07031247158
+/REP,35184372.088832,0,0,1,0,0;
+173,/REG,Ki_pRail2Q_1,[integral gain with norm exponent (rail pressure to quantity)],6,0,[mm^3/s^2/hPa],0,6,0,0.023748725652695
+/REP,10737.41824,0,0,1,0,0;
+174,/REG,Ki_Pres_hPa2Prc,[integral amplification (pressure Pres_hPa to percent Prc)],6,0,[%/(hPa*s)],0,7,0,12207.031247158
+/REP,351843.72088832,0,0,1,0,0;
+175,/REG,Ki_Pres_hPa2Prc_@@_1_12,[integral amplification (pressure Pres_hPa to percent Prc)],6,0,[%/(hPa*s)],1,12,0,12207.031247158
+/REP,351843.72088832,0,0,1,0,0;
+176,/REG,Ki_Pres_hPa2Prc_@@_5_12,[integral amplification (pressure Pres_hPa to percent Prc)],6,0,[%/(hPa*s)],5,12,0,12207.031247158
+/REP,351843.72088832,0,0,1,0,0;
+177,/REG,Ki_rpm2Nm,[integral gain (engine speed EngN to torque Trq)],6,0,[Nm/(rpm*s)],0,6,0,99999.999976717
+/REP,42949.67296,0,0,1,0,0;
+178,/REG,Ki_rpm2Nm_1,[integral gain (rpm to torque),conversion for values stored in sint16],6,0,[Nm/(rpm*s)],1,5,0,1.5199184417725
+/REP,167.77216,0,0,1,0,0;
+179,/REG,Ki_rpm2Nm_@@_5_12,[integral gain (engine speed EngN to torque Trq)],6,0,[Nm/(rpm*s)],5,12,0,99999.999976717
+/REP,42949.67296,0,0,1,0,0;
+180,/REG,Ki_rpm2TrqPrp,[integral gain (engine speed to torque)],6,0,[Nm/(rpm*s)],0,6,0,199999.99995343
+/REP,21474.83648,0,0,1,0,0;
+181,/REG,Ki_rpm2TrqPrp_@@_6_12,[integral gain (engine speed to torque)],6,0,[Nm/(rpm*s)],6,12,0,199999.99995343
+/REP,21474.83648,0,0,1,0,0;
+182,/REG,Ki_Trq2TrqT,[integral gain ki (gearbox output torque integration )],6,0,[Nms],1,5,0,1.4842953532934
+/REP,171.79869184,0,0,1,0,0;
+183,/REG,Ki_Trq2TrqT2,[integral gain ki (clutch torque integration )],6,0,[Nms],1,5,0,0.59371814131737
+/REP,429.4967296,0,0,1,0,0;
+184,/REG,Ki_Vel2TrqPrp,[integral amplification (vehicle speed to propulsion torque)],6,0,[Nm/(km/h)/s],1,5,0,19999999.995343
+/REP,214.7483648,0,0,1,0,0;
+185,/REG,Ki_Vel2TrqPrp_@@_8_12,[integral amplification (vehicle speed to propulsion torque)],6,0,[Nm/(km/h)/s],8,12,0,19999999.995343
+/REP,214.7483648,0,0,1,0,0;
+186,/REG,Kp,[proportional gain (same unit at input and output)],6,0,[1/1],0,6,0,65535.999984741
+/REP,65536,0,0,1,0,0;
+187,/REG,Kp_1,[proportional gain (same unit at input and output; conversion for values stored in sint16-range)],6,0,[1/1],1,5,-512,511.984375
+/REP,64,0,0,1,0,0;
+188,/REG,Kp_1_@@_3_7,[proportional gain (same unit at input and output; conversion for values stored in sint16-range)],6,0,[1/1],3,7,-512,511.984375
+/REP,64,0,0,1,0,0;
+189,/REG,Kp_@@_5_12,[proportional gain (same unit at input and output)],6,0,[1/1],5,12,0,65535.999984741
+/REP,65536,0,0,1,0,0;
+190,/REG,Kp_Ampc2Prc,[proportional gain (air mass to percent)],6,0,[%/(mg/Hub Luft)],0,7,-4000,3999.9999981374
+/REP,536870.912,0,0,1,0,0;
+191,/REG,Kp_Ampc2Prc_@@_2_12,[proportional gain (air mass to percent)],6,0,[%/(mg/Hub Luft)],2,12,-4000,3999.9999981374
+/REP,536870.912,0,0,1,0,0;
+192,/REG,Kp_LmbdRec2InjMass_1,[proportional gain (reciprokal lambda to injection mass)],6,0,[mg/stroke],1,5,0,3.11279296875
+/REP,81.92,0,0,1,0,0;
+193,/REG,Kp_pRail2Q_1,[proportional gain with norm exponent (rail pressure to quantity)],6,0,[mm^3/s/hPa],0,6,0,0.00311279296875
+/REP,81920,0,0,1,0,0;
+194,/REG,Kp_Pres_hPa2Prc,[proportional amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],0,8,0,799.99999981374
+/REP,5368709.12,0,0,1,0,0;
+195,/REG,Kp_Pres_hPa2Prc_@@_3_12,[proportional amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],3,12,0,799.99999981374
+/REP,5368709.12,0,0,1,0,0;
+196,/REG,Kp_Pres_hPa2Prc_@_SL,[proportional amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],0,8,-400,399.99999981374
+/REP,5368709.12,0,0,1,0,0;
+197,/REG,Kp_Pres_hPa2Prc_@_SL_@@_3_12,[proportional amplification (pressure Pres_hPa to percent Prc)],6,0,[%/hPa],3,12,-400,399.99999981374
+/REP,5368709.12,0,0,1,0,0;
+198,/REG,Kp_rpm2Nm,[proportional gain (engine speed EngN to torque Trq)],6,0,[Nm/rpm],0,7,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+199,/REG,Kp_rpm2Nm_1,[proportional gain (rpm to torque),conversion for values stored in sint16],6,0,[Nm/rpm],1,5,0,0.796875
+/REP,320,0,0,1,0,0;
+200,/REG,Kp_rpm2Nm_@@_4_12,[proportional gain (engine speed EngN to torque Trq)],6,0,[Nm/rpm],4,12,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+201,/REG,Kp_rpm2TrqPrp,[proportional gain (engine speed to torque)],6,0,[Nm/rpm],0,7,-6553.6,6553.5999969482
+/REP,327680,0,0,1,0,0;
+202,/REG,Kp_rpm2TrqPrp_@@_4_12,[proportional gain (engine speed to torque)],6,0,[Nm/rpm],4,12,-6553.6,6553.5999969482
+/REP,327680,0,0,1,0,0;
+203,/REG,Kp_Vel2TrqPrp,[proportional amplification (vehicle speed to propulsion torque)],6,0,[Nm/(km/h)],0,5,-655360,655359.99969482
+/REP,3276.8,0,0,1,0,0;
+204,/REG,Kp_Vel2TrqPrp_@@_6_12,[proportional amplification (vehicle speed to propulsion torque)],6,0,[Nm/(km/h)],6,12,-655360,655359.99969482
+/REP,3276.8,0,0,1,0,0;
+205,/REG,lambda,[lambda conversion],6,0,[-],0,5,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+206,/REG,lambdaRec,[ Reciprocal lambda],6,0,[-],0,6,0,0.0255
+/REP,10000,0,0,1,0,0;
+207,/REG,lambda_@@_1_7,[lambda conversion],6,0,[-],1,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+208,/REG,lambda_@@_1_8,[lambda conversion],6,0,[-],1,8,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+209,/REG,lambda_@@_2_7,[lambda conversion],6,0,[-],2,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+210,/REG,Length,[length in meter],6,0,[m],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+211,/REG,Length_@@_10_12,[length in meter],6,0,[m],10,12,0,4294967295
+/REP,1,0,0,1,0,0;
+212,/REG,Mil,[verbal conversion for DSM_Class%Mil_C],10,14,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+213,/REG,Mil_@@_1_12,[verbal conversion for DSM_Class%Mil_C],10,14,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+214,/REG,Nm2Rpm,[proportional gain (engine speed to torque)],6,0,[Nm/rpm],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+215,/REG,Nm2Rpm_@@_3_7,[proportional gain (engine speed to torque)],6,0,[Nm/rpm],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+216,/REG,NumPinAdc,[verbal umrechnung for Adc signals],10,13,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+217,/REG,NumPinAdc_@@_2_12,[verbal umrechnung for Adc signals],10,13,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+218,/REG,NumPinDia,[verbal umrechnung for diagnostic signals],10,12,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+219,/REG,NumPinDia_@@_2_12,[verbal umrechnung for diagnostic signals],10,12,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+220,/REG,NumPinDioIn,[verbal umrechnung for Digital Input signals],10,11,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+221,/REG,NumPinDioIn_@@_2_12,[verbal umrechnung for Digital Input signals],10,11,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+222,/REG,NumPinDioOut,[verbal umrechnung for digital output signals],10,10,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+223,/REG,NumPinDioOut_@@_2_12,[verbal umrechnung for digital output signals],10,10,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+224,/REG,NumPinPwmOut,[verbal umrechnung for PWM output signals],10,9,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+225,/REG,NumPinPwmOut_@@_1_12,[verbal umrechnung for PWM output signals],10,9,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+226,/REG,OneToOne,[one to one (physical value is equal to internal value)],6,0,[-],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+227,/REG,OneToOne_@@_1_7,[one to one (physical value is equal to internal value)],6,0,[-],1,7,-32768,32767
+/REP,1,0,0,1,0,0;
+228,/REG,OneToOne_@@_3_7,[one to one (physical value is equal to internal value)],6,0,[-],3,7,-32768,32767
+/REP,1,0,0,1,0,0;
+229,/REG,OneToOne_@@_5_7,[one to one (physical value is equal to internal value)],6,0,[-],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+230,/REG,OneToOne_@_FLOAT32,[one to one (physical value is equal to internal value)],6,0,[-],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+231,/REG,OneToOne_@_FLOAT32_@@_10_10,[one to one (physical value is equal to internal value)],6,0,[-],10,10,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+232,/REG,OneToOne_@_FLOAT32_@@_1_9,[one to one (physical value is equal to internal value)],6,0,[-],1,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+233,/REG,OneToOne_@_FLOAT32_@@_2_9,[one to one (physical value is equal to internal value)],6,0,[-],2,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+234,/REG,OneToOne_@_SB,[one to one (physical value is equal to internal value)],6,0,[-],3,5,-128,127
+/REP,1,0,0,1,0,0;
+235,/REG,OneToOne_@_SB_@@_1_4,[one to one (physical value is equal to internal value)],6,0,[-],1,4,-128,127
+/REP,1,0,0,1,0,0;
+236,/REG,OneToOne_@_SB_@@_2_4,[one to one (physical value is equal to internal value)],6,0,[-],2,4,-128,127
+/REP,1,0,0,1,0,0;
+237,/REG,OneToOne_@_SB_@@_3_4,[one to one (physical value is equal to internal value)],6,0,[-],3,4,-128,127
+/REP,1,0,0,1,0,0;
+238,/REG,OneToOne_@_SL,[one to one (physical value is equal to internal value)],6,0,[-],3,5,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+239,/REG,OneToOne_@_SL_@@_10_12,[one to one (physical value is equal to internal value)],6,0,[-],10,12,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+240,/REG,OneToOne_@_UB,[one to one (physical value is equal to internal value)],6,0,[-],3,5,0,255
+/REP,1,0,0,1,0,0;
+241,/REG,OneToOne_@_UB_@@_1_4,[one to one (physical value is equal to internal value)],6,0,[-],1,4,0,255
+/REP,1,0,0,1,0,0;
+242,/REG,OneToOne_@_UB_@@_2_4,[one to one (physical value is equal to internal value)],6,0,[-],2,4,0,255
+/REP,1,0,0,1,0,0;
+243,/REG,OneToOne_@_UB_@@_3_4,[one to one (physical value is equal to internal value)],6,0,[-],3,4,0,255
+/REP,1,0,0,1,0,0;
+244,/REG,OneToOne_@_UL,[one to one (physical value is equal to internal value)],6,0,[-],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+245,/REG,OneToOne_@_UL_@@_10_12,[one to one (physical value is equal to internal value)],6,0,[-],10,12,0,4294967295
+/REP,1,0,0,1,0,0;
+246,/REG,OneToOne_@_UL_@@_9_12,[one to one (physical value is equal to internal value)],6,0,[-],9,12,0,4294967295
+/REP,1,0,0,1,0,0;
+247,/REG,OneToOne_@_UW,[one to one (physical value is equal to internal value)],6,0,[-],3,5,0,65535
+/REP,1,0,0,1,0,0;
+248,/REG,OneToOne_@_UW_@@_1_7,[one to one (physical value is equal to internal value)],6,0,[-],1,7,0,65535
+/REP,1,0,0,1,0,0;
+249,/REG,OneToOne_@_UW_@@_2_7,[one to one (physical value is equal to internal value)],6,0,[-],2,7,0,65535
+/REP,1,0,0,1,0,0;
+250,/REG,OneToOne_@_UW_@@_3_7,[one to one (physical value is equal to internal value)],6,0,[-],3,7,0,65535
+/REP,1,0,0,1,0,0;
+251,/REG,OneToOne_@_UW_@@_4_7,[one to one (physical value is equal to internal value)],6,0,[-],4,7,0,65535
+/REP,1,0,0,1,0,0;
+252,/REG,OneToOne_@_UW_@@_5_7,[one to one (physical value is equal to internal value)],6,0,[-],5,7,0,65535
+/REP,1,0,0,1,0,0;
+253,/REG,Period,[period duration],6,0,[ms],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+254,/REG,Period_@@_2_7,[period duration],6,0,[ms],2,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+255,/REG,Period_@@_4_7,[period duration],6,0,[ms],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+256,/REG,Period_ms,[period duration in ms],6,0,[ms],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+257,/REG,Period_ms_@@_4_7,[period duration in ms],6,0,[ms],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+258,/REG,Per_Dur,[time duration used for segment period],6,0,[usec],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+259,/REG,Per_Dur_@@_10_12,[time duration used for segment period],6,0,[usec],10,12,0,4294967295
+/REP,1,0,0,1,0,0;
+260,/REG,Per_Dur_@_SL,[time duration used for segment period],6,0,[usec],3,5,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+261,/REG,Per_Dur_@_SL_@@_10_12,[time duration used for segment period],6,0,[usec],10,12,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+262,/REG,Per_Ratio,[conversion for segment weighting],6,0,[-],1,5,0,255.99609375
+/REP,256,0,0,1,0,0;
+263,/REG,Per_Ratio_@@_3_7,[conversion for segment weighting],6,0,[-],3,7,0,255.99609375
+/REP,256,0,0,1,0,0;
+264,/REG,PmpQnt,[pump fuel quantity per revolution],6,0,[mm^3/rev],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+265,/REG,PmpQnt_@@_4_7,[pump fuel quantity per revolution],6,0,[mm^3/rev],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+266,/REG,Prc,[percent,same internal resolution as Fact,but representation in percent (0...100%)],6,0,[%],1,5,-400,399.98779296875
+/REP,81.92,0,0,1,0,0;
+267,/REG,PrcPerSec,[Percent per Second to use in 20 ms scheduled tasks],6,0,[%/s],2,5,-20000,19999.389648438
+/REP,1.6384,0,0,1,0,0;
+268,/REG,PrcPerSec_@@_4_7,[Percent per Second to use in 20 ms scheduled tasks],6,0,[%/s],4,7,-20000,19999.389648438
+/REP,1.6384,0,0,1,0,0;
+269,/REG,PrcPerSec_@@_5_7,[Percent per Second to use in 20 ms scheduled tasks],6,0,[%/s],5,7,-20000,19999.389648438
+/REP,1.6384,0,0,1,0,0;
+270,/REG,Prc_@@_3_7,[percent,same internal resolution as Fact,but representation in percent (0...100%)],6,0,[%],3,7,-400,399.98779296875
+/REP,81.92,0,0,1,0,0;
+271,/REG,Prc_@_UW,[percent,same internal resolution as Fact,but representation in percent (0...100%)],6,0,[%],1,5,0,799.98779296875
+/REP,81.92,0,0,1,0,0;
+272,/REG,Prc_@_UW_@@_3_7,[percent,same internal resolution as Fact,but representation in percent (0...100%)],6,0,[%],3,7,0,799.98779296875
+/REP,81.92,0,0,1,0,0;
+273,/REG,Prc_float,[percentage formula for float],6,0,[%],6,6,-3.4E+40,3.4E+40
+/REP,0.01,0,0,1,0,0;
+274,/REG,Prc_float_@@_1_9,[percentage formula for float],6,0,[%],1,9,-3.4E+40,3.4E+40
+/REP,0.01,0,0,1,0,0;
+275,/REG,Pres,[pressure (displayed in [kPa])],6,0,[kPa],2,5,0,25.5
+/REP,10,0,0,1,0,0;
+276,/REG,PresAC_hPa,[pressure (air conditioning) displayed in [hPa]],6,0,[hPa],3,5,0,510
+/REP,0.5,0,0,1,0,0;
+277,/REG,PresRail_sec,[rail pressure increase/decrease in hPa/s],6,0,[hPa/s],6,6,-13107200,13106800
+/REP,0.0025,0,0,1,0,0;
+278,/REG,PresRail_sec_@@_8_8,[rail pressure increase/decrease in hPa/s],6,0,[hPa/s],8,8,-13107200,13106800
+/REP,0.0025,0,0,1,0,0;
+279,/REG,Pres_AC,[pressure (air conditioning)],6,0,[kPa],2,5,0,51
+/REP,5,0,0,1,0,0;
+280,/REG,Pres_hPa,[pressure (displayed in [hPa])],6,0,[hPa],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+281,/REG,Pres_hPa_@@_3_7,[pressure (displayed in [hPa])],6,0,[hPa],3,7,-32768,32767
+/REP,1,0,0,1,0,0;
+282,/REG,Pres_hPa_@@_4_7,[pressure (displayed in [hPa])],6,0,[hPa],4,7,-32768,32767
+/REP,1,0,0,1,0,0;
+283,/REG,Pres_hPa_@@_5_7,[pressure (displayed in [hPa])],6,0,[hPa],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+284,/REG,Pres_Rail,[rail pressure in hPa],6,0,[hPa],6,6,-3276800,3276700
+/REP,0.01,0,0,1,0,0;
+285,/REG,Pres_Rail_@@_8_8,[rail pressure in hPa],6,0,[hPa],8,8,-3276800,3276700
+/REP,0.01,0,0,1,0,0;
+286,/REG,Pres_Rail_@_UW,[rail pressure in hPa],6,0,[hPa],6,6,0,6553500
+/REP,0.01,0,0,1,0,0;
+287,/REG,Pres_Rail_@_UW_@@_8_8,[rail pressure in hPa],6,0,[hPa],8,8,0,6553500
+/REP,0.01,0,0,1,0,0;
+288,/REG,Pres_SI,[pressure (displayed in [Pa])],6,0,[Pa],6,6,0,25500
+/REP,0.01,0,0,1,0,0;
+289,/REG,Pwr,[power],6,0,[W],3,5,-308831.12421851,308821.69944055
+/REP,0.10610329539459,0,0,1,0,0;
+290,/REG,Pwr_@@_5_7,[power],6,0,[W],5,7,-308831.12421851,308821.69944055
+/REP,0.10610329539459,0,0,1,0,0;
+291,/REG,Pwr_@@_6_7,[power],6,0,[W],6,7,-308831.12421851,308821.69944055
+/REP,0.10610329539459,0,0,1,0,0;
+292,/REG,Pw_ms,[time in ms for pulse width],6,0,[ms],0,5,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+293,/REG,Pw_ms_@@_1_7,[time in ms for pulse width],6,0,[ms],1,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+294,/REG,Pw_ms_@@_2_7,[time in ms for pulse width],6,0,[ms],2,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+295,/REG,QntR,[ratio of injection quantity to normalisation quantity],6,0,[-],0,5,-32,31.9990234375
+/REP,1024,0,0,1,0,0;
+296,/REG,QntR_@@_2_7,[ratio of injection quantity to normalisation quantity],6,0,[-],2,7,-32,31.9990234375
+/REP,1024,0,0,1,0,0;
+297,/REG,Qp_mm3_sec,[conversion of flow of fuel],6,0,[mm3/s],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+298,/REG,Qp_mm3_sec_@@_6_7,[conversion of flow of fuel],6,0,[mm3/s],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+299,/REG,RatAirMass,[air mass ratio],6,0,[-],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+300,/REG,RatAirMass_@@_1_7,[air mass ratio],6,0,[-],1,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+301,/REG,RatAirMass_@@_3_7,[air mass ratio],6,0,[-],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+302,/REG,RdyOnMilEnable,[verbal conversion for DSM_RdyOnMilEnable_C],10,17,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+303,/REG,RdyOnMilEnable_@@_1_12,[verbal conversion for DSM_RdyOnMilEnable_C],10,17,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+304,/REG,Readiness,[verbal conversion for DSM_Class%Readiness_C],10,7,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+305,/REG,Readiness_@@_2_12,[verbal conversion for DSM_Class%Readiness_C],10,7,[],2,12,0,0
+/REP,0,0,0,0,0,0;
+306,/REG,ResErf,[verbal conversion for DSM_Class%ResErf_C],10,6,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+307,/REG,ResErf_@@_1_12,[verbal conversion for DSM_Class%ResErf_C],10,6,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+308,/REG,Resist,[Resistance],6,0,[Ohm],2,5,0,25.5
+/REP,10,0,0,1,0,0;
+309,/REG,Resist_1,[first variant of resistance],6,0,[mOhm],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+310,/REG,Resist_1_@@_4_7,[first variant of resistance],6,0,[mOhm],4,7,-32768,32767
+/REP,1,0,0,1,0,0;
+311,/REG,RhoFuel,[fuel density],6,0,[kg/m^3],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+312,/REG,RhoFuel_@@_4_7,[fuel density],6,0,[kg/m^3],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+313,/REG,Rmp,[ramp gradient without unit (for libary Ramp,etc..)],6,0,[1/s],1,5,-500,499.98474121094
+/REP,65.536,0,0,1,0,0;
+314,/REG,RmpEngN,[ramp gradient for engine speed],6,0,[rpm/s],1,5,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+315,/REG,RmpEngN_@@_8_12,[ramp gradient for engine speed],6,0,[rpm/s],8,12,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+316,/REG,RmpEngN_ESS,[engine speed gradient for ESS ramp],6,0,[rpm/s],2,5,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+317,/REG,RmpEngN_ESS_@@_9_12,[engine speed gradient for ESS ramp],6,0,[rpm/s],9,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+318,/REG,RmpEngN_ESS_@_SW,[engine speed gradient for ESS ramp],6,0,[rpm/s],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+319,/REG,RmpEngN_ESS_@_SW_@@_2_7,[engine speed gradient for ESS ramp],6,0,[rpm/s],2,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+320,/REG,RmpEngN_VES,[Engine speed gradient for ramp],6,0,[rpm/s],3,5,0,163837.5
+/REP,0.4,0,0,1,0,0;
+321,/REG,RmpEngN_VES_@@_6_7,[Engine speed gradient for ramp],6,0,[rpm/s],6,7,0,163837.5
+/REP,0.4,0,0,1,0,0;
+322,/REG,RmpInjMass,[ramp gradient for injection mass],6,0,[(mg/stroke)/s],0,5,-5,4.9998474121094
+/REP,6553.6,0,0,1,0,0;
+323,/REG,RmpInjMass_@@_1_7,[ramp gradient for injection mass],6,0,[(mg/stroke)/s],1,7,-5,4.9998474121094
+/REP,6553.6,0,0,1,0,0;
+324,/REG,RmpInjMass_@@_3_7,[ramp gradient for injection mass],6,0,[(mg/stroke)/s],3,7,-5,4.9998474121094
+/REP,6553.6,0,0,1,0,0;
+325,/REG,RmpInjMass_@_UL,[ramp gradient for injection mass],6,0,[(mg/stroke)/s],0,5,0,655359.99984741
+/REP,6553.6,0,0,1,0,0;
+326,/REG,RmpInjMass_@_UL_@@_6_12,[ramp gradient for injection mass],6,0,[(mg/stroke)/s],6,12,0,655359.99984741
+/REP,6553.6,0,0,1,0,0;
+327,/REG,RmpPrc,[percent ramp gradient],6,0,[%/s],0,5,0,799999.99981374
+/REP,5368.70912,0,0,1,0,0;
+328,/REG,RmpPrc_@@_6_12,[percent ramp gradient],6,0,[%/s],6,12,0,799999.99981374
+/REP,5368.70912,0,0,1,0,0;
+329,/REG,RmpPres_hPa,[ramp gradient for pressure displayed [hPa/s]],6,0,[hPa/s],1,5,-500,499.98474121094
+/REP,65.536,0,0,1,0,0;
+330,/REG,RmpPres_hPa_@@_3_7,[ramp gradient for pressure displayed [hPa/s]],6,0,[hPa/s],3,7,-500,499.98474121094
+/REP,65.536,0,0,1,0,0;
+331,/REG,RmpPres_hPa_@@_4_7,[ramp gradient for pressure displayed [hPa/s]],6,0,[hPa/s],4,7,-500,499.98474121094
+/REP,65.536,0,0,1,0,0;
+332,/REG,RmpPres_hPa_@_UL,[ramp gradient for pressure displayed [hPa/s]],6,0,[hPa/s],1,5,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+333,/REG,RmpPres_hPa_@_UL_@@_8_12,[ramp gradient for pressure displayed [hPa/s]],6,0,[hPa/s],8,12,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+334,/REG,RmpPres_PCR,[ramp gradient for boost pressure displayed in [hPa/s]],6,0,[[hPa/s]],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+335,/REG,RmpPres_PCR_@@_5_7,[ramp gradient for boost pressure displayed in [hPa/s]],6,0,[[hPa/s]],5,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+336,/REG,RmpPres_PCR_@@_6_7,[ramp gradient for boost pressure displayed in [hPa/s]],6,0,[[hPa/s]],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+337,/REG,RmpTemp,[temperature ramp gradient],6,0,[K/s],1,5,0,6553599.9984741
+/REP,655.36,0,0,1,0,0;
+338,/REG,RmpTemp_@@_7_12,[temperature ramp gradient],6,0,[K/s],7,12,0,6553599.9984741
+/REP,655.36,0,0,1,0,0;
+339,/REG,RmpTrq,[ramp gradient for engine torque],6,0,[Nm/s],1,5,0,6553599.9984741
+/REP,655.36,0,0,1,0,0;
+340,/REG,RmpTrqPrp,[propulsion torque ramp gradient [Nm/s]],6,0,[Nm/s],1,5,0,13107199.996948
+/REP,327.68,0,0,1,0,0;
+341,/REG,RmpTrqPrp_@@_8_12,[propulsion torque ramp gradient [Nm/s]],6,0,[Nm/s],8,12,0,13107199.996948
+/REP,327.68,0,0,1,0,0;
+342,/REG,RmpTrqPrp_@_SW,[propulsion torque ramp gradient [Nm/s]],6,0,[Nm/s],1,5,-100,99.996948242188
+/REP,327.68,0,0,1,0,0;
+343,/REG,RmpTrqPrp_@_SW_@@_2_7,[propulsion torque ramp gradient [Nm/s]],6,0,[Nm/s],2,7,-100,99.996948242188
+/REP,327.68,0,0,1,0,0;
+344,/REG,RmpTrqRed,[Torque ramp gradient with reduced resolution to fit in curve. Curve o/p has to be normalised with nrm2uc first.],6,0,[Nm/s],3,5,0,398.4375
+/REP,0.64,0,0,1,0,0;
+345,/REG,RmpTrqRedOfs,[Torque ramp gradient with reduced resolution to fit in curve with MINSINT16 offset to use whole sint16 range for unsign],6,0,[Nm/s],7,7,0,102398.4375
+/REP,0.64,-32768,0,1,0,0;
+346,/REG,RmpTrqRedOfs_@@_6_7,[Torque ramp gradient with reduced resolution to fit in curve with MINSINT16 offset to use whole sint16 range for unsign],6,0,[Nm/s],6,7,0,102398.4375
+/REP,0.64,-32768,0,1,0,0;
+347,/REG,RmpTrq_@@_7_12,[ramp gradient for engine torque],6,0,[Nm/s],7,12,0,6553599.9984741
+/REP,655.36,0,0,1,0,0;
+348,/REG,RmpVel,[ramp gradient for vehicle speed],6,0,[Km/h/s],0,5,0,9.9998474121094
+/REP,6553.6,0,0,1,0,0;
+349,/REG,RmpVel_@@_1_7,[ramp gradient for vehicle speed],6,0,[Km/h/s],1,7,0,9.9998474121094
+/REP,6553.6,0,0,1,0,0;
+350,/REG,RmpVoltBatt,[ramp gradient for battery voltage],6,0,[mV/s],2,5,0,1281251221.5981
+/REP,3.3521664,0,0,1,0,0;
+351,/REG,RmpVoltBatt_@@_10_12,[ramp gradient for battery voltage],6,0,[mV/s],10,12,0,1281251221.5981
+/REP,3.3521664,0,0,1,0,0;
+352,/REG,Rmp_1,[ramp for EGT],6,0,[1/s],0,5,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+353,/REG,Rmp_1_@@_1_7,[ramp for EGT],6,0,[1/s],1,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+354,/REG,Rmp_1_@@_2_7,[ramp for EGT],6,0,[1/s],2,7,-32.768,32.767
+/REP,1000,0,0,1,0,0;
+355,/REG,Rmp_@@_3_7,[ramp gradient without unit (for libary Ramp,etc..)],6,0,[1/s],3,7,-500,499.98474121094
+/REP,65.536,0,0,1,0,0;
+356,/REG,Rmp_@_UL,[ramp gradient without unit (for libary Ramp,etc..)],6,0,[1/s],1,5,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+357,/REG,Rmp_@_UL_@@_8_12,[ramp gradient without unit (for libary Ramp,etc..)],6,0,[1/s],8,12,0,65535999.984741
+/REP,65.536,0,0,1,0,0;
+358,/REG,Scatt,[verbal conversion for DSM_Class%Scatt_C],10,5,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+359,/REG,Scatt_@@_1_12,[verbal conversion for DSM_Class%Scatt_C],10,5,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+360,/REG,SigDatatyp,[verbal conversion to select a datatype for a free applicable signal],10,4,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+361,/REG,SigDatatyp_@@_1_12,[verbal conversion to select a datatype for a free applicable signal],10,4,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+362,/REG,SigName,[verbal conversion for signals reference numbers],6,0,[[-]],2,5,0,65535
+/REP,1,0,0,1,0,0;
+363,/REG,SigName_@@_3_12,[verbal conversion for signals reference numbers],6,0,[[-]],3,12,0,65535
+/REP,1,0,0,1,0,0;
+364,/REG,SigSupLeg,[verbal conversion for supported legislative (OBD) according SAE J1979],10,3,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+365,/REG,SigSupLeg_@@_1_12,[verbal conversion for supported legislative (OBD) according SAE J1979],10,3,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+366,/REG,Surge_Frq,[conversion of surge frequency to critical engine speed (fCas=fSurge)],6,0,[Hz],1,5,-273.06666666667,273.05833333333
+/REP,120,0,0,1,0,0;
+367,/REG,Surge_Frq_@@_2_7,[conversion of surge frequency to critical engine speed (fCas=fSurge)],6,0,[Hz],2,7,-273.06666666667,273.05833333333
+/REP,120,0,0,1,0,0;
+368,/REG,SysLamp,[verbal conversion for DSM_Class%SysLamp_C],10,21,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+369,/REG,SysLampMode,[verbal conversion for DSM_SysLampMode_C],10,22,[],2,5,0,0
+/REP,0,0,0,0,0,0;
+370,/REG,SysLampMode_@@_1_12,[verbal conversion for DSM_SysLampMode_C],10,22,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+371,/REG,SysLamp_@@_1_12,[verbal conversion for DSM_Class%SysLamp_C],10,21,[],1,12,0,0
+/REP,0,0,0,0,0,0;
+372,/REG,TempCels_100ms,[temperature difference in deg C/sec (specific to 100ms task)],6,0,[deg C/s],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+373,/REG,TempCels_100ms_@@_5_7,[temperature difference in deg C/sec (specific to 100ms task)],6,0,[deg C/s],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+374,/REG,TempDiff_Kelv,[offset temperature displayed in [K]],6,0,[K],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+375,/REG,TempDiff_Kelv_@@_3_7,[offset temperature displayed in [K]],6,0,[K],3,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+376,/REG,TempDiff_Kelv_@@_4_7,[offset temperature displayed in [K]],6,0,[K],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+377,/REG,Temp_Cels,[temperature displayed in °C (same internal representation as Temp_Kelv)],6,0,[deg C],4,5,-3549.94,3003.56
+/REP,10,2731.4,0,1,0,0;
+378,/REG,Temp_Cels_@@_3_7,[temperature displayed in °C (same internal representation as Temp_Kelv)],6,0,[deg C],3,7,-3549.94,3003.56
+/REP,10,2731.4,0,1,0,0;
+379,/REG,Temp_Cels_@@_4_7,[temperature displayed in °C (same internal representation as Temp_Kelv)],6,0,[deg C],4,7,-3549.94,3003.56
+/REP,10,2731.4,0,1,0,0;
+380,/REG,Temp_Fahr,[temperature displayed in deg Fahrenheit (same internal representation as Temp_Kelv)],6,0,[deg F],4,5,-459.652,-413.752
+/REP,5.5555555555556,2553.6222222222,0,1,0,0;
+381,/REG,TimeDeb,[debouncing time in milliseconds for library function Debounce],6,0,[ms],4,5,0,655350
+/REP,0.1,0,0,1,0,0;
+382,/REG,TimeDeb_@@_4_7,[debouncing time in milliseconds for library function Debounce],6,0,[ms],4,7,0,655350
+/REP,0.1,0,0,1,0,0;
+383,/REG,TimeDeb_@@_5_7,[debouncing time in milliseconds for library function Debounce],6,0,[ms],5,7,0,655350
+/REP,0.1,0,0,1,0,0;
+384,/REG,TimeDeb_@@_6_7,[debouncing time in milliseconds for library function Debounce],6,0,[ms],6,7,0,655350
+/REP,0.1,0,0,1,0,0;
+385,/REG,TimeDeb_@_SW,[debouncing time in milliseconds for library function Debounce],6,0,[ms],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+386,/REG,TimeDeb_@_SW_@@_6_7,[debouncing time in milliseconds for library function Debounce],6,0,[ms],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+387,/REG,TimeDelay_ms,[time constant T1 for library PT1,DT1,etc.,shown in ms],6,0,[ms],10,11,0.0010000000002328,4294967.296
+/REP,0,1,2.3283064365387E-07,0,0,0;
+388,/REG,TimeDelay_ms_@@_3_11,[time constant T1 for library PT1,DT1,etc.,shown in ms],6,0,[ms],3,11,0.0010000000002328,4294967.296
+/REP,0,1,2.3283064365387E-07,0,0,0;
+389,/REG,TimeDelay_ms_@@_7_11,[time constant T1 for library PT1,DT1,etc.,shown in ms],6,0,[ms],7,11,0.0010000000002328,4294967.296
+/REP,0,1,2.3283064365387E-07,0,0,0;
+390,/REG,TimeDelay_s,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],7,11,-4294.967296,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+391,/REG,TimeDelay_s_1,[time constant T1 (in s) for PT1,DT1,etc. normed to 16 bit],6,0,[s],2,8,0.004112062745098,1.048576
+/REP,0,1,0.95367431640625,0,0,0;
+392,/REG,TimeDelay_s_2,[time constant T1 (in s) for PT1,DT1,etc. normed to 16 bit],6,0,[s],4,8,-16.777216,16.777216
+/REP,0,1,0.059604644775391,0,0,0;
+393,/REG,TimeDelay_s_2_@@_2_8,[time constant T1 (in s) for PT1,DT1,etc. normed to 16 bit],6,0,[s],2,8,-16.777216,16.777216
+/REP,0,1,0.059604644775391,0,0,0;
+394,/REG,TimeDelay_s_3,[time constant T1 (in s) for PT1,DT1,etc normalized to 16 bit],6,0,[[s]],4,8,-134.217728,134.217728
+/REP,0,1,0.0074505805969238,0,0,0;
+395,/REG,TimeDelay_s_3_@@_3_8,[time constant T1 (in s) for PT1,DT1,etc normalized to 16 bit],6,0,[[s]],3,8,-134.217728,134.217728
+/REP,0,1,0.0074505805969238,0,0,0;
+396,/REG,TimeDelay_s_@@_4_11,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],4,11,-4294.967296,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+397,/REG,TimeDelay_s_@_SW,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],7,11,-4294.967296,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+398,/REG,TimeDelay_s_@_SW_@@_2_11,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],2,11,-4294.967296,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+399,/REG,TimeDelay_s_@_UL,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],7,11,1.0000000002328E-06,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+400,/REG,TimeDelay_s_@_UL_@@_1_11,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],1,11,1.0000000002328E-06,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+401,/REG,TimeDelay_s_@_UL_@@_4_11,[time constant T1 (in s) for PT1,DT1,etc.],6,0,[s],4,11,1.0000000002328E-06,4294.967296
+/REP,0,1,0.00023283064365387,0,0,0;
+402,/REG,TimeDelay_s_Lin_16,[time constant T1 (in s) for PT1,DT1,etc. to be stored as SINT16 not converted to 1/T1],6,0,[s],0,5,-5.0001525925474,5
+/REP,6553.4,0,0,1,0,0;
+403,/REG,TimeDelay_s_Lin_16_@@_1_7,[time constant T1 (in s) for PT1,DT1,etc. to be stored as SINT16 not converted to 1/T1],6,0,[s],1,7,-5.0001525925474,5
+/REP,6553.4,0,0,1,0,0;
+404,/REG,TimeDsmDC,[Scaling of DSM Driving cycle delay time],6,0,[s],3,5,0,65535
+/REP,1,0,0,1,0,0;
+405,/REG,TimeDsmDC_@@_5_7,[Scaling of DSM Driving cycle delay time],6,0,[s],5,7,0,65535
+/REP,1,0,0,1,0,0;
+406,/REG,TimeDsmTsf,[scaling of DSM severity counter values],6,0,[ms],6,6,0,13107000
+/REP,0.005,0,0,1,0,0;
+407,/REG,TimeDsmTsf_@@_8_8,[scaling of DSM severity counter values],6,0,[ms],8,8,0,13107000
+/REP,0.005,0,0,1,0,0;
+408,/REG,TimeDsmTsf_@_UB,[scaling of DSM severity counter values],6,0,[ms],6,6,0,51000
+/REP,0.005,0,0,1,0,0;
+409,/REG,TimeDsmTsf_@_UB_@@_5_5,[scaling of DSM severity counter values],6,0,[ms],5,5,0,51000
+/REP,0.005,0,0,1,0,0;
+410,/REG,TimeDT,[sample time (in us) for library controller,filter,etc.],6,0,[us],3,5,0,65535
+/REP,1,0,0,1,0,0;
+411,/REG,TimeDT_@@_5_7,[sample time (in us) for library controller,filter,etc.],6,0,[us],5,7,0,65535
+/REP,1,0,0,1,0,0;
+412,/REG,TimeDT_@_SW,[sample time (in us) for library controller,filter,etc.],6,0,[us],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+413,/REG,TimeDT_@_SW_@@_5_7,[sample time (in us) for library controller,filter,etc.],6,0,[us],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+414,/REG,TimeDT_@_UL,[sample time (in us) for library controller,filter,etc.],6,0,[us],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+415,/REG,TimeDT_@_UL_@@_6_12,[sample time (in us) for library controller,filter,etc.],6,0,[us],6,12,0,4294967295
+/REP,1,0,0,1,0,0;
+416,/REG,TimeEngOn,[engine on time in seconds],6,0,[s],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+417,/REG,TimeEngOn_@@_10_12,[engine on time in seconds],6,0,[s],10,12,0,4294967295
+/REP,1,0,0,1,0,0;
+418,/REG,TimeRed,[time in seconds with reduced resolution to fit as in/output of curves/maps (sint16)],6,0,[s],2,5,-5242.88,5242.72
+/REP,6.25,0,0,1,0,0;
+419,/REG,TimeRed_@@_4_7,[time in seconds with reduced resolution to fit as in/output of curves/maps (sint16)],6,0,[s],4,7,-5242.88,5242.72
+/REP,6.25,0,0,1,0,0;
+420,/REG,TimeSys_us,[time in [us] with system time resolution],6,0,[us],2,5,0,1717986918
+/REP,2.5,0,0,1,0,0;
+421,/REG,TimeSys_us_@@_10_12,[time in [us] with system time resolution],6,0,[us],10,12,0,1717986918
+/REP,2.5,0,0,1,0,0;
+422,/REG,TimeUSResolution,[time in microseconds for TPU - times,Resolution 1 us],6,0,[us],3,5,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+423,/REG,TimeUSResolution_@@_10_12,[time in microseconds for TPU - times,Resolution 1 us],6,0,[us],10,12,-2147483648,2147483647
+/REP,1,0,0,1,0,0;
+424,/REG,TimeUSResolution_@_UL,[time in microseconds for TPU - times,Resolution 1 us],6,0,[us],3,5,0,4294967295
+/REP,1,0,0,1,0,0;
+425,/REG,TimeUSResolution_@_UL_@@_10_12,[time in microseconds for TPU - times,Resolution 1 us],6,0,[us],10,12,0,4294967295
+/REP,1,0,0,1,0,0;
+426,/REG,Time_DynTst,[time conversion for dynamic test with lower resolution to fit in curve],6,0,[s],3,5,-83886.08,83883.52
+/REP,0.390625,0,0,1,0,0;
+427,/REG,Time_DynTst_@@_5_7,[time conversion for dynamic test with lower resolution to fit in curve],6,0,[s],5,7,-83886.08,83883.52
+/REP,0.390625,0,0,1,0,0;
+428,/REG,Time_ms,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],4,5,0,655350
+/REP,0.1,0,0,1,0,0;
+429,/REG,Time_ms_10ms,[timer in the 10ms cycle],6,0,[ms],4,5,0,2550
+/REP,0.1,0,0,1,0,0;
+430,/REG,Time_ms_20ms,[time counter in 20 ms cycle,displayed in ms],6,0,[ms],4,5,0,1310700
+/REP,0.05,0,0,1,0,0;
+431,/REG,Time_ms_20ms_@@_8_8,[time counter in 20 ms cycle,displayed in ms],6,0,[ms],8,8,0,1310700
+/REP,0.05,0,0,1,0,0;
+432,/REG,Time_ms_20ms_@_UB,[time counter in 20 ms cycle,displayed in ms],6,0,[ms],4,5,0,5100
+/REP,0.05,0,0,1,0,0;
+433,/REG,Time_ms_20ms_@_UB_@@_5_5,[time counter in 20 ms cycle,displayed in ms],6,0,[ms],5,5,0,5100
+/REP,0.05,0,0,1,0,0;
+434,/REG,Time_ms_40ms,[timer (counter) in ms in the 40 ms cycle],6,0,[ms],4,5,0,10200
+/REP,0.025,0,0,1,0,0;
+435,/REG,Time_ms_40ms_@@_5_5,[timer (counter) in ms in the 40 ms cycle],6,0,[ms],5,5,0,10200
+/REP,0.025,0,0,1,0,0;
+436,/REG,Time_ms_@@_4_7,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],4,7,0,655350
+/REP,0.1,0,0,1,0,0;
+437,/REG,Time_ms_@@_5_7,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],5,7,0,655350
+/REP,0.1,0,0,1,0,0;
+438,/REG,Time_ms_@@_6_7,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],6,7,0,655350
+/REP,0.1,0,0,1,0,0;
+439,/REG,Time_ms_@_SW,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],4,5,-327680,327670
+/REP,0.1,0,0,1,0,0;
+440,/REG,Time_ms_@_SW_@@_5_7,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],5,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+441,/REG,Time_ms_@_SW_@@_6_7,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],6,7,-327680,327670
+/REP,0.1,0,0,1,0,0;
+442,/REG,Time_ms_@_UL,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],4,5,0,42949672950
+/REP,0.1,0,0,1,0,0;
+443,/REG,Time_ms_@_UL_@@_11_12,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],11,12,0,42949672950
+/REP,0.1,0,0,1,0,0;
+444,/REG,Time_ms_@_UL_@@_9_12,[time in ms for error debouncing (DSM) and SW-Timer],6,0,[ms],9,12,0,42949672950
+/REP,0.1,0,0,1,0,0;
+445,/REG,Time_PwmHigh,[period time from HWE (Tio_PwmGetAvrg)],6,0,[us],2,5,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+446,/REG,Time_PwmHigh_@@_4_12,[period time from HWE (Tio_PwmGetAvrg)],6,0,[us],4,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+447,/REG,Time_PwmHigh_@@_8_12,[period time from HWE (Tio_PwmGetAvrg)],6,0,[us],8,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+448,/REG,Time_PwmHigh_@@_9_12,[period time from HWE (Tio_PwmGetAvrg)],6,0,[us],9,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+449,/REG,Time_s,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],1,5,0,42949672.95
+/REP,100,0,0,1,0,0;
+450,/REG,Time_s_@@_4_12,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],4,12,0,42949672.95
+/REP,100,0,0,1,0,0;
+451,/REG,Time_s_@@_8_12,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],8,12,0,42949672.95
+/REP,100,0,0,1,0,0;
+452,/REG,Time_s_@_SW,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+453,/REG,Time_s_@_SW_@@_2_7,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],2,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+454,/REG,Time_s_@_SW_@@_3_7,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+455,/REG,Time_s_@_UW,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],1,5,0,655.35
+/REP,100,0,0,1,0,0;
+456,/REG,Time_s_@_UW_@@_3_7,[time in s for error debouncing (DSM) and SW-Timer],6,0,[s],3,7,0,655.35
+/REP,100,0,0,1,0,0;
+457,/REG,TransR,[transition ratio (of gearbox etc.)],6,0,[-],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+458,/REG,TransR_@@_2_7,[transition ratio (of gearbox etc.)],6,0,[-],2,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+459,/REG,TransR_@@_3_7,[transition ratio (of gearbox etc.)],6,0,[-],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+460,/REG,Trq,[engine torque],6,0,[Nm],2,5,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+461,/REG,Trq32,[compu method for inner torque in 32bit representation],6,0,[Nm],0,7,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+462,/REG,Trq32_@@_4_12,[compu method for inner torque in 32bit representation],6,0,[Nm],4,12,-3276.8,3276.7999984741
+/REP,655360,0,0,1,0,0;
+463,/REG,TrqDT,[integrated clutch torque],6,0,[Nm*s],3,5,-32768,32767
+/REP,1,0,0,1,0,0;
+464,/REG,TrqDT_@@_5_7,[integrated clutch torque],6,0,[Nm*s],5,7,-32768,32767
+/REP,1,0,0,1,0,0;
+465,/REG,TrqDT_@_UW,[integrated clutch torque],6,0,[Nm*s],3,5,0,65535
+/REP,1,0,0,1,0,0;
+466,/REG,TrqDT_@_UW_@@_5_7,[integrated clutch torque],6,0,[Nm*s],5,7,0,65535
+/REP,1,0,0,1,0,0;
+467,/REG,TrqPrp,[propulsion torque],6,0,[Nm],2,5,-6553.6,6553.4
+/REP,5,0,0,1,0,0;
+468,/REG,TrqPrpDT,[integrated propulsion torque],6,0,[Nm*s],3,5,-163840,163835
+/REP,0.2,0,0,1,0,0;
+469,/REG,TrqPrpDT_@@_6_7,[integrated propulsion torque],6,0,[Nm*s],6,7,-163840,163835
+/REP,0.2,0,0,1,0,0;
+470,/REG,TrqPrpDT_@_UW,[integrated propulsion torque],6,0,[Nm*s],3,5,0,327675
+/REP,0.2,0,0,1,0,0;
+471,/REG,TrqPrpDT_@_UW_@@_6_7,[integrated propulsion torque],6,0,[Nm*s],6,7,0,327675
+/REP,0.2,0,0,1,0,0;
+472,/REG,TrqPrp_@@_3_7,[propulsion torque],6,0,[Nm],3,7,-6553.6,6553.4
+/REP,5,0,0,1,0,0;
+473,/REG,TrqPrp_@@_4_7,[propulsion torque],6,0,[Nm],4,7,-6553.6,6553.4
+/REP,5,0,0,1,0,0;
+474,/REG,TrqPrp_@_SL,[propulsion torque],6,0,[Nm],2,5,-429496729.6,429496729.4
+/REP,5,0,0,1,0,0;
+475,/REG,TrqPrp_@_SL_@@_9_12,[propulsion torque],6,0,[Nm],9,12,-429496729.6,429496729.4
+/REP,5,0,0,1,0,0;
+476,/REG,TrqPrp_@_UW,[propulsion torque],6,0,[Nm],2,5,0,13107
+/REP,5,0,0,1,0,0;
+477,/REG,TrqPrp_@_UW_@@_5_7,[propulsion torque],6,0,[Nm],5,7,0,13107
+/REP,5,0,0,1,0,0;
+478,/REG,Trq_@@_2_7,[engine torque],6,0,[Nm],2,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+479,/REG,Trq_@@_3_7,[engine torque],6,0,[Nm],3,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+480,/REG,Trq_@@_4_7,[engine torque],6,0,[Nm],4,7,-3276.8,3276.7
+/REP,10,0,0,1,0,0;
+481,/REG,Trq_@_SL,[engine torque],6,0,[Nm],2,5,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+482,/REG,Trq_@_SL_@@_9_12,[engine torque],6,0,[Nm],9,12,-214748364.8,214748364.7
+/REP,10,0,0,1,0,0;
+483,/REG,Trq_float,[engine torque],6,0,[Nm],3,5,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+484,/REG,Trq_float_@@_4_9,[engine torque],6,0,[Nm],4,9,-3.4E+38,3.4E+38
+/REP,1,0,0,1,0,0;
+485,/REG,UC_Curr,[condensator current MCy330 hardware encapsulation],6,0,[A],2,5,0,6553.5
+/REP,10,0,0,1,0,0;
+486,/REG,UC_Curr_@@_2_7,[condensator current MCy330 hardware encapsulation],6,0,[A],2,7,0,6553.5
+/REP,10,0,0,1,0,0;
+487,/REG,UC_Volt,[condensator voltage for MCy330 hardware encapsulation],6,0,[V],2,5,0,6553.5
+/REP,10,0,0,1,0,0;
+488,/REG,UC_Volt_@@_2_7,[condensator voltage for MCy330 hardware encapsulation],6,0,[V],2,7,0,6553.5
+/REP,10,0,0,1,0,0;
+489,/REG,Vel,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+490,/REG,Vel2Nm_2,[conversion factor vehicle speed to propulsional torque],6,0,[[Nm/Km/h]],1,5,0,152.40697674419
+/REP,430,0,0,1,0,0;
+491,/REG,Vel2Nm_2_@@_3_7,[conversion factor vehicle speed to propulsional torque],6,0,[[Nm/Km/h]],3,7,0,152.40697674419
+/REP,430,0,0,1,0,0;
+492,/REG,Vel2Nm_2_@_SW,[conversion factor vehicle speed to propulsional torque],6,0,[[Nm/Km/h]],1,5,-76.204651162791,76.202325581395
+/REP,430,0,0,1,0,0;
+493,/REG,Vel2Nm_2_@_SW_@@_3_7,[conversion factor vehicle speed to propulsional torque],6,0,[[Nm/Km/h]],3,7,-76.204651162791,76.202325581395
+/REP,430,0,0,1,0,0;
+494,/REG,Vel2TrqPrp,[conversion from vehicle speed to propulsion torque],6,0,[Nm/(km/h)],1,5,0,159.99755859375
+/REP,409.6,0,0,1,0,0;
+495,/REG,Vel2TrqPrp_@@_2_7,[conversion from vehicle speed to propulsion torque],6,0,[Nm/(km/h)],2,7,0,159.99755859375
+/REP,409.6,0,0,1,0,0;
+496,/REG,VelToN,[ratio vehicle speed to engine speed v/n],6,0,[(km/h)/rpm],0,7,-0.32768,0.32767
+/REP,100000,0,0,1,0,0;
+497,/REG,VelToN_@@_1_8,[ratio vehicle speed to engine speed v/n],6,0,[(km/h)/rpm],1,8,-0.32768,0.32767
+/REP,100000,0,0,1,0,0;
+498,/REG,Vel_@@_1_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],1,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+499,/REG,Vel_@@_2_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],2,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+500,/REG,Vel_@@_3_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],3,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+501,/REG,Vel_@@_4_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],4,7,-327.68,327.67
+/REP,100,0,0,1,0,0;
+502,/REG,Vel_@_UW,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],1,5,0,655.35
+/REP,100,0,0,1,0,0;
+503,/REG,Vel_@_UW_@@_3_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],3,7,0,655.35
+/REP,100,0,0,1,0,0;
+504,/REG,Vel_@_UW_@@_5_7,[vehicle speed,same internal resolution as Vel_SI],6,0,[km/h],5,7,0,655.35
+/REP,100,0,0,1,0,0;
+505,/REG,Vel_SI,[vehicle velocity (in m/s)],6,0,[m/s],1,5,0,0.70833333333333
+/REP,360,0,0,1,0,0;
+506,/REG,Vol,[volume],6,0,[[l]],1,5,-327.68,327.67
+/REP,100,0,0,1,0,0;
+507,/REG,Volt,[voltage in mV (from ADC)],6,0,[mV],3,5,-160156.40273705,160151.51515152
+/REP,0.2046,0,0,1,0,0;
+508,/REG,Volt_@@_4_7,[voltage in mV (from ADC)],6,0,[mV],4,7,-160156.40273705,160151.51515152
+/REP,0.2046,0,0,1,0,0;
+509,/REG,Volt_@@_6_7,[voltage in mV (from ADC)],6,0,[mV],6,7,-160156.40273705,160151.51515152
+/REP,0.2046,0,0,1,0,0;
+
+510,/REG,Sig_OneToOneDSM,[conversion ecu -> dsm],6,0,[-],10,10,-32.768,32.767
+/REP,-1,0,0,-1,0,0;
+511,/REG,Sig_rDSM,[conversion ecu -> DSM for ratio],6,0,[-],10,10,-32.768,32.767
+/REP,-2.5485312,0,0,-1,0,0;
+512,/REG,Sig_uDSM,[conversion ecu -> DSM for voltage],6,0,[mV],10,10,-32.768,32.767
+/REP,-0.049048758,0,0,-1,0,0;
+513,/REG,Sig_uBattDSM,[conversion ecu -> dsm of battery voltage],6,0,[V],10,10,-32.768,32.767
+/REP,-8.917389,0,0,-1,0,0;
+514,/REG,Sig_pDSM,[conversion ecu -> DSM for Pressure],6,0,[bar],10,10,-32.768,32.767
+/REP,-72.834,0,0,-1,0,0;
+515,/REG,Sig_tDSM,[conversion ecu -> DSM for Temperature],6,0,[deg C],10,10,-32.768,32.767
+/REP,-1.0004,0,0,-1,50.249256,0;
+516,/REG,Sig_qDSM,[conversion ecu -> dsm of quantity],6,0,[mg/str.],10,10,-32.768,32.767
+/REP,-1.2817,0,0,-1,0,0;
+517,/REG,Sig_Vel2NDSM,[Convertion ratio velocity to engine speed interface dsm],6,0,[(km/h)/rpm],10,10,-32.768,32.767
+/REP,-512.4,0,0,-1,0,0;
+518,/REG,Sig_vDSM,[conversion ecu -> DSM for vehicle speed],6,0,[km/h],10,10,-32.768,32.767
+/REP,-1.0004,0,0,-1,0,0;
+519,/REG,Sig_Carb_vDSM,[conversion ecu -> dsm of velocity (OBD scaling)],6,0,[km/h],10,10,-32.768,32.767
+/REP,-1,0,0,-1,0,0;
+520,/REG,Sig_Carb_tDSM,[conversion ecu -> dsm of temperature (OBD scaling)],6,0,[deg C],10,10,-32.768,32.767
+/REP,-1,0,0,-1,0,0;
+521,/REG,Sig_nDSM,[conversion ecu -> dsm engine speed values],6,0,[rpm],10,10,-32.768,32.767
+/REP,-0.05002,0,0,-1,0,0;
+522,/REG,Sig_currDSM,[conversion ecu -> DSM for current],6,0,[mA],3,5,-32.768,32.767
+/REP,-0.050996,0,0,-1,0,0;
+523,/REG,Sig_RailPresDSM,[conversion ecu -> DSM for rail pressure],6,0,[bar],10,10,-32.768,32.767
+/REP,-0.1281,0,0,-1,0,0;
+524,/REG,Sig_mAirCylDSM,[conversion ecu -> DSM for airmass per cylinder],6,0,[kg/h],10,10,-32.768,32.767
+/REP,-1.2749,0,0,-1,0,0;
+525,/REG,Sig_WToB1DSM,[conversion ecu -> DSM for shift operation 1],6,0,[-],10,10,-32.768,32.767
+/REP,-1,0,0,-1,0,0;
+526,/REG,Sig_WToB2DSM,[conversion ecu -> DSM for shift operation 2],6,0,[-],10,10,-32.768,32.767
+/REP,-1,0,0,-1,0,0;
+
+
+
+
+1,/SRC,Eng_nAvrg,[average engine speed],$3FAE4A,-2,63,0,0;
+2,/SRC,AccPed_rChkdVal,[AccPed ratio after security check],$3FACEA,-2,270,0,0;
+3,/SRC,VSSCD_v,[vehicle speed (velocity)],$3FB04E,-2,500,0,0;
+4,/SRC,AFSCD_uRaw,[raw value of airmass sensor voltage],$3FACBC,-2,509,0,0;
+5,/SRC,AFSCD_uRawTempAir,[induction temperature: voltage raw value of air temperature],$3FACC0,-2,509,0,0;
+6,/SRC,InjCtl_qRaw,[raw value of injection mass],$3FAF7E,-2,127,0,0;
+7,/SRC,AFSCD_facCorIpo_mp,[Resulting range of the correction curve],$400032,-2,91,0,0;
+8,/SRC,InjCtl_qCurr,[current injection mass],$3FAF74,-2,127,0,0;
+9,/SRC,APSCD_pVal,[atmospheric pressure],$3FACD8,-2,283,0,0;
+10,/SRC,CTSCD_tClnt,[Coolant temperature],$3FAD32,-2,379,0,0;
+11,/SRC,IATSCD_tAir,[intake air temperature],$3FAEEC,-2,379,0,0;
+12,/SRC,AirCtl_rGvnrOut_mp,[Controller output ( controller correcting variable )],$3FE5D2,-2,270,0,0;
+13,/SRC,APPCD_uRawAPP1,[accelerator pedal 1 position raw value],$3FACD0,-2,509,0,0;
+14,/SRC,APPCD_uRawAPP2,[accelerator pedal 2 position raw value],$3FACD2,-2,509,0,0;
+15,/SRC,APSCD_uRaw,[raw ADC signal voltage of atmospheric pressure],$3FACDA,-2,509,0,0;
+16,/SRC,Eng_dnAvrg,[average engine speed acceleration per sec.],$3FAE48,-2,46,0,0;
+17,/SRC,DrvTrn_rTransDT,[drivetrain transmission (wheel torque per engine torque)],$3FAE08,-2,459,0,0;
+18,/SRC,ASDdc_nAvrg_mp,[engine speed for parameter set selection at ASDdc],$4000C8,-2,63,0,0;
+19,/SRC,ASDrf_dtrqInrLtd_mp,[time derivative of CoEng_trqInrLtd],$4000E0,-2,50,0,0;
+20,/SRC,ASMod_rRelPosVSA,[Relative swirl valve position],$3FACE4,-2,270,0,0;
+21,/SRC,BattCD_uRaw,[raw ADC signal value for battery voltage],$3FAD24,-2,509,0,0;
+22,/SRC,BPA_rBPACD,[controlled variable for Boost Pressure Actuator (actuator coordinator output)],$3FAD12,-2,270,0,0;
+23,/SRC,BPSCD_uRawVal,[Raw value of boost pressure from sensor],$3FAD1E,-2,509,0,0;
+24,/SRC,CaSCD_tiPeriodRev,[Period of one phasewheel revolution],$3FAD3C,-2,257,0,0;
+25,/SRC,CaSCD_tiPeriodRevHold,[Last but one period of one phasewheel revolution],$3FAD3E,-2,257,0,0;
+26,/SRC,Clg_tClntStrtVal_mp,[value of coolant temperature at the start of dynamic plausibility test],$40019C,-2,379,0,0;
+27,/SRC,CoEng_nTrqLimErrCUR_mp,[x-input of curves CoEng_trqLimErr_CUR,CoEng_trqLimEr2_CUR,CoEng_trqLimEr3_CUR and CoEng_trqLimErr4_CUR],$400228,-2,63,0,0;
+28,/SRC,CrSCD_tiIncr,[current increment period (1 increment = angular range of 360°CrS/CrSCD_ctIncs_C,sampling = 2ms)],$3FADFA,2,411,0,0;
+29,/SRC,CrSCD_nAvrg,[average crankshaft speed of the latest and previous segment],$3FADEA,-2,63,0,0;
+30,/SRC,CTSCD_uRaw,[rawvalue of coolant temperature],$3FAD36,-2,509,0,0;
+31,/SRC,EATSCD_uRaw,[voltage raw value of environment air temperature],$3FAE0E,-2,508,0,0;
+32,/SRC,EGRVlv_rEGR,[control duty-cycle for EGR valve],$3FAE12,-2,270,0,0;
+33,/SRC,Gearbx_nTrqMSSLim_mp,[x-input for multiple state switch dependent limitation curves],$40071E,-2,63,0,0;
+34,/SRC,EngM_tTrqFrc_mp,[Selected temperature for calculation of frictional torque],$40057A,-2,379,0,0;
+35,/SRC,FTSCD_tFuel,[Fuel temperature],$3FAE7A,-2,379,0,0;
+36,/SRC,OTSCD_tEngOil,[engine oil temperature],$3FAFC0,-2,379,0,0;
+37,/SRC,EngPrt_nOvhtPrvNRngMAP_mp,[x-input of the map EngPrt_qOvhtPrvNRng_MAP on the application tool],$400582,-2,63,0,0;
+38,/SRC,EngPrt_facOvhtPrv,[minimum prevention factor calculated from temperature curves],$3FAE38,-2,91,0,0;
+39,/SRC,Eng_nTrqAPSCorMAP_mp,[x-input of the map Eng_trqAPSCor_MAP  on the application tool],$4004F0,-2,63,0,0;
+40,/SRC,BattCD_u,[Battery voltage],$3FAD20,-2,512,0,0;
+41,/SRC,InjCtl_qSetUnBal,[current injection quantity],$3FAF82,-2,127,0,0;
+42,/SRC,FlMng_tFlMng_mp,[temperature selected from engine temperature field],$40063A,-2,379,0,0;
+43,/SRC,FlMng_mAirPerCyl,[Air mass for smoke limitation],$3FAE80,-2,4,0,0;
+44,/SRC,CoEng_trqInrSet,[inner torque set value],$3FAD9E,-2,480,0,0;
+45,/SRC,FrmMng_pwrEng,[Actuel power of the engine],$3FAEA2,-2,291,0,0;
+46,/SRC,FTSCD_uRaw,[voltage raw value of fuel temperature],$3FAE7E,-2,509,0,0;
+47,/SRC,Eng_tStrt,[engine starting temperature],$3FAE50,-2,379,0,0;
+48,/SRC,GlwCtl_tFlmStrtMin_mp,[Temp at beginn of flame start],$400746,-2,379,0,0;
+49,/SRC,FlSys_t,[current system temperature],$3FAE8A,-2,379,0,0;
+50,/SRC,IATSCD_uRaw,[airtemperature sensor raw value],$3FAEF0,-2,509,0,0;
+51,/SRC,Eng_tEng,[engine temperature],$3FAE4E,-2,379,0,0;
+52,/SRC,Rail_pSetPointFlTempCor,[rail pressure correction value,dependent on fuel temperature],$3FB016,-2,285,0,0;
+53,/SRC,StSys_tiAftStrtDone,[time after start phase has been finished],$3FB02A,-2,454,0,0;
+54,/SRC,RailCD_pPeak,[maximum rail pressure of last 10ms],$3FAFF4,-2,285,0,0;
+55,/SRC,InjCrv_tiPiI1MI1,[time between end of PiI1 and begin of MI1],$3FAF64,-2,142,0,0;
+56,/SRC,InjVCD_pInET_mp,[X-input of map InjVCD_tiET_MAP on the application tool],$400850,-2,285,0,0;
+57,/SRC,InjVCD_volInET_mp,[Y-input of map InjVCD_tiET_MAP on the application tool],$400852,-2,136,0,0;
+58,/SRC,InjVlv_qInAddBalMap_mp,[Y-input of InjVlv_facAddBalRls_MAP on the application tool],$40086E,-2,130,0,0;
+59,/SRC,InjCrv_qPiI1Des,[desired injection quantity for PiI 1],$3FAF3E,-2,130,0,0;
+60,/SRC,InjCrv_qPoI2Des,[post injection 2 setpoint quantity],$3FAF56,-2,130,0,0;
+61,/SRC,InjCrv_qMI1Des,[setpoint quantity for main injection],$3FAF38,-2,130,0,0;
+62,/SRC,InjVlv_rMI1WvCorNorm_mp,[rail pressure dependend normalized MI1 ratio for pressure wave compensation],$4008E0,-2,296,0,0;
+63,/SRC,InjCrv_qPiI2Des,[desired injection quantity for PiI2],$3FAF46,-2,130,0,0;
+64,/SRC,InjVlv_tiPiI1MI1Cor_mp,[corrected time distance between end of PiI1 and begin of MI1],$4008E6,-2,142,0,0;
+65,/SRC,RailCD_pAct_mp,[actual rail pressure],$3FE7D0,-2,285,0,0;
+66,/SRC,InjVlv_tiMI1PoI2Cor_mp,[corrected time distance between end of MI1 and begin of PoI2],$4008E2,-2,142,0,0;
+67,/SRC,InjUn_volMI1Cor_mp,[corrected volume of main injection 1],$40083E,-2,136,0,0;
+68,/SRC,LIGov_tLIGov_mp,[Selected temperature out of temperature field for parameter adaption],$400912,-2,379,0,0;
+69,/SRC,LIGov_nDiff_mp,[n difference between setpoint and current value],$400906,-2,63,0,0;
+70,/SRC,MSSCD_uRawVal,[Raw voltage from multiple state switch],$3FAFBC,-2,509,0,0;
+71,/SRC,OTSCD_uRaw,[raw value of oiltemperature sensor],$3FAFC4,-2,509,0,0;
+72,/SRC,OvRMon_phiInjAct_mp,[angle of the last processed injection],$40093C,-2,13,0,0;
+73,/SRC,OvRMon_nAvrg,[redundant average engine speed in the overrun monitoring],$3FB7D2,-2,63,0,0;
+74,/SRC,PCR_qDes,[injection quantity for desired value calculation],$3FAFCC,-2,131,0,0;
+75,/SRC,PCR_qCtl,[injection quantity used for control value calculation],$3FAFCA,-2,131,0,0;
+76,/SRC,PCVCD_uRawVal_mp,[analog input raw value],$4009DE,-2,509,0,0;
+77,/SRC,Rail_pSetPoint,[rail pressure setpoint],$3FB010,-2,285,0,0;
+78,/SRC,Rail_pPCVSet,[setpoint value (rail pressure) of pressure control valve],$3FB00E,-2,285,0,0;
+79,/SRC,Prp_trqEng,[to be deleted],$3FAFEA,-2,480,0,0;
+80,/SRC,Prp_trqCor_mp,[Corrected valve of the propulsion torque due to the LIGov limited torque from AccPed.],$4009EA,-2,473,0,0;
+81,/SRC,RailCD_uPeakRaw,[raw value of rail pressure],$3FAFF8,-2,509,0,0;
+82,/SRC,PCVCD_iActVal,[analog input for electrical current through pressure control valve],$3FAFD6,-2,34,0,0;
+83,/SRC,StSys_tStrt_mp,[Selected temperature out of engine temperature field Eng_tFld for starting cut out.],$400AA6,-2,379,0,0;
+84,/SRC,StSys_tAddCor_mp,[Selected temperature out of temperature field for APS starting torque correction],$400AA2,-2,379,0,0;
+85,/SRC,StSys_tStrtBas_mp,[Selected temperature out of engine temperature field Eng_tFld],$400AAE,-2,379,0,0;
+86,/SRC,ThrVlv_rTVA,[Controlled variable of Throttle Valve (actuator coordinator output)],$3FB036,-2,270,0,0;
+87,/SRC,VSA_rVSA,[Controlled variable for Variable Swirl Actuator (actuator coordinator output) [-]],$3FB046,-2,54,0,0;
+88,/SRC,Finta_1,[Controlled variable for Variable SwirELTRACl Actuator (actuator coordinator output) [-]],$3FB046,-2,54,0,0;
+89,/SRC,Finta_2,[Controlled variable for Variable SwirELTRACl Actuator (actuator coordinator output) [-]],$3FB046,-2,54,0,0;
+90,/SRC,Finta_3,[Controlled variable for Variable SwirELTRACl Actuator (actuator coordinator output) [-]],$3FB046,-2,54,0,0;
+
+91,/SRC,Eng_nAvrg__n_DLen2,[average engine speed],$3FAB30,1,521,0,0;
+92,/SRC,BattCD_u__uBatt_DLen1,[battery voltage],$3FAA10,1,513,0,0;
+93,/SRC,ACCD_stMnSwtRawVal__OneToOne_DLen1,[raw value of status from air conditioning compressor main switch],$3FA872,1,510,0,0;
+94,/SRC,AccPed_stSecCase__OneToOne_DLen1,[status of unplausibility between AccPed and Brake],$3FA880,1,510,0,0;
+95,/SRC,ACCtl_stLogicOut__OneToOne_DLen1,[AC compressor control output],$3FA874,1,510,0,0;
+96,/SRC,APPCD_rFlt__r_DLen1,[filtered accelerator pedal sensor signal],$3FA9BA,1,511,0,0;
+97,/SRC,APPCD_uRawAPP1__u_DLen1,[accelerator pedal 1 position raw value],$3FA9C0,1,512,0,0;
+98,/SRC,BPSCD_pFltVal__p_DLen1,[filtered value of boost pressure],$3FAA04,1,514,0,0;
+99,/SRC,BrkCD_stMnSwtRawVal__OneToOne_DLen1,[Brake main switch undebounced raw value],$3FA88C,1,510,0,0;
+100,/SRC,BrkCD_stPressed__OneToOne_DLen1,[Brake pressed state],$3FA88E,1,510,0,0;
+101,/SRC,BrkCD_stRedSwtRawVal__OneToOne_DLen1,[Brake redundant switch undebounced raw value],$3FA892,1,510,0,0;
+102,/SRC,CoEng_stEng__OneToOne_DLen1,[current engine state],$3FA8A4,1,510,0,0;
+103,/SRC,ConvCD_stDebVal__OneToOne_DLen1,[debounced value of clutch signal],$3FA8BB,1,510,0,0;
+104,/SRC,ConvCD_stRawVal__OneToOne_DLen1,[Raw value of clutch signal],$3FA8C0,1,510,0,0;
+105,/SRC,CTSCD_tClnt__t_DLen1,[coolant temperature],$3FAA22,1,515,0,0;
+106,/SRC,FanCtl_stOutVal__OneToOne_DLen1,[status of fan control output],$3FA8F6,1,510,0,0;
+107,/SRC,FlSys_stFlFltHtg__OneToOne_DLen1,[control status of fuel filter heating],$3FA8F7,1,510,0,0;
+108,/SRC,FTSCD_tFuel__t_DLen1,[Fuel temperature],$3FAB06,1,515,0,0;
+109,/SRC,GlwCD_stRawVal__OneToOne_DLen1,[Glow control unit raw value of digital input],$3FA919,1,510,0,0;
+110,/SRC,GlwCtl_stActrOut__OneToOne_DLen1,[Logical value to switch ON/OFFglow relay actuator],$3FA91A,1,510,0,0;
+111,/SRC,GlwCtl_stLampOut__OneToOne_DLen1,[state of glow indicator],$3FA91C,1,510,0,0;
+112,/SRC,GlwCtl_stLogic__OneToOne_DLen2,[current state of glow control (state machine)],$3FABAA,1,510,0,0;
+113,/SRC,IATSCD_tAir__t_DLen1,[intake air temperature],$3FABB8,1,515,0,0;
+114,/SRC,IATSCD_tAirLin__Carb_t_DLen1,[linearized phys. value from HWK before function TransStage],$3FABBA,1,520,0,0;
+115,/SRC,InjCtl_qCurr__q_DLen1,[current injection mass],$3FAC40,1,516,0,0;
+116,/SRC,MFLvCD_stMinusSwtDebVal__OneToOne_DLen1,[debounced value of cruise control minus switch],$3FA937,1,510,0,0;
+117,/SRC,MFLvCD_stOffSwtDebVal__OneToOne_DLen1,[debounced value of cruise control off switch],$3FA939,1,510,0,0;
+118,/SRC,MFLvCD_stPlusSwtDebVal__OneToOne_DLen1,[debounced value of cruise control plus switch],$3FA93B,1,510,0,0;
+119,/SRC,MFLvCD_stResSwtDebVal__OneToOne_DLen1,[debounced value of cruise control resume switch],$3FA93D,1,510,0,0;
+120,/SRC,MSSCD_stSwt__OneToOne_DLen1,[State of multiple state switch],$3FA943,1,510,0,0;
+121,/SRC,MSSCD_uRawVal__u_DLen1,[Raw voltage from multiple state switch],$3FAC88,1,512,0,0;
+122,/SRC,OTSCD_tEngOil__t_DLen1,[engine oil temperature],$3FAC8C,1,515,0,0;
+123,/SRC,VehDa_rVn__Vel2N_DLen2,[ratio of vehicle speed to engine speed],$3FAD1E,1,517,0,0;
+124,/SRC,VSSCD_v__v_DLen1,[vehicle speed (velocity)],$3FAD12,1,518,0,0;
+125,/SRC,VSSCD_vSensVal__Carb_v_DLen1,[Vehicle speed sensed value],$3FAD1A,1,519,0,0;
+126,/SRC,CaSCD_stPhaseSig_mp__OneToOne_DLen1,[State of phase signal (signal quality)],$3FE604,1,510,0,0;
+127,/SRC,CaSCD_stPhaseSync_mp__OneToOne_DLen4,[State of phase synchronisation (Waveform identification)],$3FE606,1,510,0,0;
+128,/SRC,Dfp_APP1_mp_OneToOne__DLen1,[Measurement point for fault path Dfp_APP1],$3FE624,1,510,0,0;
+129,/SRC,Dfp_BattCD_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_BattCD],$3FE62A,1,510,0,0;
+130,/SRC,Dfp_CTSCD_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_CTSCD],$3FE64A,1,510,0,0;
+131,/SRC,Dfp_FanCD_mp__OneToOne_DLen1,[defect path signals errors in the feed cable to fan],$3FE65C,1,510,0,0;
+132,/SRC,Dfp_FTSCD_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_FTSCD],$3FE668,1,510,0,0;
+133,/SRC,Dfp_GlwCtl_mp__OneToOne_DLen1,[error of glow control feed back],$3FE670,1,510,0,0;
+134,/SRC,Dfp_IATSCD_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_IATSCD],$3FE680,1,510,0,0;
+135,/SRC,Dfp_PSPCD_Actr_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_PSPCD_Actr],$3FE6CC,1,510,0,0;
+136,/SRC,Dfp_VSSCD1_mp__OneToOne_DLen1,[Measurement point for fault path Dfp_VSSCD1],$3FE6FC,1,510,0,0;
+137,/SRC,MeUnCD_iActFlt_mp__curr_DLen2,[actual value of current filtered by metering unit current regulator],$3FE7DA,1,522,0,0;
+138,/SRC,RailCD_pPeak__RailPres_DLen2,[maximum rail pressure of last 10ms],$3FACBA,1,523,0,0;
+139,/SRC,AFSCD_mAirPerCyl__mAirCyl_DLen1,[value of airmass per cylinder],$3FA9A2,1,524,0,0;
+140,/SRC,APPCD_uRawAPP2__u_DLen1,[accelerator pedal 2 position raw value],$3FA9C2,1,512,0,0;
+141,/SRC,EngM_stSync__OneToOne_DLen1,[Meta state of crank- and cam shaft event handler (engine position management)],$3FA8E7,1,510,0,0;
+142,/SRC,InjVlv_stShOff__OneToOne_DLen1,[Status shut-off function of injectors],$3FA934,1,510,0,0;
+143,/SRC,CoEng_stCurrLim__WToB1_DLen2,[status word for type of lowest torque limitations],$3FAA6C,1,525,0,0;
+144,/SRC,Dfp_APP1_mp__WToB1_DLen2,[Measurement point for fault path Dfp_APP1],$3FE624,1,525,0,0;
+145,/SRC,Dfp_RailCD_mp__WToB1_DLen2,[Measurement point for error path Dfp_RailCD],$3FE6D0,1,525,0,0;
+146,/SRC,Dfp_BattCD_mp__WToB1_DLen2,[Measurement point for fault path Dfp_BattCD],$3FE62A,1,525,0,0;
+147,/SRC,Dfp_VSSCD1_mp__WToB1_DLen2,[Measurement point for fault path Dfp_VSSCD1],$3FE6FC,1,525,0,0;
+148,/SRC,Dfp_EGRCD_SigNpl_mp__WToB1_DLen2,[fault path for no load and excess temperature for EGR power stage],$3FE652,1,525,0,0;
+149,/SRC,Dfp_EngMCaS1_mp__WToB1_DLen2,[Measurement point for fault path Dfp_EngMCaS1],$3FE656,1,525,0,0;
+150,/SRC,Dfp_EngMOfsCaSCrS_mp__WToB1_DLen2,[measurement point for fault path Dfp_EngMOfsCaSCrS],$3FE65A,1,525,0,0;
+151,/SRC,Dfp_InjVlvCyl3A_mp__WToB1_DLen2,[error path A for cylinder 3],$3FE69A,1,525,0,0;
+152,/SRC,Dfp_InjVlvChipA_mp__WToB1_DLen2,[error path A for chip],$3FE68E,1,525,0,0;
+153,/SRC,Dfp_InjVlvBnk2A_mp__WToB1_DLen2,[error path A for bank 2],$3FE68A,1,525,0,0;
+154,/SRC,Dfp_InjVlvBnk1A_mp__WToB1_DLen2,[error path A for bank 1],$3FE686,1,525,0,0;
+155,/SRC,Dfp_EngMCrS1_mp__WToB1_DLen2,[Measurement point for fault path Dfp_EngMCrS1],$3FE658,1,525,0,0;
+156,/SRC,Dfp_FanCD_mp__WToB1_DLen2,[defect path signals errors in the feed cable to fan],$3FE65C,1,525,0,0;
+157,/SRC,Dfp_CTSCD_mp__WToB1_DLen2,[Measurement point for fault path Dfp_CTSCD],$3FE64A,1,525,0,0;
+158,/SRC,Dfp_IATSCD_mp__WToB1_DLen2,[Measurement point for fault path Dfp_IATSCD],$3FE680,1,525,0,0;
+159,/SRC,Dfp_FTSCD_mp__WToB1_DLen2,[Measurement point for fault path Dfp_FTSCD],$3FE668,1,525,0,0;
+160,/SRC,GlwCtl_stLogic__WToB1_DLen2,[current state of glow control (state machine)],$3FABAA,1,525,0,0;
+161,/SRC,Dfp_RailMeUn0_mp__WToB1_DLen2,[error path for monitoring positive governor deviation],$3FE6D2,1,525,0,0;
+162,/SRC,Dfp_EGRCD_Max_mp__WToB1_DLen2,[fault path for short circuit battery for EGR power stage],$3FE64E,1,525,0,0;
+163,/SRC,Dfp_EGRCD_Min_mp__WToB1_DLen2,[fault path for short circuit battery for EGR power stage],$3FE650,1,525,0,0;
+164,/SRC,Dfp_APP2_mp__WToB1_DLen2,[Measurement point for fault path Dfp_APP2],$3FE626,1,525,0,0;
+165,/SRC,CoEng_stCurrLim__WToB2_DLen2,[status word for type of lowest torque limitations],$3FAA6C,1,526,0,0;
+166,/SRC,Dfp_VSSCD1_mp__WToB2_DLen2,[Measurement point for fault path Dfp_VSSCD1],$3FE6FC,1,526,0,0;
+167,/SRC,Dfp_APP1_mp__WToB2_DLen2,[Measurement point for fault path Dfp_APP1],$3FE624,1,526,0,0;
+168,/SRC,Dfp_BattCD_mp__WToB2_DLen2,[Measurement point for fault path Dfp_BattCD],$3FE62A,1,526,0,0;
+169,/SRC,Dfp_CTSCD_mp__WToB2_DLen2,[Measurement point for fault path Dfp_CTSCD],$3FE64A,1,526,0,0;
+170,/SRC,Dfp_FTSCD_mp__WToB2_DLen2,[Measurement point for fault path Dfp_FTSCD],$3FE668,1,526,0,0;
+171,/SRC,Dfp_IATSCD_mp__WToB2_DLen2,[Measurement point for fault path Dfp_IATSCD],$3FE680,1,526,0,0;
+172,/SRC,Dfp_FanCD_mp__WToB2_DLen2,[defect path signals errors in the feed cable to fan],$3FE65C,1,526,0,0;
+173,/SRC,Dfp_APP2_mp__WToB2_DLen2,[Measurement point for fault path Dfp_APP2],$3FE626,1,526,0,0;
+174,/SRC,Dfp_RailCD_mp__WToB2_DLen2,[Measurement point for error path Dfp_RailCD],$3FE6D0,1,526,0,0;
+175,/SRC,Dfp_RailMeUn0_mp__WToB2_DLen2,[error path for monitoring positive governor deviation],$3FE6D2,1,526,0,0;
+176,/SRC,Dfp_EngMCaS1_mp__WToB2_DLen2,[Measurement point for fault path Dfp_EngMCaS1],$3FE656,1,526,0,0;
+177,/SRC,Dfp_EngMOfsCaSCrS_mp__WToB2_DLen2,[measurement point for fault path Dfp_EngMOfsCaSCrS],$3FE65A,1,526,0,0;
+178,/SRC,Dfp_EngMCrS1_mp__WToB2_DLen2,[Measurement point for fault path Dfp_EngMCrS1],$3FE658,1,526,0,0;
+179,/SRC,Dfp_InjVlvBnk1A_mp__WToB2_DLen2,[error path B for bank 1],$3FE686,1,526,0,0;
+180,/SRC,Dfp_InjVlvBnk2A_mp__WToB2_DLen2,[error path B for bank 2],$3FE68A,1,526,0,0;
+181,/SRC,APSCD_pVal__p_DLen1,[atmospheric pressure],$3FA9C8,1,514,0,0;
+
+
+/UMP,[],CoEng_stCurrLim,[status word for type of lowest torque limitations],$3FAD7A,2,252,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],CoEng_stCurrLimActive,[status of active minimum of limitation torques],$3FAD7C,2,252,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],EngM_stSync,[Meta state of crank- and cam shaft event handler (engine position management)],$3FAB94,1,243,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],VehDa_stTrqDem,[state of active torque demands],$3FB05E,2,252,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],PCR_pDesVal,[desired boost pressure],$3FAFC6,-2,283,Pres_hPa_@@_5_7,0,$FFFF,K;
+
+/UMP,[],AFSCD_dmAirPerTime,[HFM air mass flow],$3FACAA,-2,6,AirMassPerTime_@@_4_7,0,$FFFF,K;
+/UMP,[],DReqCD_stDebVal,[diagnosis request button,debounced value],$3FAB77,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BrkCD_stParkBrk,[Status park breake],$3FAB35,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BPSCD_pLin,[average linearized value of boost pressure],$3FAD18,-2,281,Pres_hPa_@@_5_7,0,$FFFF,K;
+/UMP,[],FBC_qDvtCyl_0_A,[Cylinder specific correction-quantity: Integrator-output],$3FB170,-2,127,InjMass_@@_3_7,0,$FFFF,K;
+/UMP,[],FBC_qDvtCyl_1_A,[Cylinder specific correction-quantity: Integrator-output],$3FB172,-2,127,InjMass_@@_3_7,0,$FFFF,K;
+/UMP,[],FBC_qDvtCyl_2_A,[Cylinder specific correction-quantity: Integrator-output],$3FB174,-2,127,InjMass_@@_3_7,0,$FFFF,K;
+/UMP,[],FBC_qDvtCyl_3_A,[Cylinder specific correction-quantity: Integrator-output],$3FB176,-2,127,InjMass_@@_3_7,0,$FFFF,K;
+/UMP,[],InjCrv_phiPiI1Des,[desired angle component for PiI1 start of energising],$3FAF1C,-2,13,AngleCrS_@@_3_7,0,$FFFF,K;
+/UMP,[],ACCD_stMnSwtDebVal,[debounced air conditioning main switch],$3FAB19,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],AFSCD_mAirPerCyl,[value of airmass per cylinder],$3FACB2,-2,4,AirMassPerCyl_@@_4_7,0,$FFFF,K;
+/UMP,[],ACCD_stMnSwtRawVal,[raw value of status from air conditioning compressor main switch],$3FAB1A,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],AccPed_stSecCase,[status of unplausibility between AccPed and Brake],$3FAB28,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],ACCtl_stLogicOut,[AC compressor control output],$3FAB1C,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],APPCD_rFlt,[filtered accelerator pedal sensor signal],$3FACCA,-2,270,Prc_@@_3_7,0,$FFFF,K;
+/UMP,[],BPSCD_pFltVal,[filtered value of boost pressure.],$3FAD14,-2,281,Pres_hPa_@@_5_7,0,$FFFF,K;
+/UMP,[],BrkCD_stMnSwtRawVal,[Brake main switch undebounced raw value],$3FAB34,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BrkCD_stPressed,[Brake pressed state],$3FAB36,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BrkCD_stRedSwtRawVal,[Brake redundant switch undebounced raw value],$3FAB3A,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],CaSCD_stPhaseSig_mp,[State of phase signal (signal quality)],$3FE5D4,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],CaSCD_stPhaseSync_mp,[State of phase synchronisation (Waveform identification)],$3FE5D6,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],CoEng_stEng,[current engine state [-]],$3FAB4C,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],ConvCD_stDebVal,[debounced value of clutch signal],$3FAB68,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],ConvCD_stRawVal,[Raw value of clutch signal],$3FAB6D,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],CTSCD_tClntLin,[linearized phys. value from HWK before function TransStage],$3FAD34,-2,374,Temp_Cels_@@_4_7,0,$FFFF,K;
+/UMP,[],Dfp_APP1_mp,[Measurement point for fault path Dfp_APP1],$3FE5F4,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_BattCD_mp,[Measurement point for fault path Dfp_BattCD],$3FE5FA,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_CTSCD_mp,[Measurement point for fault path Dfp_CTSCD],$3FE61C,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_FanCD_mp,[defect path signals errors in the feed cable to fan],$3FE630,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_FTSCD_mp,[Measurement point for fault path Dfp_FTSCD],$3FE64A,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_GlwCtl_mp,[error of glow control feed back],$3FE64C,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_IATSCD_mp,[Measurement point for fault path Dfp_IATSCD],$3FE664,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_PSPCD_Actr_mp,[Measurement point for fault path Dfp_PSPCD_Actr],$3FE6B2,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],Dfp_VSSCD1_mp,[Measurement point for fault path Dfp_VSSCD1],$3FE6E2,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],FanCtl_stOutVal,[status of fan control output],$3FABA3,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],FlSys_stFlFltHtg,[Control status of fuel filter heating],$3FABA4,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],GlwCD_stRawVal,[Glow control unit raw value of digital input],$3FAC68,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],GlwCtl_stActrOut,[Logical value to switch ON/OFFglow relay actuator],$3FAC28,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],GlwCtl_stLampOut,[state of glow indicator],$3FAC2A,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],GlwCtl_stLogic,[current state of glow control (state machine)],$3FAEE4,2,250,OneToOne_@_UW_@@_5_7,0,$FFFF,K;
+/UMP,[],IATSCD_tAirLin,[linearized phys. value from HWK before function TransStage],$3FAEEE,-2,374,Temp_Cels_@@_4_7,0,$FFFF,K;
+/UMP,[],MFLvCD_stMinusSwtDebVal,[debounced value of cruise control minus switch],$3FAC45,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],MFLvCD_stOffSwtDebVal,[debounced value of cruise control off switch],$3FAC46,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],MFLvCD_stPlusSwtDebVal,[debounced value of cruise control plus switch],$3FAC47,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],MFLvCD_stResSwtDebVal,[debounced value of cruise control resume switch],$3FAC48,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],MSSCD_stSwt,[State of multiple state switch],$3FAC4E,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],VehDa_rVn,[ratio of vehicle speed to engine speed],$3FB05A,-2,491,VelToN_@@_1_8,0,$FFFF,K;
+/UMP,[],VSSCD_vSensVal,[Vehicle speed sensed value],$3FB056,-2,494,Vel_@@_3_7,0,$FFFF,K;
+/UMP,[],PrpCCD_st2ndSpdLimSwtDebVal,[2nd speed limit switch debounced logical value],$3FAC60,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BrkCD_stMnSwtDebVal,[Brake main switch debounced logical value],$3FAB32,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],BrkCD_stRedSwtDebVal,[Brake redundant switch debounced logical value],$3FAB37,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],DReqCD_stRawVal,[diagnosis request button,raw value],$3FAB78,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],T15CD_stDebVal,[debounced value of terminal 15],$3FAC7D,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],T50CD_stDebVal,[debounced value of Terminal 50],$3FAC7F,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],PrpCCD_stAdjSpdLimBtnVal,[value of adjustable speed limit button],$3FAC63,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],ACCD_stMnSwtLogVal_mp,[AC main switch undebounced value],$400006,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;
+/UMP,[],CoDspl_stErrLmpOut_mp,[Error lamp on/off],$4001EE,-2,227,OneToOne_@@_5_7,0,$FFFF,K;
+/UMP,[],ACCtl_stLogicOut,[AC compressor control output],$3FAB1C,1,241,OneToOne_@_UB_@@_3_4,0,$FF,K;

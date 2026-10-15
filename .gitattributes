@@ -1,0 +1,2 @@
+# Les SHA-256 des manifestes portent sur les octets exacts de ces fichiers.
+data/ecu-sample/files/** binary

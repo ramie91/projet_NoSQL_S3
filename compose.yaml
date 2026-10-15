@@ -2,6 +2,7 @@ name: mapgarage
 services:
   app:
     build: .
+    image: mapgarage-app
     ports:
       - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8000}:8000"
     environment:
@@ -23,6 +24,14 @@ services:
       timeout: 6s
       retries: 3
       start_period: 30s
+  prepare-ecu:
+    profiles: [tools]
+    build: .
+    image: mapgarage-app
+    entrypoint: ["python", "scripts/prepare_ecu_excerpt.py"]
+    command: ["--directory", "/data/ecu", "--target-bytes", "1000000000"]
+    volumes:
+      - ./data/ecu-sample:/data/ecu:rw
   mongodb:
     image: mongo:8.0
     volumes:

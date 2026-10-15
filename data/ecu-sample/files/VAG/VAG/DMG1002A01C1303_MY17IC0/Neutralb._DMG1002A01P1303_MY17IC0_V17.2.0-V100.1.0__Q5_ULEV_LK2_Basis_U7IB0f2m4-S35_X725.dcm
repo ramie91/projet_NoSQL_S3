@@ -1,0 +1,78 @@
+* encoding="ISO-8859-1"
+* DAMOS-Austauschdatei
+* Erstellt von ADM V16.9.16
+* Erstellungsdatum: 22.09.2017 11:36:42
+*
+* Projekt: 
+* Datensatz: 
+
+KONSERVIERUNG_FORMAT 2.0
+
+
+FUNKTIONEN
+   FKT Fans "1100.1" "SWS-VWAG 1100.1.0-1100.1.0 Cooling and condenser fan control"
+END
+
+FESTWERT DATA_Fans.Fans_rAcDemCanDft_C_VW
+   LANGNAME "Default value of relative air conditioning demand via CAN"
+   DISPLAYNAME Fans_rAcDemCanDft_C_VW
+   FUNKTION Fans
+   EINHEIT_W "-"
+   WERT   0.000
+END
+
+FESTWERT DATA_Fans.Fans_rFan1CritStatVrfOff_C_VW
+   LANGNAME "ratio threshold to deactivate fan 1 verification when achieve crtitical state"
+   DISPLAYNAME Fans_rFan1CritStatVrfOff_C_VW
+   FUNKTION Fans
+   EINHEIT_W "%"
+   WERT   85.938
+END
+
+FESTWERT DATA_Fans.Fans_rFan1CritStatVrfOn_C_VW
+   LANGNAME "ratio threshold to activate fan 1 verification when leave crtitical state"
+   DISPLAYNAME Fans_rFan1CritStatVrfOn_C_VW
+   FUNKTION Fans
+   EINHEIT_W "%"
+   WERT   80.078
+END
+
+FESTWERT DATA_Fans.Fans_rFan2CritStatVrfOff_C_VW
+   LANGNAME "ratio threshold to deactivate fan 2 verification when achieve crtitical state"
+   DISPLAYNAME Fans_rFan2CritStatVrfOff_C_VW
+   FUNKTION Fans
+   EINHEIT_W "%"
+   WERT   85.938
+END
+
+FESTWERT DATA_Fans.Fans_rFan2CritStatVrfOn_C_VW
+   LANGNAME "ratio threshold to activate fan 2 verification when leave crtitical state"
+   DISPLAYNAME Fans_rFan2CritStatVrfOn_C_VW
+   FUNKTION Fans
+   EINHEIT_W "%"
+   WERT   80.078
+END
+
+FESTWERT DATA_Fans.Fans_swiConfAcCalc_C_VW
+   LANGNAME "configuration switch for air conditioning cooling demand"
+   DISPLAYNAME Fans_swiConfAcCalc_C_VW
+   FUNKTION Fans
+   EINHEIT_W "-"
+   WERT   0
+END
+
+FESTWERT DATA_Fans.Fans_tiDlyFan1VrfOff_C_VW
+   LANGNAME "time delay to deactivate fan 1 verification when achieve crtitical state"
+   DISPLAYNAME Fans_tiDlyFan1VrfOff_C_VW
+   FUNKTION Fans
+   EINHEIT_W "s"
+   WERT   10
+END
+
+FESTWERT DATA_Fans.Fans_tiDlyFan2VrfOff_C_VW
+   LANGNAME "time delay to deactivate fan 2 verification when achieve crtitical state"
+   DISPLAYNAME Fans_tiDlyFan2VrfOff_C_VW
+   FUNKTION Fans
+   EINHEIT_W "s"
+   WERT   10
+END

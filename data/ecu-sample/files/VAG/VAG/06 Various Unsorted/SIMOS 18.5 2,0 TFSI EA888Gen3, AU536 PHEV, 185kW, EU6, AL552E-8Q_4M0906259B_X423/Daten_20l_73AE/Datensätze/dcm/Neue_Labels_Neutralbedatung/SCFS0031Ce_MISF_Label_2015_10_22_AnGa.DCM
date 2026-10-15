@@ -1,0 +1,94 @@
+KONSERVIERUNG_FORMAT 2.0
+
+FUNKTIONEN
+   FKT MISF_Misfire_diagnosis_CARB_A "AEB09V02.00A" "MISF_Misfire_DIAG_CARB_A-AEB09V02.00A-xxxxxx-SIMOS18-xx-JJMMTT" 
+END
+
+FESTWERT c_load_mis_max_inj_pre_cut 
+   LANGNAME "Maximum load for short term injection shut off"
+   DISPLAYNAME C_LOAD_MIS_MAX_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "%"
+   WERT 0.000
+END
+
+FESTWERT c_load_mis_min_inj_pre_cut 
+   LANGNAME "Minimum load for short term injection shut off"
+   DISPLAYNAME C_LOAD_MIS_MIN_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "%"
+   WERT 99.997
+END
+
+FESTWERT c_mis_sum_a_thd_inj_cut_at 
+   LANGNAME "Cylinder global threshold for short term cylinder shut off with AT"
+   DISPLAYNAME C_MIS_SUM_A_THD_INJ_CUT_AT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "-"
+   WERT 65535
+END
+
+FESTWERT c_mis_sum_a_thd_inj_cut_cvt 
+   LANGNAME "Cylinder global threshold for short term cylinder shut off with CVT"
+   DISPLAYNAME C_MIS_SUM_A_THD_INJ_CUT_CVT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "-"
+   WERT 65535
+END
+
+FESTWERT c_mis_sum_a_thd_inj_cut_dct 
+   LANGNAME "Cylinder global threshold for short term cylinder shut off with DCT"
+   DISPLAYNAME C_MIS_SUM_A_THD_INJ_CUT_DCT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "-"
+   WERT 65535
+END
+
+FESTWERT c_mis_sum_a_thd_inj_cut_mt 
+   LANGNAME "Cylinder global threshold for short term cylinder shut off with MT"
+   DISPLAYNAME C_MIS_SUM_A_THD_INJ_CUT_MT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "-"
+   WERT 65535
+END
+
+FESTWERT c_n_32_mis_max_inj_pre_cut 
+   LANGNAME "Maximum engine speed for short term injection shut off"
+   DISPLAYNAME C_N_32_MIS_MAX_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "rpm"
+   WERT 0
+END
+
+FESTWERT c_n_32_mis_min_inj_pre_cut 
+   LANGNAME "Minimum engine speed for short term injection shut off"
+   DISPLAYNAME C_N_32_MIS_MIN_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "rpm"
+   WERT 8160
+END
+
+FESTWERT c_t_inh_iv_mis_pre_cut 
+   LANGNAME "Duration for short term injection shut off"
+   DISPLAYNAME C_T_INH_IV_MIS_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "s"
+   WERT 0.00
+END
+
+FESTWERT c_tco_min_inj_pre_cut 
+   LANGNAME "Minimum coolant temperature for short term injection shut off "
+   DISPLAYNAME C_TCO_MIN_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "°C"
+   WERT 142.50
+END
+
+FESTWERT c_toil_min_inj_pre_cut 
+   LANGNAME "Minimum oil temperature for short term injection shut off "
+   DISPLAYNAME C_TOIL_MIN_INJ_PRE_CUT
+   FUNKTION MISF_Misfire_diagnosis_CARB_A 
+   EINHEIT_W "°C"
+   WERT 160
+END
+

@@ -1,0 +1,5323 @@
+/EPR:,[M2.7.69.110],INDIVIDUAL,DAMPAR_01
+/EAD:,$FFFF
+PGM-Stand vom: 10-DEC-1992 11:02:19.31
+/DAMPNR:,{110}
+/DAMKNR:,{69}
+/DAMPRO:,{F129}
+/DAMYNR:,{---}
+/DAMBEA:,{Otto}
+/DAMDST:,{D8-01},{ 7-DEC-92},{7.12.92:Daten wie D7-08 (DAMOS7)}
+/DAMTEL:,{9563}
+/DAMVAD:,$62F0
+/DAMSPC:,628
+/DAMUMR:,69
+/DAMUTB:,3
+/DAMSRC:,61
+/DAMUP:,{80515}
+/DAMSGB:,{M2.7}
+/DAMABL:,1
+/DAMRFG:,1
+/DAMSND:,DORG 24576
+/DAMSND:,CHNNL1 56833
+/DAMSND:,DISTAB 25090
+/DAMSND:,DSPTAB 3;
+1,/DAMSPZ:,ADBCBL,{Anzahl der Blinkcode - Bloecke},1
+$647F,$647F
+/DAMSPW:,2,1, 1., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+2,/DAMSPZ:,ADSTFD,{Anzahl Starts bis Fehler geloescht},1
+$64B5,$64B5
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+3,/DAMSPZ:,ADSTFX,{Maximalwert des Haeufigkeitszaehlers},1
+$64B6,$64B6
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+4,/DAMSPZ:,ADWHBC,{Anzahl der Wiederholungen pro Fehlerblinkcode},1
+$647E,$647E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+5,/DAMSPZ:,ADWHF,{Anzahl der Wiederholungen im Fehlerfall},1
+$6454,$6454
+/DAMSPW:,2,1, 1., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+6,/DAMSPZ:,AGKCNF,{Schaltlogik fr AGK},1
+$641C,$641C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+7,/DAMSPZ:,ANUKPH,{Anzahl Nockenwellenumdrehungen mit korrekter Phaseninfo},1
+$62FC,$62FC
+/DAMSPW:,2,1, 1., 100.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+8,/DAMSPZ:,ANUPHI,{Anzahl Nockenwellenumdrehungen mit Phaseninfo inaktiv},1
+$62FB,$62FB
+/DAMSPW:,2,1, 1., 100.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+9,/DAMSPZ:,ASAKA,{Begrenzungswert Kat.-Fehlerzaehler},1
+$64CD,$64CD
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+10,/DAMSPZ:,CDBACO,{Codewort fuer Blocktitel: ADC-Kanal ausgeben (output)},1
+$6452,$6452
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+11,/DAMSPZ:,CDBACR,{Codewort fuer Blocktitel: ADC lesen (read)},1
+$644C,$644C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+12,/DAMSPZ:,CDBAK,{Codewort fuer Blocktitel: Acknowledge},1
+$644D,$644D
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+13,/DAMSPZ:,CDBEND,{Codewort fuer Blocktitel: Diagnose beenden},1
+$644A,$644A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+14,/DAMSPZ:,CDBFSD,{Codewort fuer Blocktitel: Fehlerspeicher loeschen (delete)},1
+$6449,$6449
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+15,/DAMSPZ:,CDBFSO,{Codewort fuer Blocktitel: Fehlerspeicher ausgeben (output)},1
+$6451,$6451
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+16,/DAMSPZ:,CDBFSR,{Codewort fuer Blocktitel: Fehlerspeicher lesen (read)},1
+$644B,$644B
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+17,/DAMSPZ:,CDBNAK,{Codewort fuer Blocktitel: No Acknowledge},1
+$644E,$644E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+18,/DAMSPZ:,CDBRAO,{Codewort fuer Blocktitel: RAM ausgeben (output)},1
+$644F,$644F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+19,/DAMSPZ:,CDBRAR,{Codewort fuer Blocktitel: RAM lesen (read)},1
+$6445,$6445
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+20,/DAMSPZ:,CDBROO,{Codewort fuer Blocktitel: ROM ausgeben (output)},1
+$6450,$6450
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+21,/DAMSPZ:,CDBROR,{Codewort fuer Blocktitel: ROM lesen (read)},1
+$6447,$6447
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+22,/DAMSPZ:,CDBSGO,{Codewort fuer Blocktitel: SG-Identifikation ausgeben (output)},1
+$6453,$6453
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+23,/DAMSPZ:,CDBSGR,{Codewort fuer Blocktitel: SG-Identifikation lesen (read)},1
+$6444,$6444
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+24,/DAMSPZ:,CDBSTG,{Codewort fuer Blocktitel: Stellglied ansteuern},1
+$6448,$6448
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+25,/DAMSPZ:,CDKB1,{Codewort 1. Kundenbyte  ECE},1
+$645B,$645B
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+26,/DAMSPZ:,CDKB12,{Codewort 1. Kundenbyte US},1
+$645C,$645C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+27,/DAMSPZ:,CDKB2,{Codewort 2. Kundenbyte ECE},1
+$645D,$645D
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+28,/DAMSPZ:,CDKB22,{Codewort 2. Kundenbyte US},1
+$645E,$645E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+29,/DAMSPZ:,CDKB3,{Codewort 3. Kundenbyte ECE},1
+$645F,$645F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+30,/DAMSPZ:,CDKB32,{Codewort 3. Kundenbyte US},1
+$6460,$6460
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+31,/DAMSPZ:,CDKBY1,{Codewort 1. Keybyte},1
+$6459,$6459
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+32,/DAMSPZ:,CDKBY2,{Codewort 2. Keybyte},1
+$645A,$645A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+33,/DAMSPZ:,CDLAS,{Codewort Lampe: ASR-Eingriff},4
+$681C,$681C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+34,/DAMSPZ:,CDLDK,{Codewort Lampe: DK-POTENTIOMETER},4
+$6800,$6800
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+35,/DAMSPZ:,CDLDWA,{Codewort Lampe: Diebstahlschutz},4
+$685C,$685C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+36,/DAMSPZ:,CDLE1,{Codewort Lampe: Einspritzventil 1},4
+$6844,$6844
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+37,/DAMSPZ:,CDLE2,{Codewort Lampe: Einspritzventil 2},4
+$6848,$6848
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+38,/DAMSPZ:,CDLE3,{Codewort Lampe: Einspritzventil 3},4
+$684C,$684C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+39,/DAMSPZ:,CDLE4,{Codewort Lampe: Einspritzventil 4},4
+$6850,$6850
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+40,/DAMSPZ:,CDLEND,{Codewort Lampe: Ende der Ausgabe},4
+$67D4,$67D4
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+41,/DAMSPZ:,CDLFL,{Codewort Lampe: Fehlerlampe},4
+$682C,$682C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+42,/DAMSPZ:,CDLFR,{Codewort Lampe: Lambda-Regler-Anschlag},4
+$67F0,$67F0
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+43,/DAMSPZ:,CDLGE,{Codewort Lampe: Getriebe-Eingriff},4
+$6818,$6818
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+44,/DAMSPZ:,CDLKA,{Codewort Lampe: Katalysator-Temperatur},4
+$6854,$6854
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+45,/DAMSPZ:,CDLKAS,{Codewort Lampe: Katalysatorschutz aktiv},4
+$6858,$6858
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+46,/DAMSPZ:,CDLKASL,{Codewort Lampe: Kat.-Schutzlampe},4
+$6830,$6830
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+47,/DAMSPZ:,CDLKK,{Codewort Lampe: Schaltsignalueberpruefung Klimakompressor},4
+$6814,$6814
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+48,/DAMSPZ:,CDLLM,{Codewort Lampe: LMM/HLM},4
+$67E0,$67E0
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+49,/DAMSPZ:,CDLLS3,{Codewort Lampe: Leerlaufsteller (Stellgliedansteuerung)},4
+$6870,$6870
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+50,/DAMSPZ:,CDLLUEA,{Codewort Lampe: Lftersteuerung},4
+$6838,$6838
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+51,/DAMSPZ:,CDLLUEA3,{Codewort Lampe: LUA (Stellgliedansteuerung)},4
+$687C,$687C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+52,/DAMSPZ:,CDLMJ,{Codewort Lampe: unbekannter Endstufen-Fehler},4
+$6840,$6840
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+53,/DAMSPZ:,CDLMS,{Codewort Lampe: MSR-Eingriff},4
+$6820,$6820
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+54,/DAMSPZ:,CDLN,{Codewort Lampe: Drehzahlsignalgeber},4
+$6804,$6804
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+55,/DAMSPZ:,CDLN3,{Codewort Lampe: Bezugsmarke ausserhalb des Messfensters},4
+$6808,$6808
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+56,/DAMSPZ:,CDLNO,{Codewort Lampe: kein Fehler erkannt},4
+$67D8,$67D8
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+57,/DAMSPZ:,CDLPH,{Codewort Lampe: Phasensensor},4
+$680C,$680C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+58,/DAMSPZ:,CDLSF0,{Codewort Lampe: EV - SEFI Stellgliedansteuerung},4
+$6860,$6860
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+59,/DAMSPZ:,CDLSF1,{Codewort Lampe: EV - SEFI Stellgliedansteuerung},4
+$6868,$6868
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+60,/DAMSPZ:,CDLSF2,{Codewort Lampe: EV - SEFI Stellgliedansteuerung},4
+$6864,$6864
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+61,/DAMSPZ:,CDLSF3,{Codewort Lampe: EV - SEFI Stellgliedansteuerung},4
+$686C,$686C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+62,/DAMSPZ:,CDLSG,{Codewort Lampe: Steuergeraet defekt (RAM/ROM)},4
+$67DC,$67DC
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+63,/DAMSPZ:,CDLSL,{Codewort Lampe: Sekundaerluftsaugung},4
+$683C,$683C
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+64,/DAMSPZ:,CDLSL3,{Codewort Lampe: Sekundaerluftventil (Stellgliedansteuerung)},4
+$6878,$6878
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+65,/DAMSPZ:,CDLSO,{Codewort Lampe: Lambda-Sonde},4
+$67EC,$67EC
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+66,/DAMSPZ:,CDLSR0,{Codewort Lampe: Adaption LR (additiv)},4
+$67F4,$67F4
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+67,/DAMSPZ:,CDLSR1,{Codewort Lampe: Adaption LR (multiplikativ)},4
+$67F8,$67F8
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+68,/DAMSPZ:,CDLSR2,{Codewort Lampe: Adaptionswert TRA},4
+$67FC,$67FC
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+69,/DAMSPZ:,CDLST,{Codewort Lampe: Start der Ausgabe},4
+$67D0,$67D0
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+70,/DAMSPZ:,CDLTE,{Codewort Lampe: Tankentlueftung},4
+$6834,$6834
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+71,/DAMSPZ:,CDLTE3,{Codewort Lampe: TE (Stellgliedansteuerung)},4
+$6874,$6874
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+72,/DAMSPZ:,CDLTM,{Codewort Lampe: TMOT},4
+$67E8,$67E8
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+73,/DAMSPZ:,CDLUB,{Codewort Lampe: UB},4
+$67E4,$67E4
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+74,/DAMSPZ:,CDLV,{Codewort Lampe: Geschwindigkeitssignal},4
+$6810,$6810
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+75,/DAMSPZ:,CDLZO,{Codewort Lampe: Leerlaufsteller ZWD oeffnen},4
+$6824,$6824
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+76,/DAMSPZ:,CDLZS,{Codewort Lampe: Leerlaufsteller ZWD schliessen},4
+$6828,$6828
+/DAMSPW:,2,1, 1., 9.
+/DAMSPX:,2,1,  0., 3.,1
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,4,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+77,/DAMSPZ:,CDRADR,{Reizadresse bei gezielter Reizung},1
+$6471,$6471
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+78,/DAMSPZ:,CDTAS,{Codewort Tester: ASR-Eingriff},1
+$6491,$6491
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+79,/DAMSPZ:,CDTDK,{Codewort Tester: DK-Potentiometer},1
+$648A,$648A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+80,/DAMSPZ:,CDTDWA,{Codewort Tester: Diebstahlschutz},1
+$64A1,$64A1
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+81,/DAMSPZ:,CDTE1,{Codewort Tester: Einspritzventil 1},1
+$649B,$649B
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+82,/DAMSPZ:,CDTE2,{Codewort Tester: Einspritzventil 2},1
+$649C,$649C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+83,/DAMSPZ:,CDTE3,{Codewort Tester: Einspritzventil 3},1
+$649D,$649D
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+84,/DAMSPZ:,CDTE4,{Codewort Tester: Einspritzventil 4},1
+$649E,$649E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+85,/DAMSPZ:,CDTFL,{Codewort Tester: Fehlerlampe},1
+$6495,$6495
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+86,/DAMSPZ:,CDTFR,{Codewort Tester: Lambda-Regler},1
+$6486,$6486
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+87,/DAMSPZ:,CDTGE,{Codewort Tester: Getriebe-Eingriff},1
+$6490,$6490
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+88,/DAMSPZ:,CDTKA,{Codewort Tester: Schalter Kat.-Abbrandschutz},1
+$649F,$649F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+89,/DAMSPZ:,CDTKAS,{Codewort Tester: Kat.-Abbrandschutz aktiv},1
+$64A0,$64A0
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+90,/DAMSPZ:,CDTKASL,{Codewort Tester: Kat.-Schutzlampe},1
+$6496,$6496
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+91,/DAMSPZ:,CDTKK,{Codewort Tester: Kompressor-Eingriff},1
+$648F,$648F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+92,/DAMSPZ:,CDTLM,{Codewort Tester: LMM/HLM},1
+$6482,$6482
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+93,/DAMSPZ:,CDTLUEA,{Codewort Tester: Lftersteuerung},1
+$6498,$6498
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+94,/DAMSPZ:,CDTMJ,{Codewort Tester: unbekannter Endstufen - Fehler},1
+$649A,$649A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+95,/DAMSPZ:,CDTMS,{Codewort Tester: MSR-Eingriff},1
+$6492,$6492
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+96,/DAMSPZ:,CDTN,{Codewort Tester: Drehzahlsignalgeber},1
+$648B,$648B
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+97,/DAMSPZ:,CDTN3,{Codewort Tester: Drehzahlsignalgeber, BM ausserhalb Messfenster},1
+$648C,$648C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+98,/DAMSPZ:,CDTNO,{Codewort Tester: kein Fehler erkannt},1
+$6480,$6480
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+99,/DAMSPZ:,CDTPH,{Codewort Tester: Phasensensor},1
+$648D,$648D
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+100,/DAMSPZ:,CDTSG,{Codewort Tester: Steuergeraet defekt (RAM/ROM)},1
+$6481,$6481
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+101,/DAMSPZ:,CDTSL,{Codewort Tester: Sekundaerluftsaugung},1
+$6499,$6499
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+102,/DAMSPZ:,CDTSO,{Codewort Tester: Lambda-Sonde},1
+$6485,$6485
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+103,/DAMSPZ:,CDTSR0,{Codewort Tester: Adaption LR (additiv)},1
+$6487,$6487
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+104,/DAMSPZ:,CDTSR1,{Codewort Tester: Adaption LR (multiplikativ)},1
+$6488,$6488
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+105,/DAMSPZ:,CDTSR2,{Codewort Tester: Adaptionswert TRA},1
+$6489,$6489
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+106,/DAMSPZ:,CDTTE,{Codewort Tester: Tankentlueftung},1
+$6497,$6497
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+107,/DAMSPZ:,CDTTM,{Codewort Tester: TMOT},1
+$6484,$6484
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+108,/DAMSPZ:,CDTUB,{Codewort Tester: UB},1
+$6483,$6483
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+109,/DAMSPZ:,CDTV,{Codewort Tester: Tachosignal},1
+$648E,$648E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+110,/DAMSPZ:,CDTZO,{Codewort Tester: Leerlaufsteller ZWD oeffnen},1
+$6493,$6493
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+111,/DAMSPZ:,CDTZS,{Codewort Tester: Leerlaufsteller ZWD schliessen},1
+$6494,$6494
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+112,/DAMSPZ:,DFBA,{Delta-Faktor fuer BA-Abregelung (Schritthoehe)},1
+$6324,$6324
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+113,/DAMSPZ:,DINH4,{Anzahl der Inkremente fuer ZWB Bereich 4 hart},1
+$6314,$6314
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+114,/DAMSPZ:,DINK1,{Anzahl der Inkremente fuer ZWB Bereich 1},1
+$630C,$630C
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+115,/DAMSPZ:,DINK2,{Anzahl der Inkremente fuer ZWB Bereich 2},1
+$630E,$630E
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+116,/DAMSPZ:,DINK3,{Anzahl der Inkremente fuer ZWB Bereich 3},1
+$6310,$6310
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+117,/DAMSPZ:,DINK6,{Anzahl der Inkremente fuer ZWB Bereich 6},1
+$6316,$6316
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+118,/DAMSPZ:,DINW4,{Anzahl der Inkremente fuer ZWB Bereich 4 weich},1
+$6312,$6312
+/DAMSPW:,2,1, 1., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+119,/DAMSPZ:,DLIN,{LLR Integratorsteigung negativ},2
+$66B2,$71D4
+/DAMSPW:,2,1,  0., 128.
+/DAMSPX:,23,1,  0., 600.,5
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+120,/DAMSPZ:,DLIP,{LLR Integratorsteigung positiv},2
+$66B0,$71C6
+/DAMSPW:,2,1,  0., 128.
+/DAMSPX:,23,1,  0., 600.,5
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+121,/DAMSPZ:,DLPP,{LLR Proportionalanteil positiv},2
+$66B4,$71E2
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,23,1,  0., 1500.,5
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+122,/DAMSPZ:,DNAGK,{Drehzahlhysterese Abgasklappensteuerung},1
+$641E,$641E
+/DAMSPW:,22,1,  0., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+123,/DAMSPZ:,DNGAZ,{Delta-N Getriebe fuer Erkennung Aufregelzeit HS/RS},1
+$6429,$6429
+/DAMSPW:,22,1,  0., 520.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+124,/DAMSPZ:,DNGP,{Delta N fuer Erkennung pos Drehzahl - Gradient},1
+$6425,$6425
+/DAMSPW:,22,1, 40., 200.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+125,/DAMSPZ:,DNKOO,{Hysterese - obere Drehzahlschwelle fuer KOS},1
+$6415,$6415
+/DAMSPW:,22,1,  0., 1000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+126,/DAMSPZ:,DNLAD,{Additive Solldrehzahlanhebung bei Variantenkodierung},1
+$6378,$6378
+/DAMSPW:,23,1,  0., 200.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+127,/DAMSPZ:,DNRSH,{Delta Drehzahlschwelle Sondenheizung},1
+$6399,$6399
+/DAMSPW:,22,1, 80., 480.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+128,/DAMSPZ:,DNRSH2,{Delta Drehzahlschwelle Sondenheizung},1
+$63DE,$63DE
+/DAMSPW:,22,1, 80., 480.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+129,/DAMSPZ:,DNSAH,{Anfangswert fuer zeitabhaengige Schubhysterese},1
+$6350,$6350
+/DAMSPW:,22,1,  0., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+130,/DAMSPZ:,DNSAL,{Endwert fuer zeitabhaengige Schubhysterese},1
+$6337,$6337
+/DAMSPW:,22,1,  0., 800.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+131,/DAMSPZ:,DNSLL,{Schubhysterese nach WE im Leerlauf},1
+$6338,$6338
+/DAMSPW:,22,1,  0., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+132,/DAMSPZ:,DNWEK,{Delta-N fuer WE bei Klimaanlage ein},1
+$6339,$6339
+/DAMSPW:,22,1,  0., 520.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+133,/DAMSPZ:,DNZB,{Delta-NSOLL fuer ZWB-Umschaltung},1
+$634D,$634D
+/DAMSPW:,23,1,  0., 500.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+134,/DAMSPZ:,DQAMN,{Minimalbegrenzung fuer Bedarfsadaption},1
+$6366,$6366
+/DAMSPW:,27,1,  0., 10.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+135,/DAMSPZ:,DQAMX,{Maximalbegrenzung fuer Bedarfsadaption},1
+$6365,$6365
+/DAMSPW:,27,1,  0., 10.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+136,/DAMSPZ:,DQAX,{Maximale Aenderung / Adaptionszyklus},1
+$6363,$6363
+/DAMSPW:,27,1,  0., 10.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+137,/DAMSPZ:,DQDBLE,{Luftmengen-Hysterese fuer LL-Ersatzbedingung},1
+$6441,$6441
+/DAMSPW:,26,1,  0., 408.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+138,/DAMSPZ:,DQMN,{Max. Reglerhub negativ},1
+$6376,$6376
+/DAMSPW:,27,1,  0., 25.6
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+139,/DAMSPZ:,DQMX,{Max. Reglerhub positiv},1
+$6375,$6375
+/DAMSPW:,27,1,  0., 25.6
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+140,/DAMSPZ:,DTKATWE,{Kat.-Abbrandschutz zus. Verzoegerungszeit},1
+$64CB,$64CB
+/DAMSPW:,32,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+141,/DAMSPZ:,DTLWE,{TL-Hysterese fuer Wiedereinsetzen},1
+$6351,$6351
+/DAMSPW:,40,1,  0., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+142,/DAMSPZ:,DTMDMA,{Abstand Motortemperaturmodell zur Starttemperatur},1
+$64A8,$64A8
+/DAMSPW:,3,1, 3., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+143,/DAMSPZ:,DTMDMM,{Steigung fuer Motortemperaturmodell pro TDMM},1
+$64AB,$64AB
+/DAMSPW:,3,1, 3., 12.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+144,/DAMSPZ:,DTMEO,{Hysterese Temperaturschwelle  Vorlagerungswinkel Sefi},1
+$642D,$642D
+/DAMSPW:,45,1,  0., 20.073
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+145,/DAMSPZ:,DTMKO,{Hysterese Motortemperaturschwelle fuer KOS},1
+$6418,$6418
+/DAMSPW:,45,1,  0., 20.073
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+146,/DAMSPZ:,DTMLF,{Motortemperaturschwelle Hysterese Lftersteuerung},1
+$641B,$641B
+/DAMSPW:,45,1,  0., 30.1095
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+147,/DAMSPZ:,DTMR,{Hysterese fuer Einschaltschwelle},1
+$638F,$638F
+/DAMSPW:,45,1, 2.6764, 10.0365
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+148,/DAMSPZ:,DTMR2,{Hysterese fuer Einschaltschwelle},1
+$63D4,$63D4
+/DAMSPW:,45,1, 2.6764, 10.0365
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+149,/DAMSPZ:,DTSA,{Zeitkonstante Abregelung Schubhysterese DNSA},1
+$6355,$6355
+/DAMSPW:,65,1,  0., 20.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+150,/DAMSPZ:,DTVDN,{Fehlererkennung Minimal-Wert DTV},1
+$63AC,$63AC
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+151,/DAMSPZ:,DTVDN2,{Fehlererkennung Minimal-Wert DTV},1
+$63F1,$63F1
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+152,/DAMSPZ:,DTVDX,{Fehlererkennung Maximal-Wert DTV},1
+$63AB,$63AB
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+153,/DAMSPZ:,DTVDX2,{Fehlererkennung Maximal-Wert DTV},1
+$63F0,$63F0
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+154,/DAMSPZ:,DTVMN,{Korrekturfaktor Minimal-Wert DTV},1
+$63A6,$63A6
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+155,/DAMSPZ:,DTVMN2,{Korrekturfaktor Minimal-Wert DTV},1
+$63EB,$63EB
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+156,/DAMSPZ:,DTVMX,{Korrekturfaktor Maximal-Wert DTV},1
+$63A5,$63A5
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+157,/DAMSPZ:,DTVMX2,{Korrekturfaktor Maximal-Wert DTV},1
+$63EA,$63EA
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+158,/DAMSPZ:,DUPWM,{Delta Up/Uv-Schwelle fuer hartes WE},2
+$663E,$6A28
+/DAMSPW:,56,1,  0., 0.199219
+/DAMSPX:,33,1,-33., 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+159,/DAMSPZ:,DWAN,{Delta Zuendwinkel AR negativ},1
+$6318,$6318
+/DAMSPW:,68,1,-5.25,  0.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+160,/DAMSPZ:,DWAP,{Delta Zuendwinkel AR positiv},1
+$6317,$6317
+/DAMSPW:,67,1,  0., 5.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+161,/DAMSPZ:,DWASA,{Delta Winkel bei ASR aus},1
+$6368,$6368
+/DAMSPW:,67,1, 0.75, 20.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+162,/DAMSPZ:,DWASE,{Delta Winkel bei ASR ein},1
+$6367,$6367
+/DAMSPW:,68,1,-20.25,-0.75
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+163,/DAMSPZ:,DWDKKO,{da/dt-Schwelle fuer Kompressor-Abschaltung},1
+$6416,$6416
+/DAMSPW:,2,1, 1., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+164,/DAMSPZ:,DWDKLA,{Delta-Winkel zur Begrenzung der Aufwaertsadaption},1
+$643A,$643A
+/DAMSPW:,60,1,  0., 20.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+165,/DAMSPZ:,DWEO,{Aenderungsbegrenzung des Vorlagerungswinkel bei},1
+$642E,$642E
+/DAMSPW:,62,1, 2.8125, 711.5625
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+166,/DAMSPZ:,DWKFUN,{Delta-Winkel zur Umschaltung der TL-Filter-Zeitkonst.},1
+$643C,$643C
+/DAMSPW:,60,1,  0., 20.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+167,/DAMSPZ:,DWKFUP,{Delta-Winkel zur Umschaltung der TL-Filter-Zeitkonst.},1
+$643B,$643B
+/DAMSPW:,60,1,  0., 20.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+168,/DAMSPZ:,DZMS,{Delta Winkel bei ZWV aus},1
+$636C,$636C
+/DAMSPW:,67,1, 0.75, 20.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+169,/DAMSPZ:,DZUE1,{Anzahl der Zuendungen fuer ZWB Bereich 1},1
+$630B,$630B
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+170,/DAMSPZ:,DZUE2,{Anzahl der Zuendungen fuer ZWB Bereich 2},1
+$630D,$630D
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+171,/DAMSPZ:,DZUE3,{Anzahl der Zuendungen fuer ZWB Bereich 3},1
+$630F,$630F
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+172,/DAMSPZ:,DZUE6,{Anzahl der Zuendungen fuer ZWB Bereich 6},1
+$6315,$6315
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+173,/DAMSPZ:,DZUH4,{Anzahl der Zuendungen fuer ZWB Bereich 4 hart},1
+$6313,$6313
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+174,/DAMSPZ:,DZUW4,{Anzahl der Zuendungen fuer ZWB Bereich 4 weich},1
+$6311,$6311
+/DAMSPW:,2,1, 1., 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+175,/DAMSPZ:,FAEUB,{Stellerspannungskorrektur},2
+$66BA,$720C
+/DAMSPW:,11,1, 0.296875, 1.992188
+/DAMSPX:,53,1, 5.992852, 16.48034,13
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+176,/DAMSPZ:,FANS,{Ansaugluftkorrektur},2
+$6624,$698B
+/DAMSPW:,11,1, 0.796875, 1.203125
+/DAMSPX:,33,1,-33., 79.5,8
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+177,/DAMSPZ:,FBAM0,{Beschleunigungsfaktor},2
+$661C,$6967
+/DAMSPW:,14,1,  0., 3.
+/DAMSPX:,33,1,-33., 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+178,/DAMSPZ:,FBAM1,{Beschleunigungsfaktor},2
+$661E,$6975
+/DAMSPW:,14,1,  0., 3.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+179,/DAMSPZ:,FBAQ0,{Wichtungsfaktor BA (Abregelwert)},4
+$6770,$6770
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,4,1,  0., 0.496,3
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,32,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+180,/DAMSPZ:,FBAQ1,{Wichtungsfaktor BA (Delta-Lambda Bedarf)},4
+$6790,$6790
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,4,1,  0., 0.496,3
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,32,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+181,/DAMSPZ:,FBAR,{Reduktionsfaktor fuer Abregelbeginn},1
+$6322,$6322
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+182,/DAMSPZ:,FDIML,{Faktor Frequenzplausibilitaet},1
+$64BF,$64BF
+/DAMSPW:,13,1, 0.601563, 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+183,/DAMSPZ:,FDLL,{Lastersatzwert bei Leerlauf},1
+$64B8,$64B8
+/DAMSPW:,57,1,  0., 3.753532
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+184,/DAMSPZ:,FGAT0,{Basis - Faktor Grundanpassung},1
+$6335,$6335
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+185,/DAMSPZ:,FGAT1,{Verstellfaktor Grundanpassung},1
+$6336,$6336
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+186,/DAMSPZ:,FHK1,{Faktor Hoehenkorrektur Bereich 1},1
+$6347,$6347
+/DAMSPW:,11,1, 0.601563, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+187,/DAMSPZ:,FHK2,{Faktor Hoehenkorrektur Bereich 2},1
+$6348,$6348
+/DAMSPW:,11,1, 0.601563, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+188,/DAMSPZ:,FHOK,{Hoehenkorrektur},2
+$6626,$699D
+/DAMSPW:,11,1, 0.703125, 1.
+/DAMSPX:,58,1,  0., 1.000977,7
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+189,/DAMSPZ:,FHSA,{Heisstartfaktor},2
+$663A,$6A14
+/DAMSPW:,12,1,  0., 15.9375
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+190,/DAMSPZ:,FHST,{Heisstartaufregelfaktor},2
+$663C,$6A1E
+/DAMSPW:,12,1,  0., 15.9375
+/DAMSPX:,36,1,  0., 60.,9
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+191,/DAMSPZ:,FIMHU,{Impulsfaktor fuer hartes Wiedereinsetzen},4
+$67C0,$67C0
+/DAMSPW:,14,1, 0.5, 2.5
+/DAMSPX:,2,1,  0., 15.,12
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,16,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+192,/DAMSPZ:,FIMWU,{Impulsfaktor fuer weiches Wiedereinsetzen},4
+$67B0,$67B0
+/DAMSPW:,14,1, 0.5, 2.5
+/DAMSPX:,2,1,  0., 15.,12
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,16,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+193,/DAMSPZ:,FKSM,{Kaltstartfaktor},2
+$6634,$69F4
+/DAMSPW:,15,1, 0.125, 30.
+/DAMSPX:,33,1,-33., 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+194,/DAMSPZ:,FKSN,{KSS Abregelfaktor},2
+$6638,$6A0E
+/DAMSPW:,13,1, 0.101563, 0.996094
+/DAMSPX:,22,1, 120., 1480.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+195,/DAMSPZ:,FKSU,{KSS Abregelfaktor},2
+$6636,$6A08
+/DAMSPW:,13,1, 0.101563, 0.996094
+/DAMSPX:,2,1,  0., 255.,12
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+196,/DAMSPZ:,FNHT,{Nachstartaufregelfaktor},2
+$6632,$69EA
+/DAMSPW:,12,1,  0., 15.9375
+/DAMSPX:,36,1,  0., 60.,9
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+197,/DAMSPZ:,FNSA,{Nachstartfaktor},2
+$6630,$69E0
+/DAMSPW:,12,1,  0., 15.9375
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+198,/DAMSPZ:,FNSM,{Nachstartfaktor},2
+$662E,$69CE
+/DAMSPW:,11,1,  0., 1.992188
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+199,/DAMSPZ:,FRADN,{Fehlererkennung Minimal-Wert FRA},1
+$63A8,$63A8
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+200,/DAMSPZ:,FRADN2,{Fehlererkennung Minimal-Wert FRA},1
+$63ED,$63ED
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+201,/DAMSPZ:,FRADX,{Fehlererkennung Maximal-Wert FRA},1
+$63A7,$63A7
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+202,/DAMSPZ:,FRADX2,{Fehlererkennung Maximal-Wert FRA},1
+$63EC,$63EC
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+203,/DAMSPZ:,FRAMN,{Minimalwert des Korrekturfaktors},1
+$63A2,$63A2
+/DAMSPW:,11,1, 0.75, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+204,/DAMSPZ:,FRAMN2,{Minimalwert des Korrekturfaktors},1
+$63E7,$63E7
+/DAMSPW:,11,1, 0.75, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+205,/DAMSPZ:,FRAMX,{Maximalwert des Korrekturfaktors},1
+$63A1,$63A1
+/DAMSPW:,11,1, 1., 1.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+206,/DAMSPZ:,FRAMX2,{Maximalwert des Korrekturfaktors},1
+$63E6,$63E6
+/DAMSPW:,11,1, 1., 1.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+207,/DAMSPZ:,FRMAX,{Maximaler Integratorwert},1
+$6389,$6389
+/DAMSPW:,11,1, 1.101563, 1.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+208,/DAMSPZ:,FRMAX2,{Maximaler Integratorwert},1
+$63CE,$63CE
+/DAMSPW:,11,1, 1.101563, 1.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+209,/DAMSPZ:,FRMIN,{Minimaler Integratorwert},1
+$638A,$638A
+/DAMSPW:,11,1, 0.75, 0.898438
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+210,/DAMSPZ:,FRMIN2,{Minimaler Integratorwert},1
+$63CF,$63CF
+/DAMSPW:,11,1, 0.75, 0.898438
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+211,/DAMSPZ:,FRSOL,{Lambda - Sollwert},1
+$63A0,$63A0
+/DAMSPW:,11,1, 0.96875, 1.03125
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+212,/DAMSPZ:,FRSOL2,{Lambda - Sollwert},1
+$63E5,$63E5
+/DAMSPW:,11,1, 0.96875, 1.03125
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+213,/DAMSPZ:,FRTMN,{Regelschwelle fuer Grenzwertregelung},1
+$63C8,$63C8
+/DAMSPW:,11,1, 0.703125, 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+214,/DAMSPZ:,FRTMN2,{Regelschwelle fuer Grenzwertregelung},1
+$640D,$640D
+/DAMSPW:,11,1, 0.703125, 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+215,/DAMSPZ:,FSESM,{Wichtungsfaktor fuer Startbankeinspritzzeit},2
+$66E2,$7444
+/DAMSPW:,15,1,  0., 31.875
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+216,/DAMSPZ:,FTEG,{TE-Grundanpassungsfaktor},1
+$63C6,$63C6
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+217,/DAMSPZ:,FTEG2,{TE-Grundanpassungsfaktor},1
+$640B,$640B
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+218,/DAMSPZ:,FTEMN,{Minimaler TE-Adaptionsfaktor},1
+$63C7,$63C7
+/DAMSPW:,11,1, 0.601563, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+219,/DAMSPZ:,FTEMN2,{Minimaler TE-Adaptionsfaktor},1
+$640C,$640C
+/DAMSPW:,11,1, 0.601563, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+220,/DAMSPZ:,FTEMX,{Maximaler TE-Adaptionsfaktor},1
+$63C9,$63C9
+/DAMSPW:,11,1, 0.5, 1.101563
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+221,/DAMSPZ:,FTEMX2,{Maximaler TE-Adaptionsfaktor},1
+$640E,$640E
+/DAMSPW:,11,1, 0.5, 1.101563
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+222,/DAMSPZ:,FUZNS,{Faktor Umschaltung Zeitkonstante Nachstart},1
+$6356,$6356
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+223,/DAMSPZ:,FWKS,{Wiederholkaltstartfaktor},1
+$6333,$6333
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+224,/DAMSPZ:,FWLL,{Warmlaufkorrektur Leerlauf},2
+$662C,$69C8
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,22,1, 480., 2000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+225,/DAMSPZ:,FWLM,{Warmlauffaktor},2
+$6628,$69A7
+/DAMSPW:,11,1,  0., 1.992188
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+226,/DAMSPZ:,FWNS,{Wiederholnachstartfaktor},1
+$6334,$6334
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+227,/DAMSPZ:,FZNS,{Wichtungsfaktor Zeitkonstante Nachstart},1
+$6357,$6357
+/DAMSPW:,14,1,  0., 3.984375
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+228,/DAMSPZ:,GDWRT,{BM Lage zu OT},1
+$633A,$633A
+/DAMSPW:,1,1, 6., 197.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+229,/DAMSPZ:,GRADI,{Gradient der Stellerkennlinie},1
+$6384,$6384
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+230,/DAMSPZ:,IFBK,{Abbruchfrequenz beim katalytischen Freibrennen},1
+$6436,$6436
+/DAMSPW:,20,1, 500., 20000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+231,/DAMSPZ:,KFBA,{Beschleunigungskennfeld},3
+$661A,$6950
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+232,/DAMSPZ:,KFLF,{Lambdakennfeld},3
+$6660,$6C68
+/DAMSPW:,11,1, 0.5, 1.398438
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+233,/DAMSPZ:,KFLF2,{Lambdakennfeld},3
+$6678,$6F12
+/DAMSPW:,11,1, 0.5, 1.398438
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+234,/DAMSPZ:,KFLFL,{Leerlaufkorrektur},3
+$665C,$6BF2
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,22,1, 400., 4000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+235,/DAMSPZ:,KFLFL2,{Leerlaufkorrektur},3
+$6674,$6E9C
+/DAMSPW:,11,1, 0.703125, 1.296875
+/DAMSPX:,22,1, 400., 4000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+236,/DAMSPZ:,KFLFV,{Vollastkorrektur},3
+$665E,$6C10
+/DAMSPW:,11,1, 0.601563, 1.453125
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+237,/DAMSPZ:,KFLFV2,{Vollastkorrektur},3
+$6676,$6EBA
+/DAMSPW:,11,1, 0.601563, 1.453125
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+238,/DAMSPZ:,KFPUWDK,{Pulsationskorrekturkennfeld},3
+$666A,$6D78
+/DAMSPW:,16,1, 0.390625E-2, 1.
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,60,1,  0., 95.83334,14
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+239,/DAMSPZ:,KFQLL,{LLR Kennfeld Vorsteuerung Leerlauf},3
+$6698,$70B9
+/DAMSPW:,27,1,  0., 51.
+/DAMSPX:,22,1, 400., 5000.,4
+/DAMSPY:,33,1,-30.8, 116.9,11
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+240,/DAMSPZ:,KFQSA,{LLR Kennfeld Vorsteuerung Schubabschneiden},3
+$669A,$70F4
+/DAMSPW:,27,1,  0., 51.
+/DAMSPX:,22,1, 400., 5000.,4
+/DAMSPY:,33,1,-30.8, 116.9,11
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+241,/DAMSPZ:,KFRDP,{LR Delta-P Kennfeld},3
+$66C4,$7285
+/DAMSPW:,2,1,  0., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+242,/DAMSPZ:,KFRDP2,{LR Delta-P Kennfeld},3
+$66D2,$7374
+/DAMSPW:,2,1,  0., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+243,/DAMSPZ:,KFRI,{LR   I - Kennfeld},3
+$66C0,$7224
+/DAMSPW:,2,1, 1., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+244,/DAMSPZ:,KFRI2,{LR   I - Kennfeld},3
+$66CE,$7313
+/DAMSPW:,2,1, 1., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+245,/DAMSPZ:,KFRP,{LR   P - Kennfeld},3
+$66C2,$725F
+/DAMSPW:,2,1,  0., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+246,/DAMSPZ:,KFRP2,{LR   P - Kennfeld},3
+$66D0,$734E
+/DAMSPW:,2,1,  0., 200.
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+247,/DAMSPZ:,KFSW,{Schliesswinkelkennfeld},3
+$6688,$7006
+/DAMSPW:,67,1, 6., 150.
+/DAMSPX:,22,1,  0., 6720.,4
+/DAMSPY:,53,1, 5.992852, 16.61654,13
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+248,/DAMSPZ:,KFTDP,{Delta-P - Sperrzeit},3
+$66C8,$72B5
+/DAMSPW:,44,1,  0., 2.5
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+249,/DAMSPZ:,KFTDP2,{Delta-P - Sperrzeit},3
+$66D6,$73A4
+/DAMSPW:,44,1,  0., 2.5
+/DAMSPX:,22,1, 480., 6560.,4
+/DAMSPY:,40,1, 0.5, 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+250,/DAMSPZ:,KFTE,{TE-Tastverhaeltniskennfeld},3
+$66CC,$72DF
+/DAMSPW:,28,1,  0., 99.60938
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,40,1, 1., 8.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+251,/DAMSPZ:,KFTE2,{TE-Tastverhaeltniskennfeld},3
+$66DA,$73CE
+/DAMSPW:,28,1,  0., 99.60938
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,40,1, 1., 8.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+252,/DAMSPZ:,KFTKA,{KAT-Temperaturvergleichskennfeld},3
+$66EC,$754D
+/DAMSPW:,39,1, 301.5625, 1098.438
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1,  0., 12.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+253,/DAMSPZ:,KFTLW,{Kennfeld fuer tL-Berechnung aus Drosselklappenwinkel},3
+$66E8,$7466
+/DAMSPW:,40,1,  0., 12.5
+/DAMSPX:,22,1, 1000., 6000.,4
+/DAMSPY:,60,1,  0., 95.83334,14
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+254,/DAMSPZ:,KFTLWM,{Kennfeld fuer TLW-Korrektur im Warmlauf},3
+$66EA,$7512
+/DAMSPW:,40,1,  0., 12.6
+/DAMSPX:,33,1,-30.8, 125.,11
+/DAMSPY:,60,1,  0., 95.83334,14
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+255,/DAMSPZ:,KFTSA,{Zeitverzoegerung fuer SA},3
+$6662,$6D14
+/DAMSPW:,35,1,  0., 2.
+/DAMSPX:,22,1, 800., 6000.,4
+/DAMSPY:,33,1,-33., 116.9,11
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+256,/DAMSPZ:,KFWEO,{Kennfeld Vorlagerungswinkel},3
+$66E0,$741E
+/DAMSPW:,62,1,  0., 711.5625
+/DAMSPX:,22,1, 80., 6000.,4
+/DAMSPY:,40,1, 1.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+257,/DAMSPZ:,KFWL,{Warmlaufkennfeld},3
+$662A,$69B5
+/DAMSPW:,13,1,  0., 0.996094
+/DAMSPX:,22,1, 600., 6000.,4
+/DAMSPY:,40,1, 1., 8.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+258,/DAMSPZ:,KFZNS,{Zeitkonstantenkennfeld},3
+$6692,$708F
+/DAMSPW:,10,1, 5.140079, 655.36
+/DAMSPX:,33,1,-30.8, 116.9,8
+/DAMSPY:,33,1,-30.8, 116.9,11
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+259,/DAMSPZ:,KFZTL,{Zeitkonstante TL-Filter},3
+$6616,$68FC
+/DAMSPW:,2,1, 30., 255.
+/DAMSPX:,22,1, 480., 5000.,4
+/DAMSPY:,40,1,  0., 12.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+260,/DAMSPZ:,KFZW,{Zuendkennfeld},3
+$6656,$6B32
+/DAMSPW:,66,1,-9.75, 60.
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,40,1, 0.5, 9.5,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+261,/DAMSPZ:,KFZWE,{Delta - Wiedereinsetzzuendwinkel},3
+$6646,$6A50
+/DAMSPW:,68,1,-20.25,  0.
+/DAMSPX:,22,1, 800., 6000.,4
+/DAMSPY:,33,1,-33., 116.9,11
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+262,/DAMSPZ:,KFZWL,{Leerlauf-/Schub-Zuendwinkelkennfeld},3
+$664E,$6A9C
+/DAMSPW:,66,1,-9.75, 60.
+/DAMSPX:,22,1, 400., 7000.,4
+/DAMSPY:,40,1, 0.5, 4.,10
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+263,/DAMSPZ:,KNLL,{Faktor fuer Solldrehzahlnachfuehrung},1
+$6374,$6374
+/DAMSPW:,13,1, 0.5, 0.996094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+264,/DAMSPZ:,LDAS,{Lampenschaltung Diagnose: ASR-Eingriff},1
+$64E0,$64E0
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+265,/DAMSPZ:,LDAS2,{Lampenschaltung Diagnose: ASR-Eingriff},1
+$6502,$6502
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+266,/DAMSPZ:,LDDK,{Lampenschaltung Diagnose: DK-Potentiometer},1
+$64D9,$64D9
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+267,/DAMSPZ:,LDDK2,{Lampenschaltung Diagnose: DK-Potentiometer},1
+$64FB,$64FB
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+268,/DAMSPZ:,LDDWA,{Lampenschaltung Diagnose: Diebstahlschutz},1
+$64F0,$64F0
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+269,/DAMSPZ:,LDDWA2,{Lampenschaltung Diagnose: Diebstahlschutz},1
+$6512,$6512
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+270,/DAMSPZ:,LDE1,{Lampenschaltung Diagnose: Einspritzventil 1},1
+$64EA,$64EA
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+271,/DAMSPZ:,LDE12,{Lampenschaltung Diagnose: Einspritzventil 1},1
+$650C,$650C
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+272,/DAMSPZ:,LDE2,{Lampenschaltung Diagnose: Einspritzventil 2},1
+$64EB,$64EB
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+273,/DAMSPZ:,LDE22,{Lampenschaltung Diagnose: Einspritzventil 2},1
+$650D,$650D
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+274,/DAMSPZ:,LDE3,{Lampenschaltung Diagnose: Einspritzventil 3},1
+$64EC,$64EC
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+275,/DAMSPZ:,LDE32,{Lampenschaltung Diagnose: Einspritzventil 3},1
+$650E,$650E
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+276,/DAMSPZ:,LDE4,{Lampenschaltung Diagnose: Einspritzventil 4},1
+$64ED,$64ED
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+277,/DAMSPZ:,LDE42,{Lampenschaltung Diagnose: Einspritzventil 4},1
+$650F,$650F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+278,/DAMSPZ:,LDFL,{Lampenschaltung Diagnose: Fehlerlampe},1
+$64E4,$64E4
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+279,/DAMSPZ:,LDFL2,{Lampenschaltung Diagnose: Fehlerlampe},1
+$6506,$6506
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+280,/DAMSPZ:,LDFR,{Lampenschaltung Diagnose: Lambda-Regler},1
+$64D5,$64D5
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+281,/DAMSPZ:,LDFR2,{Lampenschaltung Diagnose: Lambda-Regler},1
+$64F7,$64F7
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+282,/DAMSPZ:,LDGE,{Lampenschaltung Diagnose: Getriebe-Eingriff},1
+$64DF,$64DF
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+283,/DAMSPZ:,LDGE2,{Lampenschaltung Diagnose: Getriebe-Eingriff},1
+$6501,$6501
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+284,/DAMSPZ:,LDKA,{Lampenschaltung Diagnose: Kat.-Abbrandschutz Temperatur},1
+$64EE,$64EE
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+285,/DAMSPZ:,LDKA2,{Lampenschaltung Diagnose: Kat.-Abbrandschutz Temperatur},1
+$6510,$6510
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+286,/DAMSPZ:,LDKAS,{Lampenschaltung Diagnose: Kat.-Abbrandschutz aktiv},1
+$64EF,$64EF
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+287,/DAMSPZ:,LDKAS2,{Lampenschaltung Diagnose: Kat.-Abbrandschutz aktiv},1
+$6511,$6511
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+288,/DAMSPZ:,LDKASL,{Lampenschaltung Diagnose: Kat.-Schutzlampe},1
+$64E5,$64E5
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+289,/DAMSPZ:,LDKASL2,{Lampenschaltung Diagnose: Kat.-Schutzlampe},1
+$6507,$6507
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+290,/DAMSPZ:,LDKK,{Lampenschaltung Diagnose: Kompressor-Eingriff},1
+$64DE,$64DE
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+291,/DAMSPZ:,LDKK2,{Lampenschaltung Diagnose: Kompressor-Eingriff},1
+$6500,$6500
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+292,/DAMSPZ:,LDLM,{Lampenschaltung Diagnose: LMM/HLM},1
+$64D1,$64D1
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+293,/DAMSPZ:,LDLM2,{Lampenschaltung Diagnose: LMM/HLM},1
+$64F3,$64F3
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+294,/DAMSPZ:,LDLUEA,{Lampenschaltung Diagnose: Lftersteuerung},1
+$64E7,$64E7
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+295,/DAMSPZ:,LDLUEA2,{Lampenschaltung Diagnose: Lftersteuerung},1
+$6509,$6509
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+296,/DAMSPZ:,LDMJ,{Lampenschaltung Diagnose: unbekannter Endstufen - Fehler},1
+$64E9,$64E9
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+297,/DAMSPZ:,LDMJ2,{Lampenschaltung Diagnose: unbekannter Endstufen - Fehler},1
+$650B,$650B
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+298,/DAMSPZ:,LDMS,{Lampenschaltung Diagnose: MSR-Eingriff},1
+$64E1,$64E1
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+299,/DAMSPZ:,LDMS2,{Lampenschaltung Diagnose: MSR-Eingriff},1
+$6503,$6503
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+300,/DAMSPZ:,LDN,{Lampenschaltung Diagnose: Drehzahlsignalgeber},1
+$64DA,$64DA
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+301,/DAMSPZ:,LDN2,{Lampenschaltung Diagnose: Drehzahlsignalgeber},1
+$64FC,$64FC
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+302,/DAMSPZ:,LDN3,{Lampenschaltung Diagnose: Bezugsmarke ausserhalb des Messfensters},1
+$64DB,$64DB
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+303,/DAMSPZ:,LDN32,{Lampenschaltung Diagnose: Bezugsmarke ausserhalb des Messfensters},1
+$64FD,$64FD
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+304,/DAMSPZ:,LDPH,{Lampenschaltung Diagnose: Phasensensor},1
+$64DC,$64DC
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+305,/DAMSPZ:,LDPH2,{Lampenschaltung Diagnose: Phasensensor},1
+$64FE,$64FE
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+306,/DAMSPZ:,LDSG,{Lampenschaltung Diagnose: Steuergeraet defekt (RAM/ROM)},1
+$64D0,$64D0
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+307,/DAMSPZ:,LDSG2,{Lampenschaltung Diagnose: Steuergeraet defekt (RAM/ROM)},1
+$64F2,$64F2
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+308,/DAMSPZ:,LDSL,{Lampenschaltung Diagnose: Sekundaerluftsaugung},1
+$64E8,$64E8
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+309,/DAMSPZ:,LDSL2,{Lampenschaltung Diagnose: Sekundaerluftsaugung},1
+$650A,$650A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+310,/DAMSPZ:,LDSO,{Lampenschaltung Diagnose: Lambda-Sonde},1
+$64D4,$64D4
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+311,/DAMSPZ:,LDSO2,{Lampenschaltung Diagnose: Lambda-Sonde, Leitungsabfall},1
+$64F6,$64F6
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+312,/DAMSPZ:,LDSR0,{Lampenschaltung Diagnose: Adaption LR (additiv)},1
+$64D6,$64D6
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+313,/DAMSPZ:,LDSR02,{Lampenschaltung Diagnose: Adaption LR (additiv)},1
+$64F8,$64F8
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+314,/DAMSPZ:,LDSR1,{Lampenschaltung Diagnose: Adaption LR (multiplikativ)},1
+$64D7,$64D7
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+315,/DAMSPZ:,LDSR12,{Lampenschaltung Diagnose: Adaption LR (multiplikativ)},1
+$64F9,$64F9
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+316,/DAMSPZ:,LDSR2,{Lampenschaltung Diagnose: Adaptionswert TRA},1
+$64D8,$64D8
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+317,/DAMSPZ:,LDSR22,{Lampenschaltung Diagnose: Adaptionswert TRA},1
+$64FA,$64FA
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+318,/DAMSPZ:,LDTE,{Lampenschaltung Diagnose: Tankentlueftung},1
+$64E6,$64E6
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+319,/DAMSPZ:,LDTE2,{Lampenschaltung Diagnose: Tankentlueftung},1
+$6508,$6508
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+320,/DAMSPZ:,LDTM,{Lampenschaltung Diagnose: TMOT},1
+$64D3,$64D3
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+321,/DAMSPZ:,LDTM2,{Lampenschaltung Diagnose: TMOT},1
+$64F5,$64F5
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+322,/DAMSPZ:,LDUB,{Lampenschaltung Diagnose: UB},1
+$64D2,$64D2
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+323,/DAMSPZ:,LDUB2,{Lampenschaltung Diagnose: UB},1
+$64F4,$64F4
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+324,/DAMSPZ:,LDV,{Lampenschaltung Diagnose: Tachosignal},1
+$64DD,$64DD
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+325,/DAMSPZ:,LDV2,{Lampenschaltung Diagnose: Tachosignal},1
+$64FF,$64FF
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+326,/DAMSPZ:,LDZO,{Lampenschaltung Diagnose: Leerlaufsteller ZWD oeffnen},1
+$64E2,$64E2
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+327,/DAMSPZ:,LDZO2,{Lampenschaltung Diagnose: Leerlaufsteller ZWD oeffnen},1
+$6504,$6504
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+328,/DAMSPZ:,LDZS,{Lampenschaltung Diagnose: Leerlaufsteller ZWD schliessen},1
+$64E3,$64E3
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+329,/DAMSPZ:,LDZS2,{Lampenschaltung Diagnose: Leerlaufsteller ZWD schliessen},1
+$6505,$6505
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+330,/DAMSPZ:,MLO1,{Obere Luftmengenschwelle Bereich '1'},1
+$63B2,$63B2
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+331,/DAMSPZ:,MLO12,{Obere Luftmengenschwelle Bereich '1'},1
+$63F7,$63F7
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+332,/DAMSPZ:,MLO3,{Obere Luftmengenschwelle Bereich '3'},1
+$63B6,$63B6
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+333,/DAMSPZ:,MLO32,{Obere Luftmengenschwelle Bereich '3'},1
+$63FB,$63FB
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+334,/DAMSPZ:,MLU2,{Untere Luftmengenschwelle Bereich '2'},1
+$63B4,$63B4
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+335,/DAMSPZ:,MLU22,{Untere Luftmengenschwelle Bereich '2'},1
+$63F9,$63F9
+/DAMSPW:,2,1, 10., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+336,/DAMSPZ:,NAA,{Untere Drehzahlschwelle fuer AR},1
+$633D,$633D
+/DAMSPW:,22,1,  0., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+337,/DAMSPZ:,NAGK,{Drehzahlschwelle Abgasklappensteuerung},1
+$641D,$641D
+/DAMSPW:,22,1, 520., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+338,/DAMSPZ:,NAS,{Drehzahlschwelle Zeitueberwachung},1
+$636B,$636B
+/DAMSPW:,22,1,  0., 800.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+339,/DAMSPZ:,NDBVLE,{Drehzahlschwelle fuer VL-Eratzbedingung bei DK-Fehler},1
+$6443,$6443
+/DAMSPW:,22,1, 520., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+340,/DAMSPZ:,NDFI,{Drehzahlschwelle fuer Drehzahlfilter},1
+$633C,$633C
+/DAMSPW:,22,1, 400., 4000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+341,/DAMSPZ:,NDMAX
+{Max. zulaessige Drehzahl bei Reizerkennung bzw. fuer Diagnoseausgabe bei Hitzdra},1
+$6467,$6467
+/DAMSPW:,22,1,  0., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+342,/DAMSPZ:,NDML,{HLM - Fehlererkennung},1
+$64BE,$64BE
+/DAMSPW:,22,1, 1000., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+343,/DAMSPZ:,NDMNPH,{Minimaldrehzahl fuer Diagnose Phasensensor},1
+$62FD,$62FD
+/DAMSPW:,22,1, 160., 520.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+344,/DAMSPZ:,NDSU,{Differenzdrehzahl fuer Integratorreset},1
+$636E,$636E
+/DAMSPW:,23,1, 40., 1000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+345,/DAMSPZ:,NDV,{Drehzahlschwelle fuer Tachosignal - Fehlererkennung},1
+$64C0,$64C0
+/DAMSPW:,22,1, 1000., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+346,/DAMSPZ:,NDWA,{Drehzahlschwelle fuer Diebstahlschutz},1
+$64CE,$64CE
+/DAMSPW:,22,1,  0., 8000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+347,/DAMSPZ:,NFB,{Drehzahlschwelle Freibrennzeit},1
+$6433,$6433
+/DAMSPW:,22,1, 1000., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+348,/DAMSPZ:,NFLX,{max. Nachfuehrdrehzahl},1
+$6370,$6370
+/DAMSPW:,23,1, 1000., 2550.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+349,/DAMSPZ:,NFSM,{LLR Solldrehzahl bei Fahrstufe ein},2
+$66AA,$71A8
+/DAMSPW:,23,1, 400., 2000.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+350,/DAMSPZ:,NGBM,{Drehzahlschwelle fuer Dia Drehzahlgeber},1
+$64B0,$64B0
+/DAMSPW:,22,1,  0., 2520.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+351,/DAMSPZ:,NGWE,{Drehzahlgradientenschwelle fuer hartes WE},1
+$631D,$631D
+/DAMSPW:,24,1,  0., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+352,/DAMSPZ:,NHA,{Drehzahlschwelle Heisstart Ansaugluft},1
+$6353,$6353
+/DAMSPW:,22,1,  0., 1520.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+353,/DAMSPZ:,NKAT,{Drehzahlschwelle fuer Kat.-Abbrandschutz},1
+$64C3,$64C3
+/DAMSPW:,22,1,  0., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+354,/DAMSPZ:,NKOO,{obere Drehzahlschwelle fuer KOS},1
+$6414,$6414
+/DAMSPW:,22,1, 40., 7120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+355,/DAMSPZ:,NKOU,{untere Drehzahlschwelle fuer KOS},1
+$6413,$6413
+/DAMSPW:,22,1, 40., 7120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+356,/DAMSPZ:,NKSM,{Drehzahluebergang B1 -> B2},2
+$6608,$68B8
+/DAMSPW:,22,1, 120., 800.
+/DAMSPX:,33,1,-30.8, 49.8,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+357,/DAMSPZ:,NLLM,{LLR Leerlaufsolldrehzahl},2
+$66AC,$71B2
+/DAMSPW:,23,1, 400., 2000.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+358,/DAMSPZ:,NMAX,{Maximal Drehzahl},1
+$631B,$631B
+/DAMSPW:,25,1, 7352.941, 9973.404
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+359,/DAMSPZ:,NMAXD,{Dauerdrehzahlschwelle},1
+$6345,$6345
+/DAMSPW:,22,1,  0., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+360,/DAMSPZ:,NMIN,{Drehzahl Ruhestromabschaltung},1
+$6305,$6305
+/DAMSPW:,21,1, 15.00865, 26.92727
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+361,/DAMSPZ:,NNSTA,{N-Schwelle Uebergang Normal -> Start},2
+$6604,$68A0
+/DAMSPW:,22,1, 120., 520.
+/DAMSPX:,33,1,-30.8, 116.9,8
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+362,/DAMSPZ:,NO1,{Obere Drehzahlschwelle Bereich '1'},1
+$63B3,$63B3
+/DAMSPW:,22,1, 400., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+363,/DAMSPZ:,NO12,{Obere Drehzahlschwelle Bereich '1'},1
+$63F8,$63F8
+/DAMSPW:,22,1, 400., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+364,/DAMSPZ:,NPHKO,{Obere Abgrenzung des Pulsationsbereiches},1
+$632F,$632F
+/DAMSPW:,22,1, 600., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+365,/DAMSPZ:,NPHKU,{Untere Abgrenzung des Pulsationsbereiches},1
+$6330,$6330
+/DAMSPW:,22,1, 600., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+366,/DAMSPZ:,NRSH,{Drehzahlschwelle Sondenheizung},1
+$6398,$6398
+/DAMSPW:,22,1, 2520., 5000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+367,/DAMSPZ:,NRSH2,{Drehzahlschwelle Sondenheizung},1
+$63DD,$63DD
+/DAMSPW:,22,1, 2520., 5000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+368,/DAMSPZ:,NRVL,{Drehzahlschwelle fuer Umschalten auf Steuerung bei VL},1
+$6390,$6390
+/DAMSPW:,22,1, 600., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+369,/DAMSPZ:,NRVL2,{Drehzahlschwelle fuer Umschalten auf Steuerung bei VL},1
+$63D5,$63D5
+/DAMSPW:,22,1, 600., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+370,/DAMSPZ:,NSAC,{Minimale Solldrehzahl bei Klimabereitschaft},1
+$636F,$636F
+/DAMSPW:,23,1, 480., 2000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+371,/DAMSPZ:,NSLE,{Drehzahlschwelle  Sekundaerluftansaugung},1
+$6420,$6420
+/DAMSPW:,22,1, 1000., 7000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+372,/DAMSPZ:,NSMS,{Solldrehzahl bei MSR - Eingriff},1
+$637B,$637B
+/DAMSPW:,23,1, 1000., 2550.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+373,/DAMSPZ:,NSTHM,{Starthochlaufdrehzahl},2
+$6680,$6FD2
+/DAMSPW:,22,1, 800., 1520.
+/DAMSPX:,33,1,-33., 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+374,/DAMSPZ:,NSTLM,{LLR Startendedrehzahl},2
+$66A8,$719A
+/DAMSPW:,23,1, 400., 2000.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+375,/DAMSPZ:,NSTNM,{Drehzahluebergang Start -> Normal},2
+$6606,$68AA
+/DAMSPW:,22,1, 120., 1480.
+/DAMSPX:,33,1,-30.8, 59.6,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+376,/DAMSPZ:,NU3,{Untere Drehzahlschwelle Bereich '3'},1
+$63B7,$63B7
+/DAMSPW:,22,1, 400., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+377,/DAMSPZ:,NU32,{Untere Drehzahlschwelle Bereich '3'},1
+$63FC,$63FC
+/DAMSPW:,22,1, 400., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+378,/DAMSPZ:,NUB,{LLR Solldrehzahl bei UB - Dump},2
+$66AE,$71BC
+/DAMSPW:,23,1, 400., 2000.
+/DAMSPX:,53,1, 5.992852, 16.00364,13
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+379,/DAMSPZ:,NWEM,{Wiedereinsetzdrehzahl},2
+$6640,$6A32
+/DAMSPW:,22,1, 600., 5600.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+380,/DAMSPZ:,NWENG,{Add. Term fuer Wiedereinsetzdrehzahl},2
+$6642,$6A3C
+/DAMSPW:,22,1,  0., 1000.
+/DAMSPX:,24,1,  0., 6000.,6
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+381,/DAMSPZ:,NWLW,{N-Schwelle fuer WTLM},1
+$6349,$6349
+/DAMSPW:,22,1, 520., 6000.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+382,/DAMSPZ:,OFFSM,{Offset der Stellerkennlinie},2
+$66BC,$721A
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,33,1,-33., 125.,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+383,/DAMSPZ:,QACB,{Luftvorsteuerung fuer Klimabereitschaft},1
+$6360,$6360
+/DAMSPW:,27,1,  0., 10.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+384,/DAMSPZ:,QAEGO,{ML - Sicherheitsabstand fuer Steigungsadaption},1
+$637D,$637D
+/DAMSPW:,27,1, 0.2, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+385,/DAMSPZ:,QAETZ,{Totzone fuer Luftmassendifferenz},1
+$637E,$637E
+/DAMSPW:,27,1, 0.2, 2.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+386,/DAMSPZ:,QDBLLE,{Luftmengenschwelle fuer LL-Erkennung bei DK-Fehler},1
+$6440,$6440
+/DAMSPW:,26,1, 8., 100.8
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+387,/DAMSPZ:,QDPWDK,{™ffnung-Dashpot fuer DK},3
+$669E,$713D
+/DAMSPW:,27,1,  0., 50.
+/DAMSPX:,60,1,  0., 95.83334,14
+/DAMSPY:,22,1,  0., 8000.,4
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+388,/DAMSPZ:,QFSM,{Oeffnung-Fahrstufe},2
+$66A4,$7182
+/DAMSPW:,27,1,  0., 30.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+389,/DAMSPZ:,QKON,{Luftvorsteuerung bei Kompressor ein},2
+$6696,$70AB
+/DAMSPW:,27,1,  0., 20.6
+/DAMSPX:,22,1, 400., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+390,/DAMSPZ:,QMIN,{Minimale Solluft},1
+$6373,$6373
+/DAMSPW:,27,1,  0., 20.6
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+391,/DAMSPZ:,QMSN,{Zusatzluft LDA - Eingriff},2
+$66B8,$71FE
+/DAMSPW:,27,1,  0., 51.
+/DAMSPX:,22,1, 120., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+392,/DAMSPZ:,QSTM,{Oeffnung-Start},2
+$66A0,$7164
+/DAMSPW:,27,1,  0., 51.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+393,/DAMSPZ:,QSTN,{Oeffnung-Start},2
+$66A2,$7174
+/DAMSPW:,27,1,  0., 51.
+/DAMSPX:,22,1, 120., 1200.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+394,/DAMSPZ:,R4CNF,{Schaltlogik fuer RL4},1
+$640F,$640F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+395,/DAMSPZ:,R5CNF,{Schaltlogik fuer RL5},1
+$6419,$6419
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+396,/DAMSPZ:,SLSCNF,{Schaltlogik fuer SLS},1
+$641F,$641F
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+397,/DAMSPZ:,TADMM,{1. Stufenbreite (Zeit) fuer Motortemperaturmodell},1
+$64AE,$64AE
+/DAMSPW:,32,1, 60., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+398,/DAMSPZ:,TAENS,{Nachstartadaptionszeit},1
+$6383,$6383
+/DAMSPW:,43,1,0.03, 7.65
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+399,/DAMSPZ:,TAESP,{Sperrzeit fuer Offsetadaption},1
+$637C,$637C
+/DAMSPW:,43,1,0.03, 7.65
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+400,/DAMSPZ:,TARA,{Abschalttemperatur TANS},1
+$63B1,$63B1
+/DAMSPW:,33,1,-0.3, 124.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+401,/DAMSPZ:,TARA2,{Abschalttemperatur TANS},1
+$63F6,$63F6
+/DAMSPW:,33,1,-0.3, 124.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+402,/DAMSPZ:,TASA,{Ansauglufttemperaturschwelle fuer SA},1
+$634F,$634F
+/DAMSPW:,33,1,-33., 39.8
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+403,/DAMSPZ:,TASMX,{Maximale Zeit fuer ASR - Eingriff},1
+$636A,$636A
+/DAMSPW:,44,1,0.1, 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+404,/DAMSPZ:,TAUDSF,{Applizierbares Tastverhaeltnis fuer LLR - Steller},1
+$64BB,$64BB
+/DAMSPW:,28,1, 10.15625, 89.84375
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+405,/DAMSPZ:,TAUOF,{Ausschalttastverhaeltnis fuer LLR_Steller},1
+$6437,$6437
+/DAMSPW:,17,1, 19.92188, 39.84375
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+406,/DAMSPZ:,TDBCBH,{Blinkcode: EIN-Zeit des Blinksignals (high)},1
+$6476,$6476
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+407,/DAMSPZ:,TDBCBL,{Blinkcode: AUS-Zeit des Blinksignals (low)},1
+$6478,$6478
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+408,/DAMSPZ:,TDBCEL,{Blinkcode: Zeit fuer Signal low nach Ausgabeende eines Fehlers},1
+$647C,$647C
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+409,/DAMSPZ:,TDBCPL,{Blinkcode: Pausenzeit zwischen zwei Bloecken},1
+$647A,$647A
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+410,/DAMSPZ:,TDBDGR,{Bitdauer bei gezielter Reizung},1
+$6470,$6470
+/DAMSPW:,44,1, 1.000000E-2, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+411,/DAMSPZ:,TDDTM,{Zeitdauer fuer Delta-TMOT/TMOT-Plausibilitaetskontrolle},1
+$64BD,$64BD
+/DAMSPW:,32,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+412,/DAMSPZ:,TDLOE,{Einfachreizdauer zur Fehlerspeicherloeschung},1
+$646A,$646A
+/DAMSPW:,31,1,  0., 25.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+413,/DAMSPZ:,TDMM,{Stufenbreite (Zeit) fuer Motortemperaturmodell},1
+$64AC,$64AC
+/DAMSPW:,32,1, 60., 120.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+414,/DAMSPZ:,TDNG,{Erfassungszeit Delta N - Getriebe},1
+$6424,$6424
+/DAMSPW:,44,1,0.05, 0.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+415,/DAMSPZ:,TDPREL,{Entprellzeit fuer Fehlererkennung},1
+$64B1,$64B1
+/DAMSPW:,44,1,  0., 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+416,/DAMSPZ:,TDTAL,{TANS Fehlererkennung/Zeitsperre ab S_LL=1},1
+$64BA,$64BA
+/DAMSPW:,32,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+417,/DAMSPZ:,TDTONV,{Timeout zwischen 2 Bytes nach Verbindungsprotokoll},1
+$6463,$6463
+/DAMSPW:,44,1, 1.000000E-2,0.1
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+418,/DAMSPZ:,TDTOWV,{Timeout zwischen 2 Bytes waehrend Verbindungsprotokoll},1
+$6465,$6465
+/DAMSPW:,31,1,0.1, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+419,/DAMSPZ:,TDTOZB,{Timeout zwischen Bloecken},1
+$6461,$6461
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+420,/DAMSPZ:,TDUR,{Bereitschaftsverzoegerung nach tl > TLDUR},1
+$639D,$639D
+/DAMSPW:,49,1, 2.56, 99.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+421,/DAMSPZ:,TDUR2,{Bereitschaftsverzoegerung nach tl > TLDUR},1
+$63E2,$63E2
+/DAMSPW:,49,1, 2.56, 99.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+422,/DAMSPZ:,TDURM,{Bereitschaftsverzoegerung nach TMOT > TMDUR},1
+$639B,$639B
+/DAMSPW:,49,1, 40.96, 499.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+423,/DAMSPZ:,TDURM2,{Bereitschaftsverzoegerung nach TMOT > TMDUR},1
+$63E0,$63E0
+/DAMSPW:,49,1, 40.96, 499.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+424,/DAMSPZ:,TDV,{Entprellzeit Geschwindigkeitsign.-Diagnose},1
+$64C2,$64C2
+/DAMSPW:,50,1,  0., 90.90908
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+425,/DAMSPZ:,TDWFLA,{Wartezeit bis Fehlerlampe aus},1
+$64B3,$64B3
+/DAMSPW:,31,1,  0., 25.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+426,/DAMSPZ:,TDWFLE,{Wartezeit bis Fehlerlampe ein},1
+$64B2,$64B2
+/DAMSPW:,31,1,  0., 25.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+427,/DAMSPZ:,TDWNRZ,{Wartezeit nach erkanntem Stopbit des Reizwortes},1
+$6455,$6455
+/DAMSPW:,31,1,0.1, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+428,/DAMSPZ:,TDWNSY,{Wartezeit nach Ausgabe des Synchronisationswortes},1
+$6457,$6457
+/DAMSPW:,44,1, 1.000000E-2, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+429,/DAMSPZ:,TDWPS,{Wartezeit bei Prioritaetensteuerung},1
+$646E,$646E
+/DAMSPW:,31,1,0.1, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+430,/DAMSPZ:,TEMIN,{Minimaler te-Wert},1
+$6320,$6320
+/DAMSPW:,40,1, 0.5, 2.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+431,/DAMSPZ:,TFB,{Freibrennzeit},1
+$6432,$6432
+/DAMSPW:,44,1,  0., 2.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+432,/DAMSPZ:,TFBK,{Ueberwachungszeit fuer katalytisches Freibrennen},1
+$6435,$6435
+/DAMSPW:,44,1, 1.000000E-2, 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+433,/DAMSPZ:,TFBR,{Unterbremsfreigabezeit},1
+$6377,$6377
+/DAMSPW:,41,1,  0., 5.1
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+434,/DAMSPZ:,TGAHS,{Aufregelzeit Hochschaltung},1
+$6427,$6427
+/DAMSPW:,44,1,0.03, 0.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+435,/DAMSPZ:,TGARS,{Aufregelzeit Rueckschaltung},1
+$6428,$6428
+/DAMSPW:,44,1,0.05, 0.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+436,/DAMSPZ:,TGEUE,{Ueberwachungszeit Getriebe - Eingriff},1
+$6426,$6426
+/DAMSPW:,44,1, 1.5, 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+437,/DAMSPZ:,THKTL,{Zeitueberwachung Hoehenkorrektur},1
+$6332,$6332
+/DAMSPW:,43,1,0.09, 6.989999
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+438,/DAMSPZ:,TIAB,{Ti-Abstand und Vorhauptsegmentlage},1
+$6319,$6319
+/DAMSPW:,37,1, 6., 150.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+439,/DAMSPZ:,TKADMN,{Katalysatortemperatur min.},1
+$64A4,$64A4
+/DAMSPW:,39,1, 200., 301.5625
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+440,/DAMSPZ:,TKADMX,{Katalysatortemperatur max.},1
+$64A5,$64A5
+/DAMSPW:,39,1, 1098.438, 1196.094
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+441,/DAMSPZ:,TKATLL,{Kat.-Abbrandschutz Verzoegerungszeit Leerlauf},1
+$64C7,$64C7
+/DAMSPW:,32,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+442,/DAMSPZ:,TKATTL,{Kat.-Abbrandschutz Verzoegerungszeit Teillast},1
+$64C5,$64C5
+/DAMSPW:,31,1,  0., 25.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+443,/DAMSPZ:,TKATWE,{Kat.-Abbrandschutz Verzoegerungszeit TI-EIN},1
+$64C9,$64C9
+/DAMSPW:,32,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+444,/DAMSPZ:,TKOA,{Zeitdauer Klimakompressorunterdrueckung},1
+$6410,$6410
+/DAMSPW:,35,1,  0., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+445,/DAMSPZ:,TLAE,{Lastgrenze fuer Adaption},1
+$637F,$637F
+/DAMSPW:,40,1,  0., 9.6
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+446,/DAMSPZ:,TLAED,{Wartezeit bis Fehlerlampe aus nach Start},1
+$64B4,$64B4
+/DAMSPW:,31,1,  0., 25.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+447,/DAMSPZ:,TLDBVE,{TL-Schwelle fuer VL-Ersatzbedingung bei DK-Fehler},1
+$6442,$6442
+/DAMSPW:,40,1, 3., 8.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+448,/DAMSPZ:,TLDSVL,{S_VL Fehlererkennung/tL-Schwelle max.},1
+$64BC,$64BC
+/DAMSPW:,40,1, 1., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+449,/DAMSPZ:,TLDUR,{Lastschwelle fuer theoretische Sondenbereitschaft},1
+$639C,$639C
+/DAMSPW:,40,1, 3., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+450,/DAMSPZ:,TLDUR2,{Lastschwelle fuer theoretische Sondenbereitschaft},1
+$63E1,$63E1
+/DAMSPW:,40,1, 3., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+451,/DAMSPZ:,TLDV,{TL-Schwelle fuer Tachosignal - Fehlererkennung},1
+$64C1,$64C1
+/DAMSPW:,40,1, 2., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+452,/DAMSPZ:,TLES,{TL-Wert fuer Erstspritzer},1
+$6430,$6430
+/DAMSPW:,40,1, 0.9, 4.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+453,/DAMSPZ:,TLFI,{Lastschwelle aktive Antiruckel},1
+$633E,$633E
+/DAMSPW:,40,1, 0.5, 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+454,/DAMSPZ:,TLHHY,{TL - Hysterese fuer Hoehenkorrektur},1
+$6331,$6331
+/DAMSPW:,40,1,  0., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+455,/DAMSPZ:,TLHN1,{TL-Bereichsgrenze 1},2
+$660C,$68BE
+/DAMSPW:,40,1, 5., 12.5
+/DAMSPX:,22,1,  0., 8000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+456,/DAMSPZ:,TLHN2,{TL-Bereichsgrenze 2},2
+$660E,$68CC
+/DAMSPW:,40,1, 5., 12.5
+/DAMSPX:,22,1,  0., 8000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+457,/DAMSPZ:,TLIM,{LLR Last-Minimalwert},2
+$66B6,$71F0
+/DAMSPW:,40,1, 0.5, 4.5
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+458,/DAMSPZ:,TLKAT,{TL-Schwelle fuer Kat.-Abbrandschutz},1
+$64C4,$64C4
+/DAMSPW:,40,1, 1., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+459,/DAMSPZ:,TLKL,{TL-Klopfschwelle},1
+$634E,$634E
+/DAMSPW:,40,1, 2.5, 12.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+460,/DAMSPZ:,TLKRN,{Lastschwelle Klopfregelung},2
+$666C,$6E24
+/DAMSPW:,40,1, 0.5, 10.
+/DAMSPX:,22,1, 520., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+461,/DAMSPZ:,TLMXN,{Maximaler TL-Wert},2
+$6610,$68DA
+/DAMSPW:,40,1, 5., 12.5
+/DAMSPX:,22,1,  0., 8000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+462,/DAMSPZ:,TLO3,{Obere Lastschwelle Bereich '3'},1
+$63B9,$63B9
+/DAMSPW:,40,1, 1., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+463,/DAMSPZ:,TLO32,{Obere Lastschwelle Bereich '3'},1
+$63FE,$63FE
+/DAMSPW:,40,1, 1., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+464,/DAMSPZ:,TLRAN,{Lastgrenze fuer LR},2
+$66C6,$72AB
+/DAMSPW:,40,1, 1.5, 10.
+/DAMSPX:,22,1, 600., 6520.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+465,/DAMSPZ:,TLRAN2,{Lastgrenze fuer LR},2
+$66D4,$739A
+/DAMSPW:,40,1, 1.5, 8.
+/DAMSPX:,22,1, 600., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+466,/DAMSPZ:,TLSN,{TL - Schwelle fuer Schubabschneiden},2
+$6644,$6A46
+/DAMSPW:,40,1,  0., 10.
+/DAMSPX:,22,1, 800., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+467,/DAMSPZ:,TLST,{Wirksames TL im Start},1
+$631A,$631A
+/DAMSPW:,40,1, 0.9, 4.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+468,/DAMSPZ:,TLTEN,{Begrenzung fuer TE-Adaptionsbereich},2
+$66CA,$72D1
+/DAMSPW:,40,1, 1., 8.
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+469,/DAMSPZ:,TLTEN2,{Begrenzung fuer TE-Adaptionsbereich},2
+$66D8,$73C0
+/DAMSPW:,40,1, 1., 8.
+/DAMSPX:,22,1, 600., 5000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+470,/DAMSPZ:,TLU2,{Untere Lastschwelle Bereich '2'},1
+$63B5,$63B5
+/DAMSPW:,40,1, 1., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+471,/DAMSPZ:,TLU22,{Untere Lastschwelle Bereich '2'},1
+$63FA,$63FA
+/DAMSPW:,40,1, 1., 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+472,/DAMSPZ:,TLU3,{Untere Lastschwelle Bereich '3'},1
+$63B8,$63B8
+/DAMSPW:,40,1, 0.5, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+473,/DAMSPZ:,TLU32,{Untere Lastschwelle Bereich '3'},1
+$63FD,$63FD
+/DAMSPW:,40,1, 0.5, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+474,/DAMSPZ:,TLWLW,{TL-Schwelle fuer WTLM},1
+$634A,$634A
+/DAMSPW:,40,1, 0.5, 10.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+475,/DAMSPZ:,TLZWB,{ZWB: Lastschwelle},1
+$634C,$634C
+/DAMSPW:,40,1, 2., 7.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+476,/DAMSPZ:,TMDE,{Ersatzgroesse Motortemperatur im Fehlerfall},1
+$64B7,$64B7
+/DAMSPW:,34,1, 50.2, 120.3
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+477,/DAMSPZ:,TMDMMA,{Anfangstemperatur fuer Motortemperaturmodell},1
+$64A9,$64A9
+/DAMSPW:,34,1,-49.4,-38.1
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+478,/DAMSPZ:,TMDMME,{Endtemperatur fuer Motortemperaturmodell},1
+$64AA,$64AA
+/DAMSPW:,34,1, 40.2, 120.3
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+479,/DAMSPZ:,TMDMN,{Motortemperatur min.},1
+$64A6,$64A6
+/DAMSPW:,34,1,-65.3,-35.4
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+480,/DAMSPZ:,TMDMX,{Motortemperatur max.},1
+$64A7,$64A7
+/DAMSPW:,34,1, 130.3, 172.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+481,/DAMSPZ:,TMDUR,{TMOT-Schwelle fuer theoret. Sondenbereitschaft},1
+$639A,$639A
+/DAMSPW:,33,1, 39.8, 125.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+482,/DAMSPZ:,TMDUR2,{TMOT-Schwelle fuer theoret. Sondenbereitschaft},1
+$63DF,$63DF
+/DAMSPW:,33,1, 39.8, 125.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+483,/DAMSPZ:,TMFB,{Temperaturschwelle Freibrennzeit},1
+$6434,$6434
+/DAMSPW:,33,1, 30., 79.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+484,/DAMSPZ:,TMH,{TMOT - Schwelle heiss},1
+$6329,$6329
+/DAMSPW:,33,1, 39.8, 116.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+485,/DAMSPZ:,TMK,{TMOT - Schwelle kalt},1
+$632A,$632A
+/DAMSPW:,33,1,-30.8, 19.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+486,/DAMSPZ:,TMKO,{Motortemperaturschwelle fuer KOS},1
+$6417,$6417
+/DAMSPW:,33,1,-0.3, 116.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+487,/DAMSPZ:,TMLF,{Motortemperaturschwelle Lftersteuerung},1
+$641A,$641A
+/DAMSPW:,33,1,-0.3, 125.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+488,/DAMSPZ:,TMQA,{Grenztemperatur fuer Bedarfsadaption},1
+$6361,$6361
+/DAMSPW:,33,1, 30., 79.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+489,/DAMSPZ:,TMRA1,{Ausschaltschwelle TMOT bei S_LL = 0},1
+$638B,$638B
+/DAMSPW:,33,1, 4.3, 19.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+490,/DAMSPZ:,TMRA12,{Ausschaltschwelle TMOT bei S_LL = 0},1
+$63D0,$63D0
+/DAMSPW:,33,1, 4.3, 19.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+491,/DAMSPZ:,TMRA2,{Ausschaltschwelle TMOT bei S_LL = 1},1
+$638C,$638C
+/DAMSPW:,33,1, 19.9, 49.8
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+492,/DAMSPZ:,TMRA22,{Ausschaltschwelle TMOT bei S_LL = 1},1
+$63D1,$63D1
+/DAMSPW:,33,1, 19.9, 49.8
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+493,/DAMSPZ:,TMRAA,{Einschalttemperatur LRA},1
+$63B0,$63B0
+/DAMSPW:,33,1,-0.3, 124.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+494,/DAMSPZ:,TMRAA2,{Einschalttemperatur LRA},1
+$63F5,$63F5
+/DAMSPW:,33,1,-0.3, 124.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+495,/DAMSPZ:,TMRAK,{Ausschaltschwelle TMOT bei niederer Starttemperatur},1
+$638D,$638D
+/DAMSPW:,33,1, 4.3, 79.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+496,/DAMSPZ:,TMRAK2,{Ausschaltschwelle TMOT bei niederer Starttemperatur},1
+$63D2,$63D2
+/DAMSPW:,33,1, 4.3, 79.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+497,/DAMSPZ:,TMRAU,{TMOT-Umschaltschwelle fuer Einschalten LR},1
+$638E,$638E
+/DAMSPW:,33,1,-30.8, 19.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+498,/DAMSPZ:,TMRAU2,{TMOT-Umschaltschwelle fuer Einschalten LR},1
+$63D3,$63D3
+/DAMSPW:,33,1,-30.8, 19.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+499,/DAMSPZ:,TMSLS,{Motortemperaturschwelle  Sekundaerluftansaugung},1
+$6421,$6421
+/DAMSPW:,33,1,-0.3, 79.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+500,/DAMSPZ:,TMSR,{Maximale Zeit fuer MSR - Eingriff},1
+$636D,$636D
+/DAMSPW:,47,1, 2.56, 652.8
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+501,/DAMSPZ:,TMTE,{Freigabetemperatur fuer Adaption},1
+$63C1,$63C1
+/DAMSPW:,33,1,-30.8, 125.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+502,/DAMSPZ:,TMTE2,{Freigabetemperatur fuer Adaption},1
+$6406,$6406
+/DAMSPW:,33,1,-30.8, 125.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+503,/DAMSPZ:,TMWEO,{Temperaturschwelle  Vorlagerungswinkel Sefi},1
+$642C,$642C
+/DAMSPW:,33,1,-30.8, 116.9
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+504,/DAMSPZ:,TNMAX,{Zeit fuer Dauerdrehzahlueberwachung},1
+$6344,$6344
+/DAMSPW:,48,1,  0., 60.16
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+505,/DAMSPZ:,TPREL,{Zahnentprellzeit in der Initialisierung},1
+$62F0,$62F0
+/DAMSPW:,38,1, 1.024, 65.28001
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+506,/DAMSPZ:,TPVL,{EKP-Vorlaufzeit},1
+$62F2,$62F2
+/DAMSPW:,44,1,  0., 2.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+507,/DAMSPZ:,TQAW,{Adaptionssperrzeit},1
+$6362,$6362
+/DAMSPW:,43,1,  0., 7.65
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+508,/DAMSPZ:,TRAB,{Regler-Abschaltverzoegerung bei TL > TLRAN},1
+$6391,$6391
+/DAMSPW:,42,1, 0.6, 15.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+509,/DAMSPZ:,TRAB2,{Regler-Abschaltverzoegerung bei TL > TLRAN (N)},1
+$63D6,$63D6
+/DAMSPW:,42,1, 0.6, 15.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+510,/DAMSPZ:,TRADN,{Fehlererkennung Minimal-Wert TRA},1
+$63AA,$63AA
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+511,/DAMSPZ:,TRADN2,{Fehlererkennung Minimal-Wert TRA},1
+$63EF,$63EF
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+512,/DAMSPZ:,TRADX,{Fehlererkennung Maximal-Wert TRA},1
+$63A9,$63A9
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+513,/DAMSPZ:,TRADX2,{Fehlererkennung Maximal-Wert TRA},1
+$63EE,$63EE
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+514,/DAMSPZ:,TRAMN,{Korrekturfaktor Minimal-Wert TRA},1
+$63A4,$63A4
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+515,/DAMSPZ:,TRAMN2,{Korrekturfaktor Minimal-Wert TRA},1
+$63E9,$63E9
+/DAMSPW:,11,1,  0., 0.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+516,/DAMSPZ:,TRAMX,{Korrekturfaktor Maximal-Wert TRA},1
+$63A3,$63A3
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+517,/DAMSPZ:,TRAMX2,{Korrekturfaktor Maximal-Wert TRA},1
+$63E8,$63E8
+/DAMSPW:,11,1, 1.007813, 1.992188
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+518,/DAMSPZ:,TRFA,{Integratorueberwachungszeit},1
+$6388,$6388
+/DAMSPW:,42,1, 5.1, 76.49999
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+519,/DAMSPZ:,TRFA2,{Integratorueberwachungszeit},1
+$63CD,$63CD
+/DAMSPW:,42,1, 5.1, 76.49999
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+520,/DAMSPZ:,TRSA,{Sondenueberwachungszeit Ausschalten},1
+$6386,$6386
+/DAMSPW:,44,1, 0.5, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+521,/DAMSPZ:,TRSA2,{Sondenueberwachungszeit Ausschalten},1
+$63CB,$63CB
+/DAMSPW:,44,1, 0.5, 1.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+522,/DAMSPZ:,TRSE,{Sondenueberwachungszeit Einschalten},1
+$6387,$6387
+/DAMSPW:,44,1,0.05, 0.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+523,/DAMSPZ:,TRSE2,{Sondenueberwachungszeit Einschalten},1
+$63CC,$63CC
+/DAMSPW:,44,1,0.05, 0.2
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+524,/DAMSPZ:,TSES,{Verzoegerungszeit fuer Bankeinspritzung},1
+$642F,$642F
+/DAMSPW:,44,1,  0., 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+525,/DAMSPZ:,TSLS,{Einschaltdauer fuer SLS/SLP-Funktion},1
+$6422,$6422
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+526,/DAMSPZ:,TSTHL,{Hochlaufzeit der Startverlaengerung im LL},1
+$634B,$634B
+/DAMSPW:,35,1,0.02, 5.1
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+527,/DAMSPZ:,TTE,{Dauer Zusatzspuelphase},1
+$63C2,$63C2
+/DAMSPW:,49,1, 5.12, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+528,/DAMSPZ:,TTE2,{Dauer Zusatzspuelphase},1
+$6407,$6407
+/DAMSPW:,49,1, 5.12, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+529,/DAMSPZ:,TTEGA,{Dauer Grundadaptionsphase},1
+$63C4,$63C4
+/DAMSPW:,49,1, 5.12, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+530,/DAMSPZ:,TTEGA2,{Dauer Grundadaptionsphase},1
+$6409,$6409
+/DAMSPW:,49,1, 5.12, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+531,/DAMSPZ:,TTEMN,{Dauer Mindestspuelphase},1
+$63C3,$63C3
+/DAMSPW:,49,1, 30.72, 99.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+532,/DAMSPZ:,TTEMN2,{Dauer Mindestspuelphase},1
+$6408,$6408
+/DAMSPW:,49,1, 30.72, 99.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+533,/DAMSPZ:,TVCO,{Leerlauf-CO-Einstellung},2
+$6612,$68E8
+/DAMSPW:,30,1,-0.6, 0.6
+/DAMSPX:,55,1,  0., 4.980469,2
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+534,/DAMSPZ:,TVCO2,{Leerlauf-CO-Einstellung},2
+$6620,$6983
+/DAMSPW:,30,1,-0.6, 0.6
+/DAMSPX:,55,1,  0., 4.980469,2
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+535,/DAMSPZ:,TVFB,{Freibrenn Vorlaufzeit},1
+$6431,$6431
+/DAMSPW:,44,1, 2., 2.5
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+536,/DAMSPZ:,TVKOA,{Verzoegerungszeit fuer Kompressorabschaltung},1
+$6411,$6411
+/DAMSPW:,35,1,  0., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+537,/DAMSPZ:,TVKOE,{Verzoegerungszeit fuer Kompressoreinschaltung},1
+$6412,$6412
+/DAMSPW:,35,1,  0., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+538,/DAMSPZ:,TVUB,{Spannungskorrektur},2
+$6614,$68F0
+/DAMSPW:,29,1,0.1, 2.54
+/DAMSPX:,53,1, 5.992852, 16.00364,13
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+539,/DAMSPZ:,TWERE,{Einschaltverzoegerungszeit der Lambda-Reg. nach SA},1
+$6385,$6385
+/DAMSPW:,44,1,  0., 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+540,/DAMSPZ:,TWERE2,{Einschaltverzoegerungszeit der Lambda-Reg. nach SA},1
+$63CA,$63CA
+/DAMSPW:,44,1,  0., 2.55
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+541,/DAMSPZ:,TWKS,{Ende Wiederholstartzeit bei Kaltstart},1
+$632C,$632C
+/DAMSPW:,51,1,  0., 60.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+542,/DAMSPZ:,TWNS1,{Beginn Wiederholnachstartzeit},1
+$632D,$632D
+/DAMSPW:,51,1,  0., 60.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+543,/DAMSPZ:,TWNS2,{Ende Wiederholnachstartzeit},1
+$632E,$632E
+/DAMSPW:,51,1,  0., 60.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+544,/DAMSPZ:,UBDMN,{Batteriespannung min.},1
+$64A3,$64A3
+/DAMSPW:,53,1, 6.060953, 11.0323
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+545,/DAMSPZ:,UBDMX,{Batteriespannung max.},1
+$64A2,$64A2
+/DAMSPW:,53,1, 11.9857, 16.88895
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+546,/DAMSPZ:,UKSS,{Kaltstart Anz. Zuendungen im Bereich 1},1
+$632B,$632B
+/DAMSPW:,2,1,  0., 50.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+547,/DAMSPZ:,UWEH,{Schwelle Umdrehungszaehler Abbruch ZWB4 bei hartem WE},1
+$631E,$631E
+/DAMSPW:,2,1,  0., 127.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+548,/DAMSPZ:,UWEW,{Schwelle Umdrehungszaehler Abbruch ZWB4 bei weichem WE},1
+$631F,$631F
+/DAMSPW:,2,1,  0., 127.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+549,/DAMSPZ:,VSR,{Spannungsschwelle Regelung},1
+$6395,$6395
+/DAMSPW:,58,1, 0.297852, 0.698242
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+550,/DAMSPZ:,VSR2,{Spannungsschwelle Regelung},1
+$63DA,$63DA
+/DAMSPW:,58,1, 0.297852, 0.698242
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+551,/DAMSPZ:,VSREF,{Einschaltschwelle Fett},1
+$6396,$6396
+/DAMSPW:,58,1, 0.449219, 0.800781
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+552,/DAMSPZ:,VSREF2,{Einschaltschwelle Fett},1
+$63DB,$63DB
+/DAMSPW:,58,1, 0.449219, 0.800781
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+553,/DAMSPZ:,VSREM,{Einschaltschwelle Mager},1
+$6397,$6397
+/DAMSPW:,58,1, 0.200195, 0.449219
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+554,/DAMSPZ:,VSREM2,{Einschaltschwelle Mager},1
+$63DC,$63DC
+/DAMSPW:,58,1, 0.200195, 0.449219
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+555,/DAMSPZ:,VSRMN,{Untere Plausibilitaetsgrenze der Sondenspannung},1
+$639F,$639F
+/DAMSPW:,58,1,0.0878906, 0.112305
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+556,/DAMSPZ:,VSRMN2,{Untere Plausibilitaetsgrenze der Sondenspannung},1
+$63E4,$63E4
+/DAMSPW:,58,1,0.0878906, 0.112305
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+557,/DAMSPZ:,VSRMX,{Obere Plausibilitaetsgrenze der Sondenspannung},1
+$639E,$639E
+/DAMSPW:,58,1, 0.898438, 1.098633
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+558,/DAMSPZ:,VSRMX2,{Obere Plausibilitaetsgrenze der Sondenspannung},1
+$63E3,$63E3
+/DAMSPW:,58,1, 0.898438, 1.098633
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+559,/DAMSPZ:,WASMN,{Minimaler Winkel bei ASR - Eingriff},1
+$6369,$6369
+/DAMSPW:,66,1,-9.75, 20.25
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+560,/DAMSPZ:,WDET,{Ersatzzuendwinkel bei LMM-Fehler},1
+$633B,$633B
+/DAMSPW:,66,1, 9.75, 30.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+561,/DAMSPZ:,WDKDE,{Drosselklappenwinkel; Diagnose - Ersatzwert},1
+$643F,$643F
+/DAMSPW:,61,1, 3., 90.08334
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+562,/DAMSPZ:,WDKDO,{Winkel Drosselklappe Diagnose oben},1
+$643D,$643D
+/DAMSPW:,2,1, 251., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+563,/DAMSPZ:,WDKDU,{Winkel Drosselklappe Diagnose unten},1
+$643E,$643E
+/DAMSPW:,2,1,  0., 5.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+564,/DAMSPZ:,WDKSLN,{Leerlauf-DK-Schwelle},2
+$66E4,$744E
+/DAMSPW:,60,1, 0.416667, 2.5
+/DAMSPX:,22,1, 600., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+565,/DAMSPZ:,WDKVLN,{Vollast-DK-Schwelle},2
+$66E6,$745A
+/DAMSPW:,60,1, 10., 89.16667
+/DAMSPX:,22,1, 600., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+566,/DAMSPZ:,WEEOM,{Vorlagerungswinkel bei Start},2
+$66DC,$7402
+/DAMSPW:,62,1,  0., 711.5625
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+567,/DAMSPZ:,WEEON,{Vorlagerungswinkel bei Tmot < TMWEO ausserhalb des Starts},2
+$66DE,$7410
+/DAMSPW:,62,1,  0., 711.5625
+/DAMSPX:,22,1, 720., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+568,/DAMSPZ:,WEOBM,{Schliesswinkel des Einlassventils},1
+$642B,$642B
+/DAMSPW:,62,1,  0., 711.5625
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+569,/DAMSPZ:,WGEHN,{Zuendwinkel Getriebe Hochschaltung},2
+$668A,$7071
+/DAMSPW:,66,1,-20.25, 30.
+/DAMSPX:,22,1, 1000., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+570,/DAMSPZ:,WGERN,{Zuendwinkel Getriebe Rueckschaltung},2
+$668C,$707B
+/DAMSPW:,66,1,-20.25, 30.
+/DAMSPX:,22,1, 1000., 6000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+571,/DAMSPZ:,WKLLX,{max. Leerlaufwinkel},1
+$6439,$6439
+/DAMSPW:,61,1, 0.5, 10.08333
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+572,/DAMSPZ:,WLDAN,{Leerlauf/LDA-Zuendwinkel},2
+$664C,$6A8E
+/DAMSPW:,66,1,-9.75, 60.
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+573,/DAMSPZ:,WLLM,{Leerlauf-/Schub-Zuendwinkel},2
+$6682,$6FE0
+/DAMSPW:,66,1,-15., 15.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+574,/DAMSPZ:,WMAX,{Maximaler Zuendwinkel},1
+$6304,$6304
+/DAMSPW:,69,1, 30., 102.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+575,/DAMSPZ:,WMIN,{Minimaler Zuendwinkel},1
+$6303,$6303
+/DAMSPW:,69,1,-15.,  0.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+576,/DAMSPZ:,WMSN,{ASR-ZWV-Zuendwinkel},2
+$668E,$7085
+/DAMSPW:,66,1,-9.75, 60.
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+577,/DAMSPZ:,WNDN,{Zuendwinkelverstellung bei delta N negativ},2
+$665A,$6BE8
+/DAMSPW:,66,1,-20.25,  0.
+/DAMSPX:,23,1,  0., 1500.,5
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+578,/DAMSPZ:,WPDN,{Zuendwinkelverstellung bei delta N positiv},2
+$6658,$6BDE
+/DAMSPW:,66,1,  0., 20.25
+/DAMSPX:,23,1,  0., 1500.,5
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+579,/DAMSPZ:,WPHN,{Phasenwinkel},2
+$667C,$6FBE
+/DAMSPW:,66,1,-22.5, 12.
+/DAMSPX:,22,1, 120., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+580,/DAMSPZ:,WSTM,{Startzuendwinkel},2
+$667E,$6FC8
+/DAMSPW:,66,1,-9.75, 20.25
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+581,/DAMSPZ:,WSTN,{Startzuendwinkel},2
+$664A,$6A84
+/DAMSPW:,66,1,-15., 30.
+/DAMSPX:,22,1, 120., 2000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+582,/DAMSPZ:,WTLM,{Teillastzuendwinkel},2
+$6684,$6FEE
+/DAMSPW:,66,1,-15., 15.
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+583,/DAMSPZ:,WVHN1,{Vollastzuendwinkel Hoehenbereich 1},2
+$6652,$6AEE
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+584,/DAMSPZ:,WVHN12,{Vollastzuendwinkel Hoehenbereich 1},2
+$6670,$6E58
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+585,/DAMSPZ:,WVHN2,{Vollastzuendwinkel Hoehenbereich 2},2
+$6654,$6B10
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+586,/DAMSPZ:,WVHN22,{Vollastzuendwinkel Hoehenbereich 2},2
+$6672,$6E7A
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+587,/DAMSPZ:,WVLA,{Vollastklopfschutz},2
+$6686,$6FFC
+/DAMSPW:,66,1,-15., 9.75
+/DAMSPX:,33,1,-33., 99.6,8
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+588,/DAMSPZ:,WVLN,{Vollastzuendwinkel},2
+$6650,$6ACC
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+589,/DAMSPZ:,WVLN2,{Vollastzuendwinkel},2
+$666E,$6E36
+/DAMSPW:,66,1,-9.75, 39.75
+/DAMSPX:,22,1, 480., 7000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+590,/DAMSPZ:,ZAEGR,{Zeitkonstante fuer Steigungsadaption},1
+$6380,$6380
+/DAMSPW:,2,1, 1., 40.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+591,/DAMSPZ:,ZAENS,{Zeitkonstante fuer Offsetsadaption (Nachstart)},1
+$6382,$6382
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+592,/DAMSPZ:,ZAEOF,{Zeitkonstante fuer Offsetsadaption},1
+$6381,$6381
+/DAMSPW:,2,1,  0., 20.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+593,/DAMSPZ:,ZBAK,{Zahl der Zuendungen fuer FBA = konst.},1
+$6321,$6321
+/DAMSPW:,2,1,  0., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+594,/DAMSPZ:,ZFRA1,{Zeitkonstante fuer FR - Filterung Bereich '1','3'},1
+$63AE,$63AE
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+595,/DAMSPZ:,ZFRA12,{Zeitkonstante fuer FR - Filterung Bereich '1','3'},1
+$63F3,$63F3
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+596,/DAMSPZ:,ZFRA2,{Zeitkonstante fuer FR - Filterung Bereich '2'},1
+$63AF,$63AF
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+597,/DAMSPZ:,ZFRA22,{Zeitkonstante fuer FR - Filterung Bereich '2'},1
+$63F4,$63F4
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+598,/DAMSPZ:,ZIRS1,{Zeitkonstante fuer Integratorreset  n > NSOL},1
+$6371,$6371
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+599,/DAMSPZ:,ZIRS2,{Zeitkonstante fuer Integratorreset  n < NSOL},1
+$6372,$6372
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+600,/DAMSPZ:,ZNFI,{Zeitkonstante der Drehzahlfilterung},1
+$633F,$633F
+/DAMSPW:,2,1, 1., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+601,/DAMSPZ:,ZNSM,{Zeitkonstante fuer Solldrehzahlabregelung},2
+$66A6,$7190
+/DAMSPW:,5,1, 0.100392, 5.12
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+602,/DAMSPZ:,ZQA,{Zeitkonstante fuer Bedarfsadaption},1
+$6364,$6364
+/DAMSPW:,8,1, 20.06204, 393.216
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+603,/DAMSPZ:,ZQAC,{Zeitkonstante fuer AC - Eingriff},1
+$635B,$635B
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+604,/DAMSPZ:,ZQDH,{Zeitkonstante fuer Dashpot},1
+$635F,$635F
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+605,/DAMSPZ:,ZQFSM,{Stoergroessenaufschaltung bei FS ein/aus},1
+$635C,$635C
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+606,/DAMSPZ:,ZQVNSM,{Filterzeitkonstante, LL-Grundluft im Nachstart},2
+$669C,$712F
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,33,1,-30.8, 116.9,11
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+607,/DAMSPZ:,ZQVSN,{Zeitkonstante fuer Grundluftfilter (Abregelung)},1
+$635E,$635E
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+608,/DAMSPZ:,ZQVSP,{Zeitkonstante fuer Grundluftfilter (Aufregelung)},1
+$635D,$635D
+/DAMSPW:,6,1, 0.103784, 3.84
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+609,/DAMSPZ:,ZTEAF,{Zeitkonstante Faktoradaption},1
+$63C0,$63C0
+/DAMSPW:,9,1, 9.929697, 327.68
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+610,/DAMSPZ:,ZTEAF2,{Zeitkonstante Faktoradaption},1
+$6405,$6405
+/DAMSPW:,9,1, 9.929697, 327.68
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+611,/DAMSPZ:,ZTEF2,{Faktorabsteuerzeit Adaptionsbereich verlassen},1
+$63BC,$63BC
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+612,/DAMSPZ:,ZTEF22,{Faktorabsteuerzeit Adaptionsbereich verlassen},1
+$6401,$6401
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+613,/DAMSPZ:,ZTEF3,{Faktorabsteuerzeit Schubabschneiden},1
+$63BD,$63BD
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+614,/DAMSPZ:,ZTEF32,{Faktorabsteuerzeit Schubabschneiden},1
+$6402,$6402
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+615,/DAMSPZ:,ZTEF4,{Faktorabsteuerzeit Grundadaption},1
+$63BE,$63BE
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+616,/DAMSPZ:,ZTEF42,{Faktorabsteuerzeit Grundadaption},1
+$6403,$6403
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+617,/DAMSPZ:,ZTEF5,{Faktorabsteuerzeit Regelung aus innerhalb Adaptionsbereich},1
+$63BF,$63BF
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+618,/DAMSPZ:,ZTEF52,{Faktorabsteuerzeit Regelung aus innerhalb Adaptionsbereich},1
+$6404,$6404
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+619,/DAMSPZ:,ZTETA,{Absteuerzeit fuer TV bei Grenzwertregelung},1
+$63BB,$63BB
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+620,/DAMSPZ:,ZTETA2,{Absteuerzeit fuer TV bei Grenzwertregelung},1
+$6400,$6400
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+621,/DAMSPZ:,ZTETV,{Auf/Absteuerzeit fuer Tastverhaeltnis},1
+$63BA,$63BA
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+622,/DAMSPZ:,ZTETV2,{Auf/Absteuerzeit fuer Tastverhaeltnis},1
+$63FF,$63FF
+/DAMSPW:,49,1, 2.56, 599.04
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+623,/DAMSPZ:,ZTLFN,{Zeitkonstante TL-Filter},2
+$6618,$693E
+/DAMSPW:,2,1, 30., 255.
+/DAMSPX:,22,1, 480., 5000.,4
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,1;
+624,/DAMSPZ:,ZTRA,{Zeitkonstante fuer additive Korrektur},1
+$63AD,$63AD
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+625,/DAMSPZ:,ZTRA2,{Zeitkonstante fuer additive Korrektur},1
+$63F2,$63F2
+/DAMSPW:,2,1, 1., 254.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+626,/DAMSPZ:,ZWDK,{Zeitkonstante fuer Leerlaufwinkeladaption},1
+$6438,$6438
+/DAMSPW:,7,1, 0.2, 25.6
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+627,/DAMSPZ:,ZYLPH,{Zylindernummer bei Phase aktiv},1
+$62FA,$62FA
+/DAMSPW:,2,1, 1., 4.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+628,/DAMSPZ:,ZZBA,{Zuendungszahl zw. BA-Abregelung (Schrittweite)},1
+$6323,$6323
+/DAMSPW:,2,1,  0., 255.
+/DAMSPX:,0,0,  0.,  0.,0
+/DAMSPY:,0,0,  0.,  0.,0
+/DAMFKX:,0,0,0
+/DAMFKY:,0,0,0
+/DAMABL:,0;
+1,/DAMREG:,BMLA,{BM-Lage},6,0,{grad KW},3,6, 6., 197.25
+/DAMREP:, 1.,  0.,  0., 0.75,-8.,  0.;
+2,/DAMREG:,DEZ,{1 : 1 Umrechnung (dez/hex)},6,0,{dez.},3,3,  0., 255.
+/DAMREP:, 1.,  0.,  0., 1.,  0.,  0.;
+3,/DAMREG:,DTEMPNL,{Temperaturdifferenz},6,0,{grad C},2,6,  0., 30.
+/DAMREP:, 2.,  0.,  0., 1.,  0.,  0.;
+4,/DAMREG:,DUPBA,{Delta Luftmasse},6,0,{-},1,6,  0., 4.08
+/DAMREP:, 1.,  0.,  0.,0.016,  0.,  0.;
+5,/DAMREG:,EX16L,{PT1-Funktion 16 Bit, LLR-Zeitraster},6,0,{s},1,6,0.020078, 5.12
+/DAMREP:,  0., 5.12, 1.,  0.,  0.,  0.;
+6,/DAMREG:,EX16M,{PT1-Funktion 16 Bit, Programmlaufzeitraster},6,0,{s},1,6,0.030118, 7.68
+/DAMREP:,  0., 7.68, 1.,  0.,  0.,  0.;
+7,/DAMREG:,EX16T1,{PT1-Funktion 16 Bit, Zeitraster},6,0,{s},2,6, 0.10039, 25.6
+/DAMREP:,  0., 25.6, 1.,  0.,  0.,  0.;
+8,/DAMREG:,EX24M,{PT1-Funktion 24 Bit, Programmlaufzeitraster},6,0,{s},4,6, 7.71012, 1966.08
+/DAMREP:,  0., 1966.08, 1.,  0.,  0.,  0.;
+9,/DAMREG:,EX24T,{PT1-Funktion 24 Bit, Zeitraster},6,0,{s},3,6, 2.57004, 655.36
+/DAMREP:,  0., 655.36, 1.,  0.,  0.,  0.;
+10,/DAMREG:,EX24T1,{PT1-Funktion 24 Bit, Zeitraster},6,0,{s},4,6, 5.14008, 1310.72
+/DAMREP:,  0., 1310.72, 1.,  0.,  0.,  0.;
+11,/DAMREG:,FKT128,{Korrekturfaktor 1 entspricht 128},6,0,{-},1,6,  0., 1.99219
+/DAMREP:, 128.,  0.,  0., 1.,  0.,  0.;
+12,/DAMREG:,FKT16,{Korrekturfaktor 1 entspricht 16},6,0,{-},2,6,  0., 15.9375
+/DAMREP:, 16.,  0.,  0., 1.,  0.,  0.;
+13,/DAMREG:,FKT256,{Korrekturfaktor 1 entspricht 256},6,0,{-},1,6,  0., 0.99609
+/DAMREP:, 256.,  0.,  0., 1.,  0.,  0.;
+14,/DAMREG:,FKT64,{Korrekturfaktor 1 entspricht 64},6,0,{-},1,6,  0., 3.98438
+/DAMREP:, 64.,  0.,  0., 1.,  0.,  0.;
+15,/DAMREG:,FKT8,{Korrekturfaktor 1 entspricht 8},6,0,{-},2,6,  0., 31.875
+/DAMREP:, 8.,  0.,  0., 1.,  0.,  0.;
+16,/DAMREG:,FKTI256,{Umrechnung Pulsationskorrektur HLM},6,0,{ },1,5, 0.39062E-2, 1.
+/DAMREP:,-256., 256.,  0., 1.,  0.,  0.;
+17,/DAMREG:,FKTP256,{Prozentfaktor 100% entspricht 256},6,0,{%},2,6,  0., 99.6094
+/DAMREP:, 256.,  0.,  0., 100.,  0.,  0.;
+18,/DAMREG:,GANG,{Umrechnung der Ganginformation},6,0,{Gang},1,4,  0., 5.
+/DAMREP:, 16.,  0.,  0., 1.,  0.,  0.;
+19,/DAMREG:,IVHI,{High-Byte Leerlauf-Regler XIVHI},6,0,{m^3/h},2,6,-51.2, 50.8
+/DAMREP:, 2.5, 128.,  0., 1.,  0.,  0.;
+20,/DAMREG:,KFBA,{HLM-Frequenz},6,0,{Hz},5,6,  0., 25500.
+/DAMREP:, 1.,  0.,  0., 100.,  0.,  0.;
+21,/DAMREG:,LRPM,{Minimaldrehzahl},6,0,{1/min},2,6, 14.4178, 28.6102
+/DAMREP:,  0., 3662.11, 1.,  0.,  0.,  0.;
+22,/DAMREG:,N,{Drehzahl},6,0,{1/min},5,5,  0., 10200.
+/DAMREP:, 1.,  0.,  0., 40.,  0.,  0.;
+23,/DAMREG:,N10,{Drehzahl in 10 Umdr. Quantisiert},6,0,{1/min},4,5,  0., 2550.
+/DAMREP:, 1.,  0.,  0., 10.,  0.,  0.;
+24,/DAMREG:,NGRAD,{Drehzahlgradient},6,0,{1/min/sec},5,5,  0., 17000.
+/DAMREP:, 0.3,  0.,  0., 20.,  0.,  0.;
+25,/DAMREG:,NMAB,{Maximaldrehzahl},6,0,{1/min},5,5, 7352.94, 14648.4
+/DAMREP:,  0., 1.8750E6, 1.,  0.,  0.,  0.;
+26,/DAMREG:,Q16,{Steller-Luftmenge},6,0,{m^3/h},3,6,  0., 408.
+/DAMREP:, 0.625,  0.,  0., 1.,  0.,  0.;
+27,/DAMREG:,QSTELL,{Steller-Luftmenge},6,0,{m^3/h},2,6,  0., 51.
+/DAMREP:, 5.,  0.,  0., 1.,  0.,  0.;
+28,/DAMREG:,TAU,{Tastverhaeltnis},6,0,{%},2,6,  0., 99.6094
+/DAMREP:, 2.56,  0.,  0., 1.,  0.,  0.;
+29,/DAMREG:,TB,{Werte fuer Spannungskorrektur},6,0,{ms},1,6,0.1, 2.54
+/DAMREP:, 1.,  0.,  0., 1.00000E-2,  0.,  0.;
+30,/DAMREG:,TCO,{Werte fuer Leerlauf-CO-Einstellung},6,0,{ms},1,6,-0.6, 0.6
+/DAMREP:, 100.,  0.,  0., 1., 128.,  0.;
+31,/DAMREG:,TDIAG,{Diagnosezeiten},6,0,{s},2,6,  0., 25.5
+/DAMREP:, 100.,  0.,  0., 10.,  0.,  0.;
+32,/DAMREG:,TDIAG1,{Diagnosezeiten},6,0,{s},3,6,  0., 255.
+/DAMREP:, 100.,  0.,  0., 100.,  0.,  0.;
+33,/DAMREG:,TEMP,{Temperatur},2,1,{grad C},3,6,-33., 125.
+/DAMREP:,  0.,  0.,  0.,  0.,  0.,  0.;
+34,/DAMREG:,TEMPNL,{Temperatur nicht linearisiert},2,2,{grad C},3,6,-65.3, 400.
+/DAMREP:,  0.,  0.,  0.,  0.,  0.,  0.;
+35,/DAMREG:,TFREQ,{Frequenzprogramm-Zeitraster},6,0,{s},1,6,  0., 5.1
+/DAMREP:, 1.,  0.,  0.,0.02,  0.,  0.;
+36,/DAMREG:,THA,{Heissaufregelzeit},6,0,{s},3,6,  0., 127.5
+/DAMREP:, 1.,  0.,  0., 0.5,  0.,  0.;
+37,/DAMREG:,TILAG,{Ti-Abstand},6,0,{grad KW},3,6, 6., 150.
+/DAMREP:, 1.,  0.,  0., 6., 32.,  0.;
+38,/DAMREG:,TIMHB,{Inkrement Timer-High-Byte},6,0,{ms},2,6,  0., 65.28
+/DAMREP:, 1.,  0.,  0., 0.256,  0.,  0.;
+39,/DAMREG:,TKAT,{KAT-Vergleichstemperatur},6,0,{Grad},4,6, 200., 1196.09
+/DAMREP:, 0.256,  0.,  0., 1.,-51.2,  0.;
+40,/DAMREG:,TL,{Last},6,0,{ms},2,6,  0., 12.75
+/DAMREP:, 1.,  0.,  0.,0.05,  0.,  0.;
+41,/DAMREG:,TLLR,{Zeitraster LLR},6,0,{s},1,6,  0., 5.1
+/DAMREP:, 50.,  0.,  0., 1.,  0.,  0.;
+42,/DAMREG:,TLR,{Ueberwachungszeiten  Lambdaregelung},6,0,{s},2,6,  0., 76.5
+/DAMREP:, 1.,  0.,  0., 0.3,  0.,  0.;
+43,/DAMREG:,TMAIN,{Hauptprogrammlaufzeit},6,0,{s},1,6,  0., 7.65
+/DAMREP:, 33.3333,  0.,  0., 1.,  0.,  0.;
+44,/DAMREG:,TMAIN1,{Main1-Zeitraster},6,0,{s},1,6,  0., 2.55
+/DAMREP:, 1.,  0.,  0., 1.00000E-2,  0.,  0.;
+45,/DAMREG:,TMHYS,{Temperaturhysterese},6,0,{grad C},2,6,  0., 40.146
+/DAMREP:, 1.,  0.,  0., 0.6691,  0.,  0.;
+46,/DAMREG:,TMKO,{Temperatur nicht linearisiert},2,3,{grad C},3,6,-33., 135.
+/DAMREP:,  0.,  0.,  0.,  0.,  0.,  0.;
+47,/DAMREG:,TMSRC,{Main1-Zeitraster fuer MSR},6,0,{s},3,6,  0., 652.8
+/DAMREP:, 1.,  0.,  0., 2.56,  0.,  0.;
+48,/DAMREG:,TNMAXD1,{Ueberwachungszeit fuer NMAXD mit Vorteiler},6,0,{s},2,6,  0., 81.6
+/DAMREP:, 1.,  0.,  0., 0.32,  0.,  0.;
+49,/DAMREG:,TSTD,{Standard-AbregeLzeit},6,0,{s},3,6, 2.56, 655.36
+/DAMREP:, 1.,  0.,  0., 2.56,-1.,  0.;
+50,/DAMREG:,TTACH,{Tachodiagnosezeiten},6,0,{s},3,6,  0., 114.761
+/DAMREP:, 100.,  0.,  0., 45.0045,  0.,  0.;
+51,/DAMREG:,TWH,{Wiederholzeit},6,0,{s},3,6,  0., 127.5
+/DAMREP:, 1.,  0.,  0., 0.5,  0.,  0.;
+52,/DAMREG:,T_32E_6,{Zeitumrechnung 1 Ink. entspricht 0.032 ms},6,0,{ms},1,6,  0., 8.16
+/DAMREP:, 1.,  0.,  0.,0.032,  0.,  0.;
+53,/DAMREG:,UB,{Batteriespannung},6,0,{V},2,6,  0., 16.957
+/DAMREP:, 1.,  0.,  0.,0.068101,  0.,  0.;
+54,/DAMREG:,UMFDML,{Delta Luftmasse},6,0,{-},1,6,  0., 4.08
+/DAMREP:, 1.,  0.,  0.,0.016,  0.,  0.;
+55,/DAMREG:,UPO,{Ausgangspannung CO-Poti},6,0,{V},1,6,  0., 4.98047
+/DAMREP:, 51.2,  0.,  0., 1.,  0.,  0.;
+56,/DAMREG:,UPUV,{Up/Uv - Werte},6,0,{-},1,6,  0., 0.99609
+/DAMREP:, 1.,  0.,  0., 0.39062E-2,  0.,  0.;
+57,/DAMREG:,UQTLD,{Umrechnung von Solluftmenge in Last},6,0,{},1,6,  0., 3.75353
+/DAMREP:, 78.6432,  0.,  0., 1.15761,  0.,  0.;
+58,/DAMREG:,USOND,{Spannungsschwelle Sondenueberwachung},6,0,{V},1,6,  0., 1.24512
+/DAMREP:, 256.,  0.,  0., 1.25,  0.,  0.;
+59,/DAMREG:,VFZG,{Fahrzeuggeschwindigkeit},6,0,{km/h},3,6,  0., 350.66
+/DAMREP:, 0.7272,  0.,  0., 1.,  0.,  0.;
+60,/DAMREG:,WDK,{Drosselklappenwinkel},6,0,{grad DK},2,6,  0., 95.8333
+/DAMREP:, 230.4,  0.,  0., 96.,  0.,  0.;
+61,/DAMREG:,WDK_OF,{Drosselklappenwinkel mit Offset},6,0,{grad DK},2,6,0.083333, 95.9167
+/DAMREP:, 230.4,  0.,  0., 96., 12.8,  0.;
+62,/DAMREG:,WSEFI,{Winkelwerte fuer SEFI},6,0,{grad KW},3,6,  0., 714.375
+/DAMREP:, 256.,  0.,  0., 720.,  0.,  0.;
+63,/DAMREG:,XQADP,{Grundluftkorrektur},6,0,{m^3/h},2,6,-25.6, 25.4
+/DAMREP:, 5.,  0.,  0., 1., 128.,  0.;
+64,/DAMREG:,ZKBA,{Zeitkonstante Abregelung der BA},6,0,{s},2,6,  0., 65.28
+/DAMREP:, 1.,  0.,  0., 0.256,  0.,  0.;
+65,/DAMREG:,ZKSA,{Zeitkonstante Abregelung Schubhysterese DNSA},6,0,{s},2,6,  0., 51.
+/DAMREP:, 40.,  0.,  0., 8.,  0.,  0.;
+66,/DAMREG:,ZWOF,{Zuendwinkel mit Offset},6,0,{grad KW},2,6,-22.5, 75.
+/DAMREP:, 1.,  0.,  0., 0.75, 30.,  0.;
+67,/DAMREG:,ZWON,{Zuendwinkel ohne Offset},6,0,{grad KW},3,6,  0., 191.25
+/DAMREP:, 1.,  0.,  0., 0.75,  0.,  0.;
+68,/DAMREG:,ZWONN,{Zuendwinkel ohne Offset negativ},6,0,{grad KW},2,6,-45.,  0.
+/DAMREP:,-1.,  0.,  0., 0.75,  0.,  0.;
+69,/DAMREG:,ZWOUT,{Zuendwinkel  Ausgabe},6,0,{grad KW},3,6,-24.75, 108.
+/DAMREP:,-1., 108.,  0., 0.75,  0.,  0.;
+1,/DAMTAB:,TEMP,2,188
+/WP:,0,-33.,4,-30.8,7,-28.9,11,-27.,13,-25.4,15,-23.8,18,-22.3,20,-20.9,22,-19.6,24,-18.3
+26,-17.1,27,-16.,29,-14.9,30,-13.8,32,-12.8,33,-11.8,35,-10.8,37,-9.9,39,-8.1,41,-7.2,42
+-6.4,44,-5.6,45,-4.8,46,-4.,47,-3.2,48,-2.5,49,-1.8,50,-1.,51,-0.3,52, 0.4,53, 1.,54, 1.7
+55, 2.4,56, 3.,57, 3.7,58, 4.3,59, 5.5,60, 6.1,61, 6.7,62, 7.3,63, 7.9,64, 8.5,65, 9.,66
+ 9.6,67, 10.2,68, 10.7,69, 11.3,70, 11.8,71, 12.3,72, 13.4,73, 13.9,74, 14.4,75, 15.5,76
+ 16.,77, 16.5,78, 17.5,79, 18.,80, 18.5,81, 19.4,82, 19.9,83, 20.4,84, 21.3,85, 21.8,86
+ 22.3,87, 23.2,88, 23.7,89, 24.6,90, 25.1,91, 25.5,92, 26.4,93, 26.9,94, 27.4,95, 28.3,96
+ 28.7,97, 29.2,98, 30.,99, 30.5,100, 30.9,101, 31.8,102, 32.3,103, 33.2,104, 33.6,105
+ 34.5,106, 34.9,107, 35.4,108, 36.2,109, 36.7,110, 37.6,111, 38.,112, 38.9,113, 39.3,114
+ 39.8,115, 40.7,116, 41.1,117, 42.,118, 42.5,119, 43.4,120, 43.8,121, 44.7,122, 45.2,123
+ 45.6,124, 46.5,125, 47.,126, 47.9,127, 48.4,128, 49.3,129, 49.8,130, 50.2,131, 51.2,132
+ 51.6,133, 52.6,134, 53.1,135, 53.6,136, 54.5,137, 55.,138, 55.5,139, 56.5,140, 57.,141
+ 57.5,142, 58.5,143, 59.1,144, 59.6,145, 60.6,146, 61.2,147, 61.7,148, 62.8,149, 63.3,150
+ 63.9,151, 65.,152, 65.5,153, 66.1,154, 67.2,155, 67.8,156, 68.4,157, 69.6,158, 70.2,159
+ 70.8,161, 71.4,162, 72.1,163, 72.7,164, 73.3,165, 74.,166, 74.6,168, 75.3,169, 76.,170
+ 76.7,171, 77.3,172, 78.,174, 78.7,175, 79.5,176, 80.2,177, 80.9,178, 81.7,180, 82.4,181
+ 83.2,182, 84.,183, 84.8,184, 85.6,185, 86.4,187, 87.2,188, 88.1,189, 88.9,191, 89.8,192
+ 90.7,194, 91.6,195, 92.5,197, 93.5,199, 94.5,200, 95.5,202, 96.5,204, 97.5,205, 98.6,207
+ 99.6,208, 100.8,210, 101.9,212, 103.1,213, 104.3,215, 105.5,216, 106.8,218, 108.1,221
+ 109.5,223, 110.9,226, 112.3,229, 113.8,231, 115.3,234, 116.9,235, 124.,244, 125.;
+2,/DAMTAB:,TEMPNL,2,251
+/WP:,0, 400.,6, 193.7,7, 185.3,8, 178.1,9, 172.,10, 166.5,11, 161.7,12, 157.3,13, 153.3,14
+ 149.7,15, 146.3,16, 143.2,17, 140.3,18, 137.5,19, 135.,20, 132.6,21, 130.3,22, 128.1,23
+ 126.,24, 124.,25, 122.2,26, 120.3,27, 118.6,28, 116.9,29, 115.3,30, 113.8,31, 112.3,32
+ 110.9,33, 109.5,34, 108.1,35, 106.8,36, 105.5,37, 104.3,38, 103.1,39, 101.9,40, 100.8,41
+ 99.6,42, 98.6,43, 97.5,44, 96.5,45, 95.5,46, 94.5,47, 93.5,48, 92.5,49, 91.6,50, 90.7,51
+ 89.8,52, 88.9,53, 88.1,54, 87.2,55, 86.4,56, 85.6,57, 84.8,58, 84.,59, 83.2,60, 82.4,61
+ 81.7,62, 80.9,63, 80.2,64, 79.5,65, 78.7,66, 78.,67, 77.3,68, 76.7,69, 76.,70, 75.3,71
+ 74.6,72, 74.,73, 73.3,74, 72.7,75, 72.1,76, 71.4,77, 70.8,78, 70.2,79, 69.6,80, 69.,81
+ 68.4,82, 67.8,83, 67.2,84, 66.7,85, 66.1,86, 65.5,87, 65.,88, 64.4,89, 63.9,90, 63.3,91
+ 62.8,92, 62.2,93, 61.7,94, 61.2,95, 60.6,96, 60.1,97, 59.6,98, 59.1,99, 58.5,100, 58.,101
+ 57.5,102, 57.,103, 56.5,104, 56.,105, 55.5,106, 55.,107, 54.5,108, 54.1,109, 53.6,110
+ 53.1,111, 52.6,112, 52.1,113, 51.6,114, 51.2,115, 50.7,116, 50.2,117, 49.8,118, 49.3,119
+ 48.8,120, 48.4,121, 47.9,122, 47.4,123, 47.,124, 46.5,125, 46.1,126, 45.6,127, 45.2,128
+ 44.7,129, 44.3,130, 43.8,131, 43.4,132, 42.9,133, 42.5,134, 42.,135, 41.6,136, 41.1,137
+ 40.7,138, 40.2,139, 39.8,140, 39.3,141, 38.9,142, 38.5,143, 38.,144, 37.6,145, 37.1,146
+ 36.7,147, 36.2,148, 35.8,149, 35.4,150, 34.9,151, 34.5,152, 34.,153, 33.6,154, 33.2,155
+ 32.7,156, 32.3,157, 31.8,158, 31.4,159, 30.9,160, 30.5,161, 30.,162, 29.6,163, 29.2,164
+ 28.7,165, 28.3,166, 27.8,167, 27.4,168, 26.9,169, 26.4,170, 26.,171, 25.5,172, 25.1,173
+ 24.6,174, 24.2,175, 23.7,176, 23.2,177, 22.8,178, 22.3,179, 21.8,180, 21.3,181, 20.9,182
+ 20.4,183, 19.9,184, 19.4,185, 18.9,186, 18.5,187, 18.,188, 17.5,189, 17.,190, 16.5,191
+ 16.,192, 15.5,193, 15.,194, 14.4,195, 13.9,196, 13.4,197, 12.9,198, 12.3,199, 11.8,200
+ 11.3,201, 10.7,202, 10.2,203, 9.6,204, 9.,205, 8.5,206, 7.9,207, 7.3,208, 6.7,209, 6.1
+210, 5.5,211, 4.9,212, 4.3,213, 3.7,214, 3.,215, 2.4,216, 1.7,217, 1.,218, 0.4,219,-0.3
+220,-1.,221,-1.8,222,-2.5,223,-3.2,224,-4.,225,-4.8,226,-5.6,227,-6.4,228,-7.2,229,-8.1
+230,-9.,231,-9.9,232,-10.8,233,-11.8,234,-12.8,235,-13.8,236,-14.9,237,-16.,238,-17.1,239
+-18.3,240,-19.6,241,-20.9,242,-22.3,243,-23.8,244,-25.4,245,-27.,246,-28.9,247,-30.8,248
+-33.,249,-35.4,250,-38.1,251,-41.2,252,-44.9,253,-49.4,254,-55.6,255,-65.3;
+3,/DAMTAB:,TMKO,2,230
+/WP:,7,-33.,8,-30.8,9,-28.9,10,-27.,11,-25.4,12,-23.8,13,-22.3,14,-20.9,15,-19.6,16,-18.3
+17,-17.1,18,-16.,19,-14.9,20,-13.8,21,-12.8,22,-11.8,23,-10.8,24,-9.9,25,-9.,26,-8.1,27
+-7.2,28,-6.4,29,-5.6,30,-4.8,31,-4.,32,-3.2,33,-2.5,34,-1.8,35,-1.,36,-0.3,37, 0.4,38, 1.
+39, 1.7,40, 2.4,41, 3.,42, 3.7,43, 4.3,44, 4.9,45, 5.5,46, 6.1,47, 6.7,48, 7.3,49, 7.9,50
+ 8.5,51, 9.,52, 9.6,53, 10.2,54, 10.7,55, 11.3,56, 11.8,57, 12.3,58, 12.9,59, 13.4,60
+ 13.9,61, 14.4,62, 15.,63, 15.5,64, 16.,65, 16.5,66, 17.,67, 17.5,68, 18.,69, 18.5,70
+ 18.9,71, 19.4,72, 19.9,73, 20.4,74, 20.9,75, 21.3,76, 21.8,77, 22.3,78, 22.8,79, 23.2,80
+ 23.7,81, 24.2,82, 24.6,83, 25.1,84, 25.5,85, 26.,86, 26.4,87, 26.9,88, 27.4,89, 27.8,90
+ 28.3,91, 28.7,92, 29.2,93, 29.6,94, 30.,95, 30.5,96, 30.9,97, 31.4,98, 31.8,99, 32.3,100
+ 32.7,101, 33.2,102, 33.6,103, 34.,104, 34.5,105, 34.9,106, 35.4,107, 35.8,108, 36.2,109
+ 36.7,110, 37.1,111, 37.6,112, 38.,113, 38.5,114, 38.9,115, 39.3,116, 39.8,117, 40.2,118
+ 40.7,119, 41.1,120, 41.6,121, 42.,122, 42.5,123, 42.9,124, 43.4,125, 43.8,126, 44.3,127
+ 44.7,128, 45.2,129, 45.6,130, 46.1,131, 46.5,132, 47.,133, 47.4,134, 47.9,135, 48.4,136
+ 48.8,137, 49.3,138, 49.8,139, 50.2,140, 50.7,141, 51.2,142, 51.6,143, 52.1,144, 52.6,145
+ 53.1,146, 53.6,147, 54.1,148, 54.5,149, 55.,150, 55.5,151, 56.,152, 56.5,153, 57.,154
+ 57.5,155, 58.,156, 58.5,157, 59.1,158, 59.6,159, 60.1,160, 60.6,161, 61.2,162, 61.7,163
+ 62.2,164, 62.8,165, 63.3,166, 63.9,167, 64.4,168, 65.,169, 65.5,170, 66.1,171, 66.7,172
+ 67.2,173, 67.8,174, 68.4,175, 69.,176, 69.6,177, 70.2,178, 70.8,179, 71.4,180, 72.1,181
+ 72.7,182, 73.3,183, 74.,184, 74.6,185, 75.3,186, 76.,187, 76.7,188, 77.3,189, 78.,190
+ 78.7,191, 79.5,192, 80.2,193, 80.9,194, 81.7,195, 82.4,196, 83.2,197, 84.,198, 84.8,199
+ 85.6,200, 86.4,201, 87.2,202, 88.1,203, 88.9,204, 89.8,205, 90.7,206, 91.6,207, 92.5,208
+ 93.5,209, 94.5,210, 95.5,211, 96.5,212, 97.5,213, 98.6,214, 99.6,215, 100.8,216, 101.9
+217, 103.1,218, 104.3,219, 105.5,220, 106.8,221, 108.1,222, 109.5,223, 110.9,224, 112.3
+225, 113.8,226, 115.3,227, 116.9,228, 118.6,229, 120.3,230, 122.2,231, 124.,232, 126.,233
+ 128.1,234, 130.3,235, 132.6,236, 135.;
+1,/DAMSRC:,BCBLK,{Blinkcodeblock},$0000,1,2,1,2;
+2,/DAMSRC:,CO_POT,{Leerlauf-CO-Poti},$003A,1,55,1,2;
+3,/DAMSRC:,DUPBA,{Delta Luftmasse fuer BA-Wichtung},$0000,1,4,1,2;
+4,/DAMSRC:,N,{Drehzahl},$003B,1,22,1,2;
+5,/DAMSRC:,NDEL,{LLR Regelabweichung (NLLM-N)},$0003,1,23,1,2;
+6,/DAMSRC:,NGRAD,{Drehzahlgradient},$0086,1,24,1,2;
+7,/DAMSRC:,PHOK,{Hoehenkorrektur},$008A,1,58,1,2;
+8,/DAMSRC:,TANS,{Lufttemperatur},$0037,1,33,1,2;
+9,/DAMSRC:,THA,{Heissaufregelzeit},$0084,1,36,1,2;
+10,/DAMSRC:,TL,{Last},$0040,1,40,1,2;
+11,/DAMSRC:,TMOT,{Motortemperatur},$0038,1,33,1,2;
+12,/DAMSRC:,U,{Umdrehungen (Anz. der Zuendungen)},$005F,1,2,1,2;
+13,/DAMSRC:,UB,{Batteriespannung},$0036,1,53,1,2;
+14,/DAMSRC:,WDKBL,{DK-Winkel},$0030,1,60,1,2;
+15,/DAMSRC:,_BACTR,{BA Counter (wirksamer BA-Faktor)},$0068,1,14,1,2;
+16,/DAMSRC:,_DML,{Delta UP/UV fuer BA-Wichtung},$004B,1,4,1,2;
+17,/DAMSRC:,_FBA,{Bereitstellung Faktor BA ohne FBAQ Einrechnung},$0062,1,11,1,2;
+18,/DAMSRC:,_FLAG3,{Flag3: FLGSA,WE_REQ,WE_TI,SA_REQ},$0027,1,2,1,2;
+19,/DAMSRC:,_FLAG4,{Flag4: ST},$0028,1,2,1,2;
+20,/DAMSRC:,_FLAG5,{Flag5: F_LR},$0029,1,2,1,2;
+21,/DAMSRC:,_FLAG9,{Flag9: F_LLS,NWS,SU,SLP,AGK},$002D,1,2,1,2;
+22,/DAMSRC:,_IVZ,{Intervallzaehler},$004E,1,2,1,2;
+23,/DAMSRC:,_N10,{Drehzahlmesswert 10 U/min},$003C,1,23,1,2;
+24,/DAMSRC:,_NFI,{Drehzahlfilter HOB},$0088,1,22,1,4;
+25,/DAMSRC:,_NSACTR,{Nachstartcounter},$0080,1,13,1,4;
+26,/DAMSRC:,_Q02,{Istluftmenge},$009B,1,27,1,4;
+27,/DAMSRC:,_Q16,{Istluftmenge},$009C,1,26,1,4;
+28,/DAMSRC:,_QAC,{AC-Luftmenge},$0093,1,27,1,4;
+29,/DAMSRC:,_QDSHPT,{Dashpot-Luftmenge},$0095,1,27,1,4;
+30,/DAMSRC:,_QFS,{FS-Luftmenge},$0091,1,27,1,4;
+31,/DAMSRC:,_QVS,{Vorst.-Luftmenge},$0097,1,27,1,4;
+32,/DAMSRC:,_QVSB,{Bereitst.-Luftmenge},$0099,1,27,1,4;
+33,/DAMSRC:,_TE_H,{TE high},$0060,2,2,1,2;
+34,/DAMSRC:,_TLS_H,{Roh TL high},$0043,2,2,1,2;
+35,/DAMSRC:,_VMESS,{Fahrzeuggeschwindigkeit},$008C,1,59,1,4;
+36,/DAMSRC:,_XALRST,{Adaptionsstatus},$0029,1,2,1,3;
+37,/DAMSRC:,_XCKPF0,{Powerfailfrei-Zaehler},$015B,1,2,1,3;
+38,/DAMSRC:,_XDTV,{TV-Korrektur Bereich '3'},$0009,1,2,1,3;
+39,/DAMSRC:,_XFR,{Lambda-Integrator HOB},$000F,1,11,1,3;
+40,/DAMSRC:,_XFRA,{Mult. Korrekturfaktor Bereich '2'},$0001,1,11,1,3;
+41,/DAMSRC:,_XFTEA,{TE-Faktor HOB},$0066,1,11,1,3;
+42,/DAMSRC:,_XF_LFR,{LLR-Flagregister},$0043,1,2,1,3;
+43,/DAMSRC:,_XIGRDH,{Steigungsintegrator},$0058,1,2,1,3;
+44,/DAMSRC:,_XIOFFH,{Offsetintegrator},$0056,1,2,1,3;
+45,/DAMSRC:,_XIVHI,{Regler-Integrator High},$0046,1,19,1,3;
+46,/DAMSRC:,_XNSA,{SA-Drehzahl},$01A1,1,22,1,3;
+47,/DAMSRC:,_XNSOL,{Solldrehzahl  (dyn)},$0044,1,23,1,3;
+48,/DAMSRC:,_XNWE,{WE-Drehzahl},$01A0,1,22,1,3;
+49,/DAMSRC:,_XQADP,{Grundluftkorrektur},$004E,1,63,1,3;
+50,/DAMSRC:,_XQSOL,{LL-Luftmassensollwert},$0048,1,27,1,3;
+51,/DAMSRC:,_XSTAT,{Status-Byte/Kennzeichnet Ende Verstellwerte},$011E,1,2,1,3;
+52,/DAMSRC:,_XTLSA,{TL-Schwelle SA},$01A2,1,40,1,3;
+53,/DAMSRC:,_XTLW,{TL-Ersatzwert},$014A,1,40,1,3;
+54,/DAMSRC:,_XTRA,{Add. Korrekturfaktor Bereich '1'},$0007,1,2,1,3;
+55,/DAMSRC:,_XWDK,{DK-Winkel},$0141,1,60,1,3;
+56,/DAMSRC:,_XWDKBL,{auf LL-Winkel bezogener DK-Winkel},$0142,1,60,1,3;
+57,/DAMSRC:,_XWDKLM,{adaptierter LL-Winkel},$0145,1,60,1,3;
+58,/DAMSRC:,_ZWBEG,{Zuendwinkel-Ausgabe},$0056,1,69,1,2;
+59,/DAMSRC:,_ZWNEU,{Zuendwinkel-Ausgabe},$005B,1,69,1,2;
+60,/DAMSRC:,_ZWOUT,{Zuendwinkel-Ausgabe},$0055,1,69,1,2;
+61,/DAMSRC:,_Z_ZYL,{Zylinderzaehler},$0012,1,2,1,2;
+

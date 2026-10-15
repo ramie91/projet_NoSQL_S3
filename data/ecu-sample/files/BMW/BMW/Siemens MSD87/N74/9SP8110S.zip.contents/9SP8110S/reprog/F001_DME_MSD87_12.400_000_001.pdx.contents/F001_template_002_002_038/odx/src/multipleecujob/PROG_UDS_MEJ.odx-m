@@ -1,0 +1,1041 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODX MODEL-VERSION="2.0.1" xsi:noNamespaceSchemaLocation="odx.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<MULTIPLE-ECU-JOB-SPEC ID="id-831a247b-3469-4149-b62a-7da9b8c17cb2" OID="id-831a247b-3469-4149-b62a-7da9b8c17cb2">
+		<SHORT-NAME>PROG_UDS_MEJ</SHORT-NAME>
+		<LONG-NAME>Multiple-ECU-Jobs for programming</LONG-NAME>
+		<ADMIN-DATA>
+			<LANGUAGE>eng</LANGUAGE>
+			<DOC-REVISIONS>
+				<DOC-REVISION>
+					<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+					<REVISION-LABEL>001.000.000</REVISION-LABEL>
+					<STATE>Release</STATE>
+					<DATE>2006-09-14T13:00:00</DATE>
+					<MODIFICATIONS>
+						<MODIFICATION>
+              <CHANGE>Added</CHANGE>
+              <REASON>Initial Release</REASON>
+						</MODIFICATION>
+					</MODIFICATIONS>
+				</DOC-REVISION>
+				<DOC-REVISION>
+					<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+					<REVISION-LABEL>001.000.001</REVISION-LABEL>
+					<STATE>Release</STATE>
+					<DATE>2006-09-29T11:00:00</DATE>
+					<MODIFICATIONS>
+						<MODIFICATION>
+							<CHANGE>Changed</CHANGE>
+							<REASON>The names of the jobs are adapted to the names of the Java classes</REASON>
+						</MODIFICATION>
+					</MODIFICATIONS>
+				</DOC-REVISION>
+				<DOC-REVISION>
+					<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+					<REVISION-LABEL>001.000.001</REVISION-LABEL>
+					<STATE>Release</STATE>
+					<DATE>2007-08-03T17:00:00</DATE>
+					<MODIFICATIONS>
+						<MODIFICATION>
+							<CHANGE>Changed</CHANGE>
+							<REASON>All jobs assigned to the functional class "Programming"</REASON>
+						</MODIFICATION>
+					</MODIFICATIONS>
+				</DOC-REVISION>
+			</DOC-REVISIONS>
+		</ADMIN-DATA>
+		<COMPANY-DATAS>
+			<COMPANY-DATA ID="id-d22c812d-1f4a-4ff7-a2f6-6f7a8a506a6a" OID="id-d22c812d-1f4a-4ff7-a2f6-6f7a8a506a6a">
+				<SHORT-NAME>PROG_T_SYSTEMS</SHORT-NAME>
+				<LONG-NAME>T-Systems GEI GmbH</LONG-NAME>
+				<TEAM-MEMBERS>
+					<TEAM-MEMBER ID="id-6c8a7fdd-a0f8-4f86-8b99-442f9a9cd3c4" OID="id-6c8a7fdd-a0f8-4f86-8b99-442f9a9cd3c4">
+						<SHORT-NAME>HARLFINGER</SHORT-NAME>
+						<LONG-NAME>Harlfinger, Clemens</LONG-NAME>
+						<ROLES>
+							<ROLE>Development</ROLE>
+						</ROLES>
+						<DEPARTMENT>VE-33</DEPARTMENT>
+						<PHONE>+49 (89) 1011-4556</PHONE>
+						<EMAIL>Clemens.Harlfinger@t-systems.com</EMAIL>
+					</TEAM-MEMBER>
+					<TEAM-MEMBER ID="id-36f13ef7-fd39-434a-a699-b254889539e8" OID="id-36f13ef7-fd39-434a-a699-b254889539e8">
+						<SHORT-NAME>HEFFNER</SHORT-NAME>
+						<LONG-NAME>Heffner, Alexander</LONG-NAME>
+						<ROLES>
+							<ROLE>Development</ROLE>
+						</ROLES>
+						<DEPARTMENT>VE-33</DEPARTMENT>
+						<PHONE>+49 (89) 1011-2966</PHONE>
+						<EMAIL>Alexander.Heffner@partner.bmw.de</EMAIL>
+					</TEAM-MEMBER>							
+				</TEAM-MEMBERS>
+			</COMPANY-DATA>
+		</COMPANY-DATAS>
+		<MULTIPLE-ECU-JOBS>
+			<MULTIPLE-ECU-JOB ID="id-bab4df53-73a0-4b87-b403-f03b96832419" OID="id-bab4df53-73a0-4b87-b403-f03b96832419">
+				<SHORT-NAME>PREPARE_VEHICLE_FOR_FLASH</SHORT-NAME>
+				<LONG-NAME>PrepareVehicleForFlash</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-09-14T13:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.001</REVISION-LABEL>
+							<DATE>2006-09-14T13:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_PrepareVehicleForFlash</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEF</SHORT-NAME>
+						<LONG-NAME>IgnoreErrorsFlag</LONG-NAME>
+						<DESC><p>Indicates whether to handle negative responses. 0: false (handle), 1: true (ignore). In case of false ignore errors and continue programming even in exceptional cases</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>FLAMODE</SHORT-NAME>
+						<LONG-NAME>FlaMode</LONG-NAME>
+						<DESC><p>Indicates whether the FlaMode is activated or deactivated. 0: false (deactivated), 1: true (activated)</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-fda1e791-9ce4-4eeb-8107-9b0c41ceac55" OID="id-fda1e791-9ce4-4eeb-8107-9b0c41ceac55">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-6be2e423-88e0-4156-a30f-e0387cc4fc0b" OID="id-6be2e423-88e0-4156-a30f-e0387cc4fc0b">
+						<SHORT-NAME>CF</SHORT-NAME>
+						<LONG-NAME>ContinueFlag</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-415517b8-69d9-425d-bd43-a2a02a4e028c" OID="id-415517b8-69d9-425d-bd43-a2a02a4e028c">
+				<SHORT-NAME>PREPARE_TAL_EXECUTION</SHORT-NAME>
+				<LONG-NAME>PrepareTALExecution</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-09-14T16:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_PrepareTALExecution</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-a5b597a6-24d4-4245-b17f-8d7941da2407" OID="id-a5b597a6-24d4-4245-b17f-8d7941da2407">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-873d8c20-b897-4b62-95d3-04f039a076c1" OID="id-873d8c20-b897-4b62-95d3-04f039a076c1">
+						<SHORT-NAME>CF</SHORT-NAME>
+						<LONG-NAME>ContinueFlag</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-12880850-aa60-4518-88a0-f5a706b45ad1" OID="id-12880850-aa60-4518-88a0-f5a706b45ad1">
+				<SHORT-NAME>FINALIZE_TAL_EXECUTION</SHORT-NAME>
+				<LONG-NAME>FinalizeTALExecution</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-09-14T16:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_FinalizeTALExecution</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-4d92b7db-76e4-4252-8583-2df75373fab0" OID="id-4d92b7db-76e4-4252-8583-2df75373fab0">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-80a052bb-d102-4af9-b3ef-5fb4451f40d1" OID="id-80a052bb-d102-4af9-b3ef-5fb4451f40d1">
+				<SHORT-NAME>FINALIZE_VEHICLE_FLASH</SHORT-NAME>
+				<LONG-NAME>FinalizeVehicleFlash</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-09-14T16:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_FinalizeVehicleFlash</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEF</SHORT-NAME>
+						<LONG-NAME>IgnoreErrorsFlag</LONG-NAME>
+						<DESC><p>Indicates whether to handle negative responses. 0: false (handle), 1: true (ignore). In case of false ignore errors and continue programming even in exceptional cases</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>FLAMODE</SHORT-NAME>
+						<LONG-NAME>FlaMode</LONG-NAME>
+						<DESC><p>Indicates whether the FlaMode is activated or deactivated. 0: false (deactivated), 1: true (activated)</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>FEL</SHORT-NAME>
+						<LONG-NAME>FlashedEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-a5222f3a-4502-4542-984b-385700cce00a" OID="id-a5222f3a-4502-4542-984b-385700cce00a">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-9ce8f1a7-606d-4b9e-890a-c7145e8af7d1" OID="id-9ce8f1a7-606d-4b9e-890a-c7145e8af7d1">
+						<SHORT-NAME>CF</SHORT-NAME>
+						<LONG-NAME>ContinueFlag</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-27ac7388-c702-4bee-a99a-d1dcef52955c" OID="id-27ac7388-c702-4bee-a99a-d1dcef52955c">
+				<SHORT-NAME>GENERATE_CONFIG_FROM_VEHICLE</SHORT-NAME>
+				<LONG-NAME>GenerateConfigFromVehicle</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-09-14T16:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_GenerateConfigFromVehicle</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-6d85b083-2d55-4279-bcdf-933ea4a3d86c" OID="id-6d85b083-2d55-4279-bcdf-933ea4a3d86c">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					
+					<OUTPUT-PARAM ID="id-cd19d85a-872a-4f6e-8a88-d35163d55c42" OID="id-cd19d85a-872a-4f6e-8a88-d35163d55c42">
+						<SHORT-NAME>UDSITEMS</SHORT-NAME>
+						<LONG-NAME>UDSItems</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-7a866b4e-7388-42dc-a824-7394b2d28ac5"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-aa550f7e-cde7-439b-bebf-618ecb387503" OID="id-aa550f7e-cde7-439b-bebf-618ecb387503">
+						<SHORT-NAME>KWPITEMS</SHORT-NAME>
+						<LONG-NAME>KWPItems</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-381314fa-a9af-4422-8c5e-0207ebe31d73"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-a0bdbaa2-9fbc-4be2-bc1d-c81b81187a4a" OID="id-a0bdbaa2-9fbc-4be2-bc1d-c81b81187a4a">
+				<SHORT-NAME>CHECK_CONNECTION</SHORT-NAME>
+				<LONG-NAME>CheckConnection</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-36f13ef7-fd39-434a-a699-b254889539e8"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2006-10-30T13:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_CheckConnection</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>DIRECTLINK</SHORT-NAME>
+						<LONG-NAME>DirectLink</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>IEL</SHORT-NAME>
+						<LONG-NAME>InstalledEcuList</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-5180d3e3-5125-452e-b678-6d13a889472e" OID="id-5180d3e3-5125-452e-b678-6d13a889472e">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-13e7c2d8-4dbc-47e2-b780-804809687ef6" OID="id-13e7c2d8-4dbc-47e2-b780-804809687ef6">
+						<SHORT-NAME>CR</SHORT-NAME>
+						<LONG-NAME>ConnectionReady</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+			<MULTIPLE-ECU-JOB ID="id-4be1783d-8a42-47d2-a181-7f9a2e52eed4" OID="id-4be1783d-8a42-47d2-a181-7f9a2e52eed4">
+				<SHORT-NAME>GET_JOB_LIB_VERSION</SHORT-NAME>
+				<LONG-NAME>GetJobLibraryVersion</LONG-NAME>
+				<ADMIN-DATA>
+					<DOC-REVISIONS>
+						<DOC-REVISION>
+							<TEAM-MEMBER-REF ID-REF="id-6c8a7fdd-a0f8-4f86-8b99-442f9a9cd3c4"/>
+							<REVISION-LABEL>001.000.000</REVISION-LABEL>
+							<DATE>2007-08-02T19:00:00</DATE>
+							<MODIFICATIONS>
+								<MODIFICATION>
+									<CHANGE>added</CHANGE>
+									<REASON>ODX data for existing Java job</REASON>
+								</MODIFICATION>
+							</MODIFICATIONS>
+						</DOC-REVISION>
+					</DOC-REVISIONS>
+				</ADMIN-DATA>
+				<FUNCT-CLASS-REFS>
+					<FUNCT-CLASS-REF ID-REF="id-e86e68dd-3565-4087-9994-6627f12f74c0"/>
+				</FUNCT-CLASS-REFS>
+				<PROG-CODES>
+					<PROG-CODE>
+						<CODE-FILE>PSDZ_JOBS.jar</CODE-FILE>
+						<SYNTAX>JAR</SYNTAX>
+						<REVISION>001.002.004</REVISION>
+						<ENTRYPOINT>com.bmw.psdz.jobs.common.MCD3_GetJobLibraryVersion</ENTRYPOINT>
+					</PROG-CODE>
+				</PROG-CODES>
+				<INPUT-PARAMS>
+					<INPUT-PARAM>
+						<SHORT-NAME>BUSNAME</SHORT-NAME>
+						<LONG-NAME>BusName</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>LOG_LEVEL</SHORT-NAME>
+						<LONG-NAME>LogLevel</LONG-NAME>
+						<DESC><p>the log level</p></DESC>
+						<DOP-BASE-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+					</INPUT-PARAM>
+					<INPUT-PARAM>
+						<SHORT-NAME>CP</SHORT-NAME>
+						<LONG-NAME>CommunicationParams</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34"/>
+					</INPUT-PARAM>
+				</INPUT-PARAMS>
+				<OUTPUT-PARAMS>
+					<OUTPUT-PARAM ID="id-fcd85d9b-841b-4025-8d41-7b03115dfc06" OID="id-fcd85d9b-841b-4025-8d41-7b03115dfc06">
+						<SHORT-NAME>POS_RESP_MESSAGE</SHORT-NAME>
+						<LONG-NAME>PosRespMessage</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-d8d1a418-91b6-4e59-895a-d86227287689" OID="id-d8d1a418-91b6-4e59-895a-d86227287689">
+						<SHORT-NAME>MAJOR</SHORT-NAME>
+						<LONG-NAME>Major version</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-27c0b745-2733-4e8c-be9d-760abdcaaf26" OID="id-27c0b745-2733-4e8c-be9d-760abdcaaf26">
+						<SHORT-NAME>MINOR</SHORT-NAME>
+						<LONG-NAME>Minor version</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-c03325b6-1892-4d9e-8205-8874e8aeb50c" OID="id-c03325b6-1892-4d9e-8205-8874e8aeb50c">
+						<SHORT-NAME>PATCH</SHORT-NAME>
+						<LONG-NAME>Patch version</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+					<OUTPUT-PARAM ID="id-f185abf3-9877-4e66-bcc7-ed24bd46a0e0" OID="id-f185abf3-9877-4e66-bcc7-ed24bd46a0e0">
+						<SHORT-NAME>DATE</SHORT-NAME>
+						<LONG-NAME>Date</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</OUTPUT-PARAM>
+				</OUTPUT-PARAMS>
+				<NEG-OUTPUT-PARAMS>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_CODE</SHORT-NAME>
+						<LONG-NAME>ErrorCode</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_DESC</SHORT-NAME>
+						<LONG-NAME>ErrorDescription</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+					<NEG-OUTPUT-PARAM>
+						<SHORT-NAME>ERROR_SEVERITY</SHORT-NAME>
+						<LONG-NAME>ErrorSeverity</LONG-NAME>
+						<DOP-BASE-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+					</NEG-OUTPUT-PARAM>
+				</NEG-OUTPUT-PARAMS>
+				<DIAG-LAYER-REFS>
+					<DIAG-LAYER-REF ID-REF="id-df5d7c03-c2da-43c7-9c00-2ca532badea3" DOCREF="ZGW" DOCTYPE="LAYER"/>
+				</DIAG-LAYER-REFS>
+				<AUDIENCE/>
+			</MULTIPLE-ECU-JOB>
+		</MULTIPLE-ECU-JOBS>
+		<DIAG-DATA-DICTIONARY-SPEC>
+			<ADMIN-DATA/>
+			<DATA-OBJECT-PROPS>
+				<DATA-OBJECT-PROP ID="id-28f16503-0b93-46d4-81e7-01350e2d1b8a" OID="id-28f16503-0b93-46d4-81e7-01350e2d1b8a">
+					<SHORT-NAME>STRING_IDENTICAL_DOP</SHORT-NAME>
+					<LONG-NAME>Identical function for strings</LONG-NAME>
+					<COMPU-METHOD>
+						<CATEGORY>IDENTICAL</CATEGORY>
+					</COMPU-METHOD>
+					<DIAG-CODED-TYPE BASE-DATA-TYPE="A_UNICODE2STRING" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+						<MIN-LENGTH>0</MIN-LENGTH>
+					</DIAG-CODED-TYPE>
+					<PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+				</DATA-OBJECT-PROP>
+				<DATA-OBJECT-PROP ID="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c" OID="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c">
+					<SHORT-NAME>UINT32_IDENTICAL_DOP</SHORT-NAME>
+					<LONG-NAME>Identical function for 4 byte unsigned integers</LONG-NAME>
+					<COMPU-METHOD>
+						<CATEGORY>IDENTICAL</CATEGORY>
+					</COMPU-METHOD>
+					<DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+						<BIT-LENGTH>32</BIT-LENGTH>
+					</DIAG-CODED-TYPE>
+					<PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32"/>
+				</DATA-OBJECT-PROP>
+				<DATA-OBJECT-PROP ID="id-e44fa8f7-1942-43ac-90cc-7703efb619af" OID="id-e44fa8f7-1942-43ac-90cc-7703efb619af">
+					<SHORT-NAME>INT32_IDENTICAL_DOP</SHORT-NAME>
+					<LONG-NAME>Identical function for 4 byte integers</LONG-NAME>
+					<COMPU-METHOD>
+						<CATEGORY>IDENTICAL</CATEGORY>
+					</COMPU-METHOD>
+					<DIAG-CODED-TYPE BASE-DATA-TYPE="A_INT32" xsi:type="STANDARD-LENGTH-TYPE">
+						<BIT-LENGTH>32</BIT-LENGTH>
+					</DIAG-CODED-TYPE>
+					<PHYSICAL-TYPE BASE-DATA-TYPE="A_INT32"/>
+				</DATA-OBJECT-PROP>
+				<DATA-OBJECT-PROP ID="id-2c8db0dc-17eb-40c5-a37f-079f4d427b01" OID="id-2c8db0dc-17eb-40c5-a37f-079f4d427b01">
+					<SHORT-NAME>BYTEF_IDENTICAL_DOP</SHORT-NAME>
+					<LONG-NAME>Identical function for byte fields</LONG-NAME>
+					<COMPU-METHOD>
+						<CATEGORY>IDENTICAL</CATEGORY>
+					</COMPU-METHOD>
+					<DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+						<MAX-LENGTH>4294967295</MAX-LENGTH>
+						<MIN-LENGTH>0</MIN-LENGTH>
+					</DIAG-CODED-TYPE>
+					<PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+				</DATA-OBJECT-PROP>
+			</DATA-OBJECT-PROPS>
+			<STRUCTURES>
+				<STRUCTURE ID="id-e58ff051-f59b-4e71-ae49-baf527e2ed06" IS-VISIBLE="true" OID="id-e58ff051-f59b-4e71-ae49-baf527e2ed06">
+					<SHORT-NAME>COMPARAM_STRUCT</SHORT-NAME>
+					<LONG-NAME>ComParam</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>CPK</SHORT-NAME>
+							<LONG-NAME>ComParamKey</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>CPV</SHORT-NAME>
+							<LONG-NAME>ComParamValue</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-39e307a5-e222-4675-bed3-48e8af3a8187" IS-VISIBLE="true" OID="id-39e307a5-e222-4675-bed3-48e8af3a8187">
+					<SHORT-NAME>ECU_STRUCT</SHORT-NAME>
+					<LONG-NAME>ECU</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DIAG_ADDRESS</SHORT-NAME>
+							<LONG-NAME>DiagAddress</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>BV</SHORT-NAME>
+							<LONG-NAME>BaseVariant</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-f2b0ef2d-1e4a-4a76-b0af-85aba877d7f3" IS-VISIBLE="true" OID="id-f2b0ef2d-1e4a-4a76-b0af-85aba877d7f3">
+					<SHORT-NAME>SVK_STRUCT</SHORT-NAME>
+					<LONG-NAME>SVK</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>SVK</SHORT-NAME>
+							<LONG-NAME>SVK</LONG-NAME>
+							<DOP-REF ID-REF="id-2c8db0dc-17eb-40c5-a37f-079f4d427b01"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-de1d1088-b2fe-43a1-ab18-162ce21c358a" IS-VISIBLE="true" OID="id-de1d1088-b2fe-43a1-ab18-162ce21c358a">
+					<SHORT-NAME>L6DA_STRUCT</SHORT-NAME>
+					<LONG-NAME>L6DiagAddress</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>L6_DIAG_ADDRESS</SHORT-NAME>
+							<LONG-NAME>L6DiagAddress</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-b6791f41-ce0c-479f-bd28-0d88d163240b" IS-VISIBLE="true" OID="id-b6791f41-ce0c-479f-bd28-0d88d163240b">
+					<SHORT-NAME>BN2000DA_STRUCT</SHORT-NAME>
+					<LONG-NAME>BN2000DiagAddress</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>BN2000_DIAG_ADDRESS</SHORT-NAME>
+							<LONG-NAME>BN2000DiagAddress</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-5fcfaae3-8716-48bf-addd-cd411e9052a4" IS-VISIBLE="true" OID="id-5fcfaae3-8716-48bf-addd-cd411e9052a4">
+					<SHORT-NAME>ECU_ID_ITEM_STRUCT</SHORT-NAME>
+					<LONG-NAME>ECUIdentItem</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>ICR</SHORT-NAME>
+							<LONG-NAME>identCheckResult</LONG-NAME>
+							<DOP-REF ID-REF="id-e44fa8f7-1942-43ac-90cc-7703efb619af"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>CHANGE_IDX</SHORT-NAME>
+							<LONG-NAME>changeIndex</LONG-NAME>
+							<DOP-REF ID-REF="id-2c8db0dc-17eb-40c5-a37f-079f4d427b01"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>HN</SHORT-NAME>
+							<LONG-NAME>hardwareNumber</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>HR</SHORT-NAME>
+							<LONG-NAME>hardwareReference</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>ZBNR</SHORT-NAME>
+							<LONG-NAME>ZBNR</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>COD_IDX</SHORT-NAME>
+							<LONG-NAME>codingIndex</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>PRGREF</SHORT-NAME>
+							<LONG-NAME>PrgRef</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_DATAVERSION</SHORT-NAME>
+							<LONG-NAME>dataRef.dataVersion</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_PROGVERSIONAUTHOR</SHORT-NAME>
+							<LONG-NAME>dataRef.programVersionAuthor</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_PRGREF_PRGVERSION</SHORT-NAME>
+							<LONG-NAME>dataRef.prgRef.prgVersion</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_PRGREF_PROJECTVARIANT</SHORT-NAME>
+							<LONG-NAME>dataRef.prgRef.projectVariant</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_PRGREF_HWREF_HWSUPPLIER</SHORT-NAME>
+							<LONG-NAME>dataRef.prgRef.hwRef.hwSupplier</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DATAREF_PRGREF_HWREF_HWVERSION</SHORT-NAME>
+							<LONG-NAME>dataRef.prgRef.hwRef.hwVersion</LONG-NAME>
+							<DOP-REF ID-REF="id-28f16503-0b93-46d4-81e7-01350e2d1b8a"/>
+						</PARAM>
+					</PARAMS>
+				</STRUCTURE>
+				
+				<STRUCTURE ID="id-7676cc7d-680c-4189-b23b-b35260d41e32" IS-VISIBLE="true" OID="id-7676cc7d-680c-4189-b23b-b35260d41e32">
+					<SHORT-NAME>UDS_ITEM_STRUCT</SHORT-NAME>
+					<LONG-NAME>structure to hold UDS data for the creation of a SVT</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>SVK</SHORT-NAME>
+							<LONG-NAME>SVK</LONG-NAME>
+							<DOP-REF ID-REF="id-2c8db0dc-17eb-40c5-a37f-079f4d427b01"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DIAG_ADDRESS</SHORT-NAME>
+							<LONG-NAME>DiagAddress</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>RTSVKR</SHORT-NAME>
+							<LONG-NAME>RespondedToSVKRead</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>CISVT</SHORT-NAME>
+							<LONG-NAME>ContainedInSVT</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>						
+					</PARAMS>
+				</STRUCTURE>
+				<STRUCTURE ID="id-1d2aff43-b4f0-4ed5-b474-0fd1b559a8d7" IS-VISIBLE="true" OID="id-1d2aff43-b4f0-4ed5-b474-0fd1b559a8d7">
+					<SHORT-NAME>KWP_ITEM_STRUCT</SHORT-NAME>
+					<LONG-NAME>structure to hold KWP data for the creation of a SVT</LONG-NAME>
+					<PARAMS>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>ECUIP</SHORT-NAME>
+							<LONG-NAME>ECUIdentParam</LONG-NAME>
+							<DOP-REF ID-REF="id-5fcfaae3-8716-48bf-addd-cd411e9052a4"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>DIAG_ADDRESS</SHORT-NAME>
+							<LONG-NAME>DiagAddress</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>RTSVKR</SHORT-NAME>
+							<LONG-NAME>RespondedToSVKRead</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>
+						<PARAM xsi:type="VALUE">
+							<SHORT-NAME>CISVT</SHORT-NAME>
+							<LONG-NAME>ContainedInSVT</LONG-NAME>
+							<DOP-REF ID-REF="id-c77b0600-e6c4-4d83-9ebc-0ebeb1f9b28c"/>
+						</PARAM>						
+					</PARAMS>
+				</STRUCTURE>
+								
+			</STRUCTURES>
+			<END-OF-PDU-FIELDS>
+				<END-OF-PDU-FIELD ID="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34" IS-VISIBLE="true" OID="id-ea6f4d39-e0dd-472b-87a2-44cbadb4dd34">
+					<SHORT-NAME>COMPARAMS_EOPFLD</SHORT-NAME>
+					<LONG-NAME>Comparams</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-e58ff051-f59b-4e71-ae49-baf527e2ed06"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979" IS-VISIBLE="true" OID="id-bdf7be8d-2d0e-4a83-95c4-6d1dde88a979">
+					<SHORT-NAME>ECULIST_EOPFLD</SHORT-NAME>
+					<LONG-NAME>InstalledEcuList</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-39e307a5-e222-4675-bed3-48e8af3a8187"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-7b20d27c-c99f-43e1-8726-6dbac4dde55a" IS-VISIBLE="true" OID="id-7b20d27c-c99f-43e1-8726-6dbac4dde55a">
+					<SHORT-NAME>SVKLIST_EOPFLD</SHORT-NAME>
+					<LONG-NAME>SVKItems</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-f2b0ef2d-1e4a-4a76-b0af-85aba877d7f3"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-9d30f324-a3af-4c07-ad88-27c2f001a52f" IS-VISIBLE="true" OID="id-9d30f324-a3af-4c07-ad88-27c2f001a52f">
+					<SHORT-NAME>L6DALIST_EOPFLD</SHORT-NAME>
+					<LONG-NAME>L6DiagAddresses</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-de1d1088-b2fe-43a1-ab18-162ce21c358a"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-0ec9ab7c-a5a3-47c4-83e3-f795c3716a3d" IS-VISIBLE="true" OID="id-0ec9ab7c-a5a3-47c4-83e3-f795c3716a3d">
+					<SHORT-NAME>ECU_ID_ITEMS_EOPFLD</SHORT-NAME>
+					<LONG-NAME>ECUIdentItems</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-5fcfaae3-8716-48bf-addd-cd411e9052a4"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-d018b422-89a5-4e6d-befa-647d08b7d978" IS-VISIBLE="true" OID="id-d018b422-89a5-4e6d-befa-647d08b7d978">
+					<SHORT-NAME>BN2000DALIST_EOPFLD</SHORT-NAME>
+					<LONG-NAME>BN2000DiagAddresses</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-b6791f41-ce0c-479f-bd28-0d88d163240b"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				
+				<END-OF-PDU-FIELD ID="id-7a866b4e-7388-42dc-a824-7394b2d28ac5" IS-VISIBLE="true" OID="id-7a866b4e-7388-42dc-a824-7394b2d28ac5">
+					<SHORT-NAME>UDS_ITEMS_EOPFLD</SHORT-NAME>
+					<LONG-NAME>UDS Items</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-7676cc7d-680c-4189-b23b-b35260d41e32"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>
+				<END-OF-PDU-FIELD ID="id-381314fa-a9af-4422-8c5e-0207ebe31d73" IS-VISIBLE="true" OID="id-381314fa-a9af-4422-8c5e-0207ebe31d73">
+					<SHORT-NAME>KWP_ITEMS_EOPFLD</SHORT-NAME>
+					<LONG-NAME>UDS Items</LONG-NAME>
+					<BASIC-STRUCTURE-REF ID-REF="id-1d2aff43-b4f0-4ed5-b474-0fd1b559a8d7"/>
+					<MIN-NUMBER-OF-ITEMS>0</MIN-NUMBER-OF-ITEMS>
+				</END-OF-PDU-FIELD>				
+				
+			</END-OF-PDU-FIELDS>
+		</DIAG-DATA-DICTIONARY-SPEC>
+		<FUNCT-CLASSS>
+			<FUNCT-CLASS ID="id-e86e68dd-3565-4087-9994-6627f12f74c0" OID="id-e86e68dd-3565-4087-9994-6627f12f74c0">
+				<SHORT-NAME>PROG</SHORT-NAME>
+				<LONG-NAME>Programming</LONG-NAME>
+			</FUNCT-CLASS>
+		</FUNCT-CLASSS>
+	</MULTIPLE-ECU-JOB-SPEC>
+</ODX>

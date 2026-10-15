@@ -5,5 +5,5 @@ __pycache__/
 .env
 .coverage
 work/
-data/
+data/ecu-sample/*.7z
 *.log

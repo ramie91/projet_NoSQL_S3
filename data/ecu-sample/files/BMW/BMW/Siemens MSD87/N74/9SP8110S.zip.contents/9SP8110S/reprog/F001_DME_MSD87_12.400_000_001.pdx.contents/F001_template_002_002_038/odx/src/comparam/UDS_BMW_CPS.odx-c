@@ -1,0 +1,1890 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODX MODEL-VERSION="2.0.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="odx.xsd">
+
+  <COMPARAM-SPEC ID="id-7d0dd6ce-5fc5-4ed0-adef-58459e82fb3f" OID="id-7d0dd6ce-5fc5-4ed0-adef-58459e82fb3f">
+    <SHORT-NAME>UDS_BMW_CPS</SHORT-NAME>
+    <LONG-NAME>ISO 14229 Comparams</LONG-NAME>
+    <DESC>
+      <p>Protocol Parameter for UDS</p>
+    </DESC>
+    <ADMIN-DATA>
+      <LANGUAGE>eng</LANGUAGE>
+      <DOC-REVISIONS>
+        <DOC-REVISION>
+          <TEAM-MEMBER-REF ID-REF="id-03fe1669-a80c-43bf-81cf-fabcfef9a0b8"/>
+          <REVISION-LABEL>000.001.007</REVISION-LABEL>
+          <STATE>PreRelease</STATE>
+          <DATE>2005-09-20T11:26:12</DATE>
+          <TOOL>DTS-Venice</TOOL>
+          <MODIFICATIONS>
+            <MODIFICATION>
+              <CHANGE>Added</CHANGE>
+              <REASON>Initial Release</REASON>
+            </MODIFICATION>
+          </MODIFICATIONS>
+        </DOC-REVISION>
+        <DOC-REVISION>
+          <TEAM-MEMBER-REF ID-REF="id-8374cd51-b193-477f-bde0-7735ece84382"/>
+          <REVISION-LABEL>001.000.000</REVISION-LABEL>
+          <STATE>Release</STATE>
+          <DATE>2006-03-09T12:00:00</DATE>
+          <MODIFICATIONS>
+            <MODIFICATION>
+              <CHANGE>P2max</CHANGE>
+              <REASON>temporarily changed SHORT-NAME to CP_P2_TIMEOUT according to parameter naming of T-Systems D-Server</REASON>
+            </MODIFICATION>
+          </MODIFICATIONS>
+        </DOC-REVISION>
+        <DOC-REVISION>
+          <TEAM-MEMBER-REF ID-REF="id-8374cd51-b193-477f-bde0-7735ece84382"/>
+          <REVISION-LABEL>001.000.001</REVISION-LABEL>
+          <STATE>Release</STATE>
+          <DATE>2006-03-27T19:00:00</DATE>
+          <MODIFICATIONS>
+            <MODIFICATION>
+              <CHANGE>P2Star</CHANGE>
+              <REASON>temporarily changed SHORT-NAME to CP_P2_EXT_TIMEOUT_7F_78 according to parameter naming of T-Systems D-Server</REASON>
+            </MODIFICATION>
+          </MODIFICATIONS>
+        </DOC-REVISION>
+        <DOC-REVISION>
+          <TEAM-MEMBER-REF ID-REF="id-8374cd51-b193-477f-bde0-7735ece84382"/>
+          <REVISION-LABEL>001.000.002</REVISION-LABEL>
+          <STATE>Release</STATE>
+          <DATE>2006-04-10T18:00:00</DATE>
+          <MODIFICATIONS>
+            <MODIFICATION>
+              <CHANGE>P2max</CHANGE>
+              <REASON>undo change from release 001.000.000</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>P2Star</CHANGE>
+              <REASON>undo change from release 001.000.001</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>ECU-Capabilities</CHANGE>
+              <REASON>changed conversion method from TEXTTABLE ("false" / "true") to IDENTICAL (0 / 1)</REASON>
+            </MODIFICATION>
+          </MODIFICATIONS>
+        </DOC-REVISION>
+        <DOC-REVISION>
+          <TEAM-MEMBER-REF ID-REF="id-8374cd51-b193-477f-bde0-7735ece84382"/>
+          <REVISION-LABEL>001.000.003</REVISION-LABEL>
+          <STATE>Release</STATE>
+          <DATE>2006-06-28T12:00:00</DATE>
+          <MODIFICATIONS>
+            <MODIFICATION>
+              <CHANGE>TCPIP_ADDRESS</CHANGE>
+              <REASON>added</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>TCPIP_PORT</CHANGE>
+              <REASON>added</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>TCPIP_PROTOCOL</CHANGE>
+              <REASON>added</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>TCPIP_IPSEC</CHANGE>
+              <REASON>added</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>DIAGADDR_TESTER</CHANGE>
+              <REASON>added</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>TesterPresentRespReq</CHANGE>
+              <REASON>changed,temporarily changed SHORT-NAME to CP_RSP_TP according to parameter naming of T-Systems D-Server</REASON>
+            </MODIFICATION>
+            <MODIFICATION>
+              <CHANGE>TesterPresentHandling</CHANGE>
+              <REASON>changed</REASON>
+            </MODIFICATION>
+          </MODIFICATIONS>
+        </DOC-REVISION>
+      </DOC-REVISIONS>
+    </ADMIN-DATA>
+    <COMPANY-DATAS>
+      <COMPANY-DATA ID="id-9a9dd00b-e188-4756-9b62-27be12a829c5" OID="id-9a9dd00b-e188-4756-9b62-27be12a829c5">
+        <SHORT-NAME>SOFTING</SHORT-NAME>
+        <LONG-NAME>Softing AG</LONG-NAME>
+        <TEAM-MEMBERS>
+          <TEAM-MEMBER ID="id-03fe1669-a80c-43bf-81cf-fabcfef9a0b8" OID="id-03fe1669-a80c-43bf-81cf-fabcfef9a0b8">
+            <SHORT-NAME>KNY</SHORT-NAME>
+            <LONG-NAME>Kny, Ferdinand</LONG-NAME>
+            <ROLES>
+              <ROLE>Development</ROLE>
+            </ROLES>
+            <DEPARTMENT>VS-42</DEPARTMENT>
+            <ADDRESS>Richard-Reitzner-Allee 6</ADDRESS>
+            <ZIP>85540</ZIP>
+            <CITY>Haar</CITY>
+            <PHONE>+49 (89) 45656-434</PHONE>
+            <EMAIL>ferdinand.kny@softing.com</EMAIL>
+          </TEAM-MEMBER>
+        </TEAM-MEMBERS>
+      </COMPANY-DATA>
+      <COMPANY-DATA ID="id-67d2efcf-50a3-45c1-8abe-4d82fe30706f" OID="id-67d2efcf-50a3-45c1-8abe-4d82fe30706f">
+        <SHORT-NAME>T_SYSTEMS</SHORT-NAME>
+        <LONG-NAME>T-Systems GEI GmbH</LONG-NAME>
+        <TEAM-MEMBERS>
+          <TEAM-MEMBER ID="id-8374cd51-b193-477f-bde0-7735ece84382" OID="id-8374cd51-b193-477f-bde0-7735ece84382">
+            <SHORT-NAME>HARLFINGER</SHORT-NAME>
+            <LONG-NAME>Harlfinger, Clemens</LONG-NAME>
+            <ROLES>
+              <ROLE>Development</ROLE>
+            </ROLES>
+            <DEPARTMENT>ES-732</DEPARTMENT>
+            <PHONE>+49 (89) 1011-4556</PHONE>
+            <EMAIL>Clemens.Harlfinger@t-systems.com</EMAIL>
+          </TEAM-MEMBER>
+        </TEAM-MEMBERS>
+      </COMPANY-DATA>
+    </COMPANY-DATAS>
+    <COMPARAMS>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-0847f5cf-31cd-4810-b907-6afca77c9d66" OID="id-0847f5cf-31cd-4810-b907-6afca77c9d66" PARAM-CLASS="COM">
+        <SHORT-NAME>FunctionalCANIDTable</SHORT-NAME>
+        <LONG-NAME>FunctionalCANIDTable</LONG-NAME>
+        <DESC>
+          <p>Touples of PhysicalRequest and -ResponseCANIDs in case of functional addressing (MSB = 1 to force identifier to 29bit).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>000007E0000007E8000007E1000007E9</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-e5b80090-8152-49a4-8b7a-7e0b8114b8dd"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-8cf15d2f-43fd-4055-aaca-7fc4a743a180" OID="id-8cf15d2f-43fd-4055-aaca-7fc4a743a180" PARAM-CLASS="INIT">
+        <SHORT-NAME>SynchronisationJumpWidth</SHORT-NAME>
+        <LONG-NAME>SynchronisationJumpWidth</LONG-NAME>
+        <DESC>
+          <p>CAN synchronisation jump width (1..4).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-5c3f6e84-4750-4a79-b8da-822300549b5e"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-4a240fe3-5bf5-4ea3-99fc-460982638c19" OID="id-4a240fe3-5bf5-4ea3-99fc-460982638c19" PARAM-CLASS="INIT">
+        <SHORT-NAME>Samples</SHORT-NAME>
+        <LONG-NAME>Samples</LONG-NAME>
+        <DESC>
+          <p>Number of Samples per Bit on CAN Bus.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1-Sample</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-8f74b1b1-cc91-4278-9c0d-6bb9f90b263f"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-4825a796-e959-49d4-a6c5-c55fcaf9c74a" OID="id-4825a796-e959-49d4-a6c5-c55fcaf9c74a" PARAM-CLASS="INIT">
+        <SHORT-NAME>Interface</SHORT-NAME>
+        <LONG-NAME>Interface</LONG-NAME>
+        <DESC>
+          <p>Configuration of physical layer.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>Highspeed Interface</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-9df079f8-c0e9-4361-bc5f-0d2bc5158b87"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-c4429312-ab4f-4e03-8eae-7c8b597ccfdb" OID="id-c4429312-ab4f-4e03-8eae-7c8b597ccfdb" PARAM-CLASS="INIT">
+        <SHORT-NAME>Baudrate</SHORT-NAME>
+        <LONG-NAME>Baudrate</LONG-NAME>
+        <DESC>
+          <p>Baudrate of CAN Channel in bit/s.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>500000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-8ab474c9-708e-4773-8ced-0340335600ba"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-f326a46c-8618-4e08-b144-e1bb8ad2ddc5" OID="id-f326a46c-8618-4e08-b144-e1bb8ad2ddc5" PARAM-CLASS="INIT">
+        <SHORT-NAME>BitSamplePoint</SHORT-NAME>
+        <LONG-NAME>BitSamplePoint</LONG-NAME>
+        <DESC>
+          <p>Bit Sample Point in hundredth of percent.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>8125</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-74cf0297-e421-4fe3-b6b4-7fbfd58692bb"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-7b5897db-65b9-49f7-ae74-da331e45b804" OID="id-7b5897db-65b9-49f7-ae74-da331e45b804" PARAM-CLASS="COM">
+        <SHORT-NAME>TesterPresentMessage</SHORT-NAME>
+        <LONG-NAME>TesterPresentMessage</LONG-NAME>
+        <DESC>
+          <p>Tester present message.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>3E80</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-603592a1-fb82-4860-b4b6-f053f5424c4d"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-0871f50a-746d-4e7b-bed7-9f5e646e37de" OID="id-0871f50a-746d-4e7b-bed7-9f5e646e37de" PARAM-CLASS="COM">
+        <SHORT-NAME>CP_RSP_TP</SHORT-NAME>
+        <LONG-NAME>TesterPresentRespReq</LONG-NAME>
+        <DESC>
+          <p>Response necessary for tester present request.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-85230cad-94f7-4857-ae2d-9b2a41b34782"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-3ecb4995-f901-4562-bcde-b3f0946ef565" OID="id-3ecb4995-f901-4562-bcde-b3f0946ef565" PARAM-CLASS="TIMING">
+        <SHORT-NAME>S3</SHORT-NAME>
+        <LONG-NAME>S3</LONG-NAME>
+        <DESC>
+          <p>Time between TesterPresentMessages.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>2000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-42d1ebf2-f434-45bf-b80f-0449bf086fe9"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-4e782744-6c7c-4c4c-980a-d0ce3270a33e" OID="id-4e782744-6c7c-4c4c-980a-d0ce3270a33e" PARAM-CLASS="COM">
+        <SHORT-NAME>TesterPresentHandling</SHORT-NAME>
+        <LONG-NAME>TesterPresentHandling</LONG-NAME>
+        <DESC>
+          <p>Automatic transmission of TesterPresentMessages.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-ca3bf579-b44b-4726-b14d-eab551dad575"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-dcd84db9-e582-411f-a4b8-a3f541d17b2a" OID="id-dcd84db9-e582-411f-a4b8-a3f541d17b2a" PARAM-CLASS="COM">
+        <SHORT-NAME>AddressExtension</SHORT-NAME>
+        <LONG-NAME>AddressExtension</LONG-NAME>
+        <DESC>
+          <p>Diagnostic address of target (ECU), used for extended addressing.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-e59ace6f-62f3-4904-bc17-caaaabd134a8"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-dcd84db9-e583-411f-a4b8-a3f541d17b2a" OID="id-dcd84db9-e583-411f-a4b8-a3f541d17b2a" PARAM-CLASS="COM">
+        <SHORT-NAME>ADDRESS_EXTENSION_RX</SHORT-NAME>
+        <LONG-NAME>AddressExtension RX</LONG-NAME>
+        <DESC>
+          <p>Diagnostic address of tester, used for extended addressing (pass-through).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>241</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-e59ace6f-62f3-4904-bc17-caaaabd134a8"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-dcd84db9-e584-411f-a4b8-a3f541d17b2a" OID="id-dcd84db9-e584-411f-a4b8-a3f541d17b2a" PARAM-CLASS="COM">
+        <SHORT-NAME>ADDRESS_EXTENSION_TX</SHORT-NAME>
+        <LONG-NAME>AddressExtension TX</LONG-NAME>
+        <DESC>
+          <p>Diagnostic address of target (ECU), used for extended addressing (pass-through).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-e59ace6f-62f3-4904-bc17-caaaabd134a8"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-7dd2a5b5-6ce0-4081-8848-5f8e40c871d6" OID="id-7dd2a5b5-6ce0-4081-8848-5f8e40c871d6" PARAM-CLASS="COM">
+        <SHORT-NAME>AddressingScheme</SHORT-NAME>
+        <LONG-NAME>AddressingScheme</LONG-NAME>
+        <DESC>
+          <p>Type of addressing (normal, extended, normal send - extended receive, extended send - normal receive).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-df640c02-ff0f-4298-b087-bf29cff29c7a" OID="id-df640c02-ff0f-4298-b087-bf29cff29c7a" PARAM-CLASS="COM">
+        <SHORT-NAME>RequestAddressingMode</SHORT-NAME>
+        <LONG-NAME>RequestAddressingMode</LONG-NAME>
+        <DESC>
+          <p>Addressing method used for initialization (physical, functional).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>Physical Initialization</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d116927a-fe93-4723-803e-1c8e73b55bac"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-ccdbefcf-a8cf-45e3-a50f-2fdeb5c7d763" OID="id-ccdbefcf-a8cf-45e3-a50f-2fdeb5c7d763" PARAM-CLASS="COM">
+        <SHORT-NAME>ResponseRequired</SHORT-NAME>
+        <LONG-NAME>ResponseRequired</LONG-NAME>
+        <DESC>
+          <p>Response necessary for service (except TesterPresentMessage).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>required</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-9cfe83ab-b454-4107-8d95-4cfc3e265319"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-e69f21c2-79e7-42ce-b0b3-8688a2ea56ab" OID="id-e69f21c2-79e7-42ce-b0b3-8688a2ea56ab" PARAM-CLASS="COM">
+        <SHORT-NAME>Blocksize</SHORT-NAME>
+        <LONG-NAME>Blocksize</LONG-NAME>
+        <DESC>
+          <p>Consecutive frames of ECU response before sending a FlowControl.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-a23a67cc-8b66-47d6-9eaf-d3dbd81d920b"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-feeff479-dfac-4583-898b-d9c9a85af41d" OID="id-feeff479-dfac-4583-898b-d9c9a85af41d" PARAM-CLASS="COM">
+        <SHORT-NAME>RC78Handling</SHORT-NAME>
+        <LONG-NAME>RC78Handling</LONG-NAME>
+        <DESC>
+          <p>Allowed number of responses with response code RC78ResponsePending (0..65500).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>2</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-539b573d-475f-4515-ad2f-d2c3e0163a8f"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-5cfdf9b1-a595-4728-9592-bf60ada38179" OID="id-5cfdf9b1-a595-4728-9592-bf60ada38179" PARAM-CLASS="COM">
+        <SHORT-NAME>RC21Handling</SHORT-NAME>
+        <LONG-NAME>RC21Handling</LONG-NAME>
+        <DESC>
+          <p>Allowed number of request repetitions in case of response code RC21 busy - repeat request (0..65500).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>2</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-b41b0e8c-2688-4be5-ab13-5bca42b01345"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-c888d072-48e9-4fd4-a6ef-d65c1859658b" OID="id-c888d072-48e9-4fd4-a6ef-d65c1859658b" PARAM-CLASS="COM">
+        <SHORT-NAME>NumberOfWaitFrames</SHORT-NAME>
+        <LONG-NAME>NumberOfWaitFrames</LONG-NAME>
+        <DESC>
+          <p>Maximum number of wait frames accepted from ECU (0..65500).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>15</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-81c9cf5f-08c0-40bc-9bb6-053dc0e9d9b0"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-80efb317-b39f-40b1-9e46-d5ee8188cc5b" OID="id-80efb317-b39f-40b1-9e46-d5ee8188cc5b" PARAM-CLASS="COM">
+        <SHORT-NAME>CANFrameFillerByte</SHORT-NAME>
+        <LONG-NAME>CANFrameFillerByte</LONG-NAME>
+        <DESC>
+          <p>Value inserted into CAN frame to fill up data bytes.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>255</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-94bba967-4f81-4a7d-b4bd-a33007104291"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-5c5c60c9-d1f7-4ac8-863f-2bbff0f8c8e5" OID="id-5c5c60c9-d1f7-4ac8-863f-2bbff0f8c8e5" PARAM-CLASS="COM">
+        <SHORT-NAME>FillerByteHandling</SHORT-NAME>
+        <LONG-NAME>FillerByteHandling</LONG-NAME>
+        <DESC>
+          <p>Fill up CAN frames with CANFrameFillerByte for DLC=8.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>disabled</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-cab29910-29c5-4b29-aea2-8ef77b761d34"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-8cc2c607-bb21-499f-87ab-374a265a041a" OID="id-8cc2c607-bb21-499f-87ab-374a265a041a" PARAM-CLASS="COM">
+        <SHORT-NAME>ForceNotAckToComError</SHORT-NAME>
+        <LONG-NAME>ForceNotAckToComError</LONG-NAME>
+        <DESC>
+          <p>Force to Communication Error if a not acknowledged response was received.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>disabled</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-4f0593c1-f859-4fa6-bce9-0af9b37c56c9"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-b01247e1-8bf6-479a-8d1b-9a1e3a99760d" OID="id-b01247e1-8bf6-479a-8d1b-9a1e3a99760d" PARAM-CLASS="COM">
+        <SHORT-NAME>PhysicalRequestCANID</SHORT-NAME>
+        <LONG-NAME>PhysicalRequestCANID</LONG-NAME>
+        <DESC>
+          <p>Request identifier for physical addressing (MSB = 1 to force identifier to 29bit).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>000006F0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-7f74b93b-071d-457f-9fd0-9f5270932b6f"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-3e69e2d7-ba7a-467d-9981-8748c78f3fc0" OID="id-3e69e2d7-ba7a-467d-9981-8748c78f3fc0" PARAM-CLASS="COM">
+        <SHORT-NAME>PhysicalResponseCANID</SHORT-NAME>
+        <LONG-NAME>PhysicalResponseCANID</LONG-NAME>
+        <DESC>
+          <p>Response identifier for physical addressing (MSB = 1 to force identifier to 29bit).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>00000600</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d53b0053-27e4-47b2-9e6e-30a957e3bb4c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-2914a394-aafd-4e62-b82f-f9bde800e90c" OID="id-2914a394-aafd-4e62-b82f-f9bde800e90c" PARAM-CLASS="COM">
+        <SHORT-NAME>DIAGADDR_TESTER</SHORT-NAME>
+        <LONG-NAME>Tester address</LONG-NAME>
+        <DESC>
+          <p>Tester address</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>241</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-3c5b3bcf-5073-4560-aeb9-0ae62b9adc53" OID="id-3c5b3bcf-5073-4560-aeb9-0ae62b9adc53" PARAM-CLASS="COM">
+        <SHORT-NAME>FunctionalRequestCANID</SHORT-NAME>
+        <LONG-NAME>FunctionalRequestCANID</LONG-NAME>
+        <DESC>
+          <p>Request identifier for functional addressing (MSB = 1 to force identifier to 29bit).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>000006F0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-8931185c-a1cf-473e-8ade-0f66c8a5e681"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-76bd2fa8-c740-450d-8c2c-14d7eab75f06" OID="id-76bd2fa8-c740-450d-8c2c-14d7eab75f06" PARAM-CLASS="TIMING">
+        <SHORT-NAME>Stmin</SHORT-NAME>
+        <LONG-NAME>Stmin</LONG-NAME>
+        <DESC>
+          <p>SeparationTime inserted in FlowControl for ECU response (0..255ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-ea28793f-c621-4ac0-b57f-12777026ba53"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-192d9fd3-fa6c-4eda-97fb-142bda04738a" OID="id-192d9fd3-fa6c-4eda-97fb-142bda04738a" PARAM-CLASS="TIMING">
+        <SHORT-NAME>RC78CompletionTimeout</SHORT-NAME>
+        <LONG-NAME>RC78CompletionTimeout</LONG-NAME>
+        <DESC>
+          <p>Timeout for ECU response in case of $78ResponsePending response code (1..65500ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>5000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-00055734-b60c-40b0-a07c-375e55ab5a50"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-c163bda3-261f-4f08-8f3b-7db43da4b516" OID="id-c163bda3-261f-4f08-8f3b-7db43da4b516" PARAM-CLASS="TIMING">
+        <SHORT-NAME>Bs</SHORT-NAME>
+        <LONG-NAME>Bs</LONG-NAME>
+        <DESC>
+          <p>Timeout until reception of the next FlowControl (1..10000ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-f69fda69-2530-4f42-86e9-d74284d07d29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-d19028e8-25de-4418-84a5-c117f7928de4" OID="id-d19028e8-25de-4418-84a5-c117f7928de4" PARAM-CLASS="TIMING">
+        <SHORT-NAME>Br</SHORT-NAME>
+        <LONG-NAME>Br</LONG-NAME>
+        <DESC>
+          <p>Time until transmission of the next FlowControl (0..10000ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>10</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-b11f2b8a-9751-4d12-a80b-320d07cbd095"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-881438ab-7f5c-4712-ba9c-5520d65c3ff2" OID="id-881438ab-7f5c-4712-ba9c-5520d65c3ff2" PARAM-CLASS="TIMING">
+        <SHORT-NAME>Cs</SHORT-NAME>
+        <LONG-NAME>Cs</LONG-NAME>
+        <DESC>
+          <p>Time until transmission of the next consecutive frame (0..10000ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>10</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-a0dff03f-9ea6-4d19-a442-fc9bdf0128e5"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-c87b9541-0d08-49a0-90ca-c94230f3e2ec" OID="id-c87b9541-0d08-49a0-90ca-c94230f3e2ec" PARAM-CLASS="TIMING">
+        <SHORT-NAME>Cr</SHORT-NAME>
+        <LONG-NAME>Cr</LONG-NAME>
+        <DESC>
+          <p>Timeout for transmission of the next ConsecutiveFrame (1..10000ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d404fc06-da6e-4a7e-a0cc-4ab25fc2bb8f"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-5ae48942-8e53-4f2c-816c-8ebbe03498d3" OID="id-5ae48942-8e53-4f2c-816c-8ebbe03498d3" PARAM-CLASS="TIMING">
+        <SHORT-NAME>P3min</SHORT-NAME>
+        <LONG-NAME>P3min</LONG-NAME>
+        <DESC>
+          <p>Time between ECU response and following tester request (0..10000ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>10</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-f6c17503-278e-4c0d-9b91-47c6d4982ac7"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-726370e9-89f4-4544-86a7-d13ffbb6bc27" OID="id-726370e9-89f4-4544-86a7-d13ffbb6bc27" PARAM-CLASS="TIMING">
+        <SHORT-NAME>P2max</SHORT-NAME>
+        <LONG-NAME>P2max</LONG-NAME>
+        <DESC>
+          <p>Timeout between tester request and first frame of ECU response (1..65500ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>2000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-6d4527c4-7df1-4f68-8008-98b45d167c86"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-635f7b2c-4897-4485-82db-f04aaf7ff569" OID="id-635f7b2c-4897-4485-82db-f04aaf7ff569" PARAM-CLASS="COM">
+        <SHORT-NAME>PeriodicUUDTCANID</SHORT-NAME>
+        <LONG-NAME>PeriodicUUDTCANID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>00000FF0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-20c7aacc-b054-4400-b443-837f2ec617d6"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-d9947823-61b7-4123-a2e9-62e57782de24" OID="id-d9947823-61b7-4123-a2e9-62e57782de24" PARAM-CLASS="INIT">
+        <SHORT-NAME>PeriodicResponseMsgType</SHORT-NAME>
+        <LONG-NAME>PeriodicResponseMsgType</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>Response Msg Type 1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-992cde03-29fd-4248-97a9-23b91090404c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-70802497-32e5-4e7a-9f7a-04ba2bad94da" OID="id-70802497-32e5-4e7a-9f7a-04ba2bad94da" PARAM-CLASS="TIMING">
+        <SHORT-NAME>P2Star</SHORT-NAME>
+        <LONG-NAME>P2*</LONG-NAME>
+        <DESC>
+          <p>Timeout for ECU response in case of RC78ResponsePending response code (1..65500ms).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>5000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-854db1f2-4e04-4861-9043-7a55f38d894b"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-b3b233b3-3da8-463b-bddc-e3d49e78d400" OID="id-b3b233b3-3da8-463b-bddc-e3d49e78d400" PARAM-CLASS="TIMING">
+        <SHORT-NAME>StminExtended</SHORT-NAME>
+        <LONG-NAME>StminExtended</LONG-NAME>
+        <DESC>
+          <p>SeparationTime inserted in FlowControl for ECU response (0..900us).</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-1f59a12a-0708-48d5-9fbb-6428a31e814f"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-2e6b9209-5844-45cf-9ecc-71b176f00814" OID="id-2e6b9209-5844-45cf-9ecc-71b176f00814" PARAM-CLASS="TIMING">
+        <SHORT-NAME>RC21CompletionTimeout</SHORT-NAME>
+        <LONG-NAME>RC21CompletionTimeout</LONG-NAME>
+        <DESC>
+          <p>Time period within the tester accepts repeated negative responses with response code 21 and repeats the same request.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>500</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-b3d93b0e-20ab-405f-a888-0e12d283035d"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-128fcf06-730e-4150-9894-42fdacc2f78f" OID="id-128fcf06-730e-4150-9894-42fdacc2f78f" PARAM-CLASS="TIMING">
+        <SHORT-NAME>RC21RequestTime</SHORT-NAME>
+        <LONG-NAME>RC21RequestTime</LONG-NAME>
+        <DESC>
+          <p>Time between negative response with response code 21 and the retransmission of the same request.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>1000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-f0e09405-9d62-46db-9ca5-2e5e3294b70d"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="STANDARD" DISPLAY-LEVEL="1" ID="id-960f6661-0a42-4ae8-baf5-74ef489ed823" OID="id-960f6661-0a42-4ae8-baf5-74ef489ed823" PARAM-CLASS="TIMING">
+        <SHORT-NAME>StminHandling</SHORT-NAME>
+        <LONG-NAME>StminHandling</LONG-NAME>
+        <DESC>
+          <p>Parameter to switch between Stmin and StminExtended.</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>Stmin</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-eae3dafd-3a91-4df7-a873-4dc5cf0f3d9e"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-d12be447-d2e3-435b-9e2a-8b667eb11e8a" OID="id-d12be447-d2e3-435b-9e2a-8b667eb11e8a" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>ISO14229</SHORT-NAME>
+        <LONG-NAME>ISO14229 supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-f438df1c-debe-4b32-9192-2d4365ec26ba" OID="id-f438df1c-debe-4b32-9192-2d4365ec26ba" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>PROGRAMMING</SHORT-NAME>
+        <LONG-NAME>Programming supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-34970368-3c62-417b-8103-05e94c7d347a" OID="id-34970368-3c62-417b-8103-05e94c7d347a" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>CODING</SHORT-NAME>
+        <LONG-NAME>Coding supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-ae73c441-03d9-459b-bb8d-78b9254c4d89" OID="id-ae73c441-03d9-459b-bb8d-78b9254c4d89" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>NGSC</SHORT-NAME>
+        <LONG-NAME>NGSC used</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-d73f5734-4cce-436c-a93e-af2407aa3fb2" OID="id-d73f5734-4cce-436c-a93e-af2407aa3fb2" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>SECURITY</SHORT-NAME>
+        <LONG-NAME>Security functions supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-489343b9-5b01-4f5e-8cf8-b9ce2d392812" OID="id-489343b9-5b01-4f5e-8cf8-b9ce2d392812" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>SWT</SHORT-NAME>
+        <LONG-NAME>SWT supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-998f4332-983e-4493-aabe-8ef9ba5f1d3a" OID="id-998f4332-983e-4493-aabe-8ef9ba5f1d3a" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>DIFF_PROGRAMMING</SHORT-NAME>
+        <LONG-NAME>Differential programming supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-73235213-5c1f-479a-825f-10897d36a998" OID="id-73235213-5c1f-479a-825f-10897d36a998" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>ACTIVE_SIGNALING</SHORT-NAME>
+        <LONG-NAME>Active signaling supported</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-06f8ebd7-4e0a-459c-8e78-79cb921b974a" OID="id-06f8ebd7-4e0a-459c-8e78-79cb921b974a" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>INDIVIDUAL_DATA</SHORT-NAME>
+        <LONG-NAME>ECU stores individual data</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-36b2d87a-f1e6-4053-b54d-30b233727b3c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-3ff2de42-b7e4-4e95-9293-37f99e9709b1" OID="id-3ff2de42-b7e4-4e95-9293-37f99e9709b1" PARAM-CLASS="BUSTYPE">
+        <SHORT-NAME>BUS_CHANNELS</SHORT-NAME>
+        <LONG-NAME>Logical channels per bus</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-79248199-0b96-4292-a79c-0fa570976870" OID="id-79248199-0b96-4292-a79c-0fa570976870" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>DIAG_ADDRESS</SHORT-NAME>
+        <LONG-NAME>Diagnostic address (physical)</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-e73ad70e-6bed-4a0e-92ef-3543db689a16" OID="id-e73ad70e-6bed-4a0e-92ef-3543db689a16" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>FLASH_WRITE_SPEED</SHORT-NAME>
+        <LONG-NAME>Flash write datarate of ECU</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-51d5ef00-92ec-441a-8d1f-241d9f478016"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-c6ce7489-3aa4-49f7-97a6-d57c83fc4fa8" OID="id-c6ce7489-3aa4-49f7-97a6-d57c83fc4fa8" PARAM-CLASS="BUSTYPE">
+        <SHORT-NAME>BUS_SPEED</SHORT-NAME>
+        <LONG-NAME>Datarate of bus</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-51d5ef00-92ec-441a-8d1f-241d9f478016"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-648c2dbb-c2fa-48d0-9d4f-7ca4a6f820b1" OID="id-648c2dbb-c2fa-48d0-9d4f-7ca4a6f820b1" PARAM-CLASS="BUSTYPE">
+        <SHORT-NAME>BUS</SHORT-NAME>
+        <LONG-NAME>ID of the bus used by ZGW for programming</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>-1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-5aa74407-2013-4805-8c4f-6d42d6e0915c"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OEM-SPECIFIC" DISPLAY-LEVEL="1" ID="id-b4d4e1ce-90e7-4b78-ad08-1b064d1a5a78" OID="id-b4d4e1ce-90e7-4b78-ad08-1b064d1a5a78" PARAM-CLASS="INIT">
+        <SHORT-NAME>TCPIP_ADDRESS</SHORT-NAME>
+        <LONG-NAME>IP address</LONG-NAME>
+        <DESC>
+          <p>IP address</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>2130706433</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-5dd1bdc0-0211-44f4-ab6b-9a6259a4db0a"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OEM-SPECIFIC" DISPLAY-LEVEL="1" ID="id-7f0660c9-9adf-4ccb-85be-30aa243f052b" OID="id-7f0660c9-9adf-4ccb-85be-30aa243f052b" PARAM-CLASS="INIT">
+        <SHORT-NAME>TCPIP_PORT</SHORT-NAME>
+        <LONG-NAME>IP port</LONG-NAME>
+        <DESC>
+          <p>Port of the ZGW interface</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>6801</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-2a6144dd-d53a-493c-a0dd-6d28bf56ab22"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OEM-SPECIFIC" DISPLAY-LEVEL="1" ID="id-baa8bfeb-4ec5-4eba-b846-b825fa720221" OID="id-baa8bfeb-4ec5-4eba-b846-b825fa720221" PARAM-CLASS="INIT">
+        <SHORT-NAME>TCPIP_PROTOCOL</SHORT-NAME>
+        <LONG-NAME>IP protocol version</LONG-NAME>
+        <DESC>
+          <p>Protocol version</p>
+        </DESC>
+        <PHYSICAL-DEFAULT-VALUE>IPv4</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-55a544c0-b590-4afc-b5db-445fddeebd94"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OEM-SPECIFIC" DISPLAY-LEVEL="1" ID="id-7c1ac75d-c17e-4f72-8e80-bc5d1e560629" OID="id-7c1ac75d-c17e-4f72-8e80-bc5d1e560629" PARAM-CLASS="INIT">
+        <SHORT-NAME>TCPIP_IPSEC</SHORT-NAME>
+        <LONG-NAME>IPSec support</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>disabled</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-99646218-10d6-41a2-b7d4-15d0d8523a92"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-1df7356f-313e-4144-8d7b-ad1e0dd8a554" OID="id-1df7356f-313e-4144-8d7b-ad1e0dd8a554" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_DeviceID</SHORT-NAME>
+        <LONG-NAME>MOST device ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>968</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d995f9ea-f602-47bb-b39d-c12d9313eb29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-5c18c8d7-d61d-412f-a55b-c6dcb250e5e0" OID="id-5c18c8d7-d61d-412f-a55b-c6dcb250e5e0" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_TDeviceID</SHORT-NAME>
+        <LONG-NAME>MOST tester device ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d995f9ea-f602-47bb-b39d-c12d9313eb29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-f10a5a55-1eed-4820-bd0a-217447b185c8" OID="id-f10a5a55-1eed-4820-bd0a-217447b185c8" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_FBlockID</SHORT-NAME>
+        <LONG-NAME>MOST FBlock ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>6</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-c6991bb1-794d-45d3-81f0-5476c556cd06" OID="id-c6991bb1-794d-45d3-81f0-5476c556cd06" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_TFBlockID</SHORT-NAME>
+        <LONG-NAME>MOST tester FBlock ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>6</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-5c5b1066-683a-4cda-94d3-cdf4a077f04c" OID="id-5c5b1066-683a-4cda-94d3-cdf4a077f04c" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_FktID</SHORT-NAME>
+        <LONG-NAME>MOST Fkt ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>80</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d47f6e09-4ea7-4e00-aaee-053d1f8ac9b1"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-2e287c22-6c9a-4745-8083-d1dfa5b87b33" OID="id-2e287c22-6c9a-4745-8083-d1dfa5b87b33" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_TFktID</SHORT-NAME>
+        <LONG-NAME>MOST tester Fkt ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>80</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d47f6e09-4ea7-4e00-aaee-053d1f8ac9b1"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-6e612120-d50b-475f-9079-b7d15fc33cc0" OID="id-6e612120-d50b-475f-9079-b7d15fc33cc0" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_InstID</SHORT-NAME>
+        <LONG-NAME>MOST Inst ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-af1c1135-a471-47db-8b64-b40b34a70816" OID="id-af1c1135-a471-47db-8b64-b40b34a70816" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_TInstID</SHORT-NAME>
+        <LONG-NAME>MOST tester Inst ID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>241</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-b2b78eab-f51e-48a7-a8b6-d95dcc7b37e5" OID="id-b2b78eab-f51e-48a7-a8b6-d95dcc7b37e5" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_OPType</SHORT-NAME>
+        <LONG-NAME>MOST OP Type</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-5e71b934-4b69-4051-90a3-2f446b7ffd72"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-a4abec12-b71a-4459-843d-8bde7d20d03f" OID="id-a4abec12-b71a-4459-843d-8bde7d20d03f" PARAM-CLASS="COM">
+        <SHORT-NAME>MOST_TOPType</SHORT-NAME>
+        <LONG-NAME>MOST tester OP Type</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-5e71b934-4b69-4051-90a3-2f446b7ffd72"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-648c2dbb-c2fb-48d0-9d4f-7ca4a6f820b1" OID="id-648c2dbb-c2fb-48d0-9d4f-7ca4a6f820b1" PARAM-CLASS="BUSTYPE">
+        <SHORT-NAME>TL_BLOCKSIZE_MAX</SHORT-NAME>
+        <LONG-NAME>maximum data block size for a specific bus</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>65535</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d995f9ea-f602-47bb-b39d-c12d9313eb29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-648c2dbb-c2fc-48d0-9d4f-7ca4a6f820b1" OID="id-648c2dbb-c2fc-48d0-9d4f-7ca4a6f820b1" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>TA_PREPROC</SHORT-NAME>
+        <LONG-NAME>TA category preprocessing handler</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>65535</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d995f9ea-f602-47bb-b39d-c12d9313eb29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-648c2dbb-c2fd-48d0-9d4f-7ca4a6f820b1" OID="id-648c2dbb-c2fd-48d0-9d4f-7ca4a6f820b1" PARAM-CLASS="ECU-PROPERTY">
+        <SHORT-NAME>TA_POSTPROC</SHORT-NAME>
+        <LONG-NAME>TA category postprocessing handler</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>65535</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-d995f9ea-f602-47bb-b39d-c12d9313eb29"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-806b652e-8e9e-4bf2-b4c6-73d80267ccc0" OID="id-806b652e-8e9e-4bf2-b4c6-73d80267ccc0" PARAM-CLASS="TIMING">
+        <SHORT-NAME>P2_MAX_RX</SHORT-NAME>
+        <LONG-NAME>maximum execution time</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1800000</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-fa07f5d0-bb14-4cb1-b4d0-b6064daa0389"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-bab3f114-c1d2-41bc-82f8-ac975e1b3e64" OID="id-bab3f114-c1d2-41bc-82f8-ac975e1b3e64" PARAM-CLASS="TIMING">
+        <SHORT-NAME>P2_MAX_EXTENSION</SHORT-NAME>
+        <LONG-NAME>P2 extension time (functional)</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>200</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-fa07f5d0-bb14-4cb1-b4d0-b6064daa0389"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-65654cb6-1311-4846-b639-d9f88a573fb8" OID="id-65654cb6-1311-4846-b639-d9f88a573fb8" PARAM-CLASS="COM">
+        <SHORT-NAME>CCM_FlexRay_TxSlotId</SHORT-NAME>
+        <LONG-NAME>FlexRay TxSlotID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>147</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-95d78acd-50d3-48e9-82b3-cd62c14fed1b"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-74e82d1f-68ef-4079-8784-864143347e70" OID="id-74e82d1f-68ef-4079-8784-864143347e70" PARAM-CLASS="COM">
+        <SHORT-NAME>CCM_FlexRay_TxSlotIdFC</SHORT-NAME>
+        <LONG-NAME>FlexRay TxSlotID FlowControl</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-95d78acd-50d3-48e9-82b3-cd62c14fed1b"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-139edafe-0f61-4fcb-ae1f-78a9b27fff78" OID="id-139edafe-0f61-4fcb-ae1f-78a9b27fff78" PARAM-CLASS="COM">
+        <SHORT-NAME>CCM_FlexRay_RxSlotId</SHORT-NAME>
+        <LONG-NAME>FlexRay RxSlotID</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>0</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-95d78acd-50d3-48e9-82b3-cd62c14fed1b"/>
+      </COMPARAM>
+      <COMPARAM CPTYPE="OPTIONAL" DISPLAY-LEVEL="1" ID="id-88108cff-373f-4a25-b02b-46bb02e8dd25" OID="id-88108cff-373f-4a25-b02b-46bb02e8dd25" PARAM-CLASS="COM">
+        <SHORT-NAME>CCM_BusType</SHORT-NAME>
+        <LONG-NAME>FlexRay bus type</LONG-NAME>
+        <PHYSICAL-DEFAULT-VALUE>1</PHYSICAL-DEFAULT-VALUE>
+        <DATA-OBJECT-PROP-REF ID-REF="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3"/>
+      </COMPARAM>
+    </COMPARAMS>
+    <DATA-OBJECT-PROPS>
+      <DATA-OBJECT-PROP ID="id-5c3f6e84-4750-4a79-b8da-822300549b5e" OID="id-5c3f6e84-4750-4a79-b8da-822300549b5e">
+        <SHORT-NAME>SynchronisationJumpWidth</SHORT-NAME>
+        <LONG-NAME>SynchronisationJumpWidth</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>4</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>4</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-8f74b1b1-cc91-4278-9c0d-6bb9f90b263f" OID="id-8f74b1b1-cc91-4278-9c0d-6bb9f90b263f">
+        <SHORT-NAME>Samples</SHORT-NAME>
+        <LONG-NAME>Samples</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">1-Sample</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">3-Sample</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-9df079f8-c0e9-4361-bc5f-0d2bc5158b87" OID="id-9df079f8-c0e9-4361-bc5f-0d2bc5158b87">
+        <SHORT-NAME>Interface</SHORT-NAME>
+        <LONG-NAME>Interface</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">Highspeed Interface</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>2</LOWER-LIMIT>
+                <UPPER-LIMIT>2</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">Lowspeed Interface</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-8ab474c9-708e-4773-8ced-0340335600ba" OID="id-8ab474c9-708e-4773-8ced-0340335600ba">
+        <SHORT-NAME>Baudrate</SHORT-NAME>
+        <LONG-NAME>Baudrate</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>1200000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>1200000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-74cf0297-e421-4fe3-b6b4-7fbfd58692bb" OID="id-74cf0297-e421-4fe3-b6b4-7fbfd58692bb">
+        <SHORT-NAME>BitSamplePoint</SHORT-NAME>
+        <LONG-NAME>BitSamplePoint</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>16</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-603592a1-fb82-4860-b4b6-f053f5424c4d" OID="id-603592a1-fb82-4860-b4b6-f053f5424c4d">
+        <SHORT-NAME>TesterPresentMessage</SHORT-NAME>
+        <LONG-NAME>TesterPresentMessage</LONG-NAME>
+        <DESC>
+          <p>Tester present message</p>
+        </DESC>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>7</MAX-LENGTH>
+          <MIN-LENGTH>1</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-85230cad-94f7-4857-ae2d-9b2a41b34782" OID="id-85230cad-94f7-4857-ae2d-9b2a41b34782">
+        <SHORT-NAME>TesterPresentRespReq</SHORT-NAME>
+        <LONG-NAME>TesterPresentRespReq</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-42d1ebf2-f434-45bf-b80f-0449bf086fe9" OID="id-42d1ebf2-f434-45bf-b80f-0449bf086fe9">
+        <SHORT-NAME>S3</SHORT-NAME>
+        <LONG-NAME>S3</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-ca3bf579-b44b-4726-b14d-eab551dad575" OID="id-ca3bf579-b44b-4726-b14d-eab551dad575">
+        <SHORT-NAME>TesterPresentHandling</SHORT-NAME>
+        <LONG-NAME>TesterPresentHandling</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-e59ace6f-62f3-4904-bc17-caaaabd134a8" OID="id-e59ace6f-62f3-4904-bc17-caaaabd134a8">
+        <SHORT-NAME>AddressExtension</SHORT-NAME>
+        <LONG-NAME>AddressExtension</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="HEX"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>255</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>255</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-406305fd-3c62-4c48-a3a9-1dbd6ff3fc5a" OID="id-406305fd-3c62-4c48-a3a9-1dbd6ff3fc5a">
+        <SHORT-NAME>ADDRESSING_SCHEME_DOP</SHORT-NAME>
+        <LONG-NAME>AddressingScheme</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">normal</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">extended</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>2</LOWER-LIMIT>
+                <UPPER-LIMIT>2</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="2">normal send - extended receive</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>3</LOWER-LIMIT>
+                <UPPER-LIMIT>3</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="3">extended send - normal receive</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-d116927a-fe93-4723-803e-1c8e73b55bac" OID="id-d116927a-fe93-4723-803e-1c8e73b55bac">
+        <SHORT-NAME>RequestAddressingMode</SHORT-NAME>
+        <LONG-NAME>RequestAddressingMode</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">Physical Initialization</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>2</LOWER-LIMIT>
+                <UPPER-LIMIT>2</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">Functional Initialization</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-9cfe83ab-b454-4107-8d95-4cfc3e265319" OID="id-9cfe83ab-b454-4107-8d95-4cfc3e265319">
+        <SHORT-NAME>ResponseRequired</SHORT-NAME>
+        <LONG-NAME>ResponseRequired</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">not required</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">required</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>2</LOWER-LIMIT>
+                <UPPER-LIMIT>2</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="2">not required for Start/Stop</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-a23a67cc-8b66-47d6-9eaf-d3dbd81d920b" OID="id-a23a67cc-8b66-47d6-9eaf-d3dbd81d920b">
+        <SHORT-NAME>Blocksize</SHORT-NAME>
+        <LONG-NAME>Blocksize</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>255</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>255</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-539b573d-475f-4515-ad2f-d2c3e0163a8f" OID="id-539b573d-475f-4515-ad2f-d2c3e0163a8f">
+        <SHORT-NAME>RC78Handling</SHORT-NAME>
+        <LONG-NAME>RC78Handling</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>65500</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-b41b0e8c-2688-4be5-ab13-5bca42b01345" OID="id-b41b0e8c-2688-4be5-ab13-5bca42b01345">
+        <SHORT-NAME>RC21Handling</SHORT-NAME>
+        <LONG-NAME>RC21Handling</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>65500</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-81c9cf5f-08c0-40bc-9bb6-053dc0e9d9b0" OID="id-81c9cf5f-08c0-40bc-9bb6-053dc0e9d9b0">
+        <SHORT-NAME>NumberOfWaitFrames</SHORT-NAME>
+        <LONG-NAME>NumberOfWaitFrames</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>65500</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-94bba967-4f81-4a7d-b4bd-a33007104291" OID="id-94bba967-4f81-4a7d-b4bd-a33007104291">
+        <SHORT-NAME>CANFrameFillerByte</SHORT-NAME>
+        <LONG-NAME>CANFrameFillerByte</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="HEX"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>255</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>255</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-cab29910-29c5-4b29-aea2-8ef77b761d34" OID="id-cab29910-29c5-4b29-aea2-8ef77b761d34">
+        <SHORT-NAME>FillerByteHandling</SHORT-NAME>
+        <LONG-NAME>FillerByteHandling</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">disabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">enabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-4f0593c1-f859-4fa6-bce9-0af9b37c56c9" OID="id-4f0593c1-f859-4fa6-bce9-0af9b37c56c9">
+        <SHORT-NAME>ForceNotAckToComError</SHORT-NAME>
+        <LONG-NAME>ForceNotAckToComError</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">disabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">enabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-7f74b93b-071d-457f-9fd0-9f5270932b6f" OID="id-7f74b93b-071d-457f-9fd0-9f5270932b6f">
+        <SHORT-NAME>PhysicalRequestCANID</SHORT-NAME>
+        <LONG-NAME>PhysicalRequestCANID</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>4</MAX-LENGTH>
+          <MIN-LENGTH>4</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-d53b0053-27e4-47b2-9e6e-30a957e3bb4c" OID="id-d53b0053-27e4-47b2-9e6e-30a957e3bb4c">
+        <SHORT-NAME>PhysicalResponseCANID</SHORT-NAME>
+        <LONG-NAME>PhysicalResponseCANID</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>4</MAX-LENGTH>
+          <MIN-LENGTH>4</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-8931185c-a1cf-473e-8ade-0f66c8a5e681" OID="id-8931185c-a1cf-473e-8ade-0f66c8a5e681">
+        <SHORT-NAME>FunctionalRequestCANID</SHORT-NAME>
+        <LONG-NAME>FunctionalRequestCANID</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>4</MAX-LENGTH>
+          <MIN-LENGTH>4</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-e5b80090-8152-49a4-8b7a-7e0b8114b8dd" OID="id-e5b80090-8152-49a4-8b7a-7e0b8114b8dd">
+        <SHORT-NAME>FunctionalCANIDTable</SHORT-NAME>
+        <LONG-NAME>FunctionalCANIDTable</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>800</MAX-LENGTH>
+          <MIN-LENGTH>8</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-ea28793f-c621-4ac0-b57f-12777026ba53" OID="id-ea28793f-c621-4ac0-b57f-12777026ba53">
+        <SHORT-NAME>Stmin</SHORT-NAME>
+        <LONG-NAME>Stmin</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>255</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>255</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-00055734-b60c-40b0-a07c-375e55ab5a50" OID="id-00055734-b60c-40b0-a07c-375e55ab5a50">
+        <SHORT-NAME>RC78CompletionTimeout</SHORT-NAME>
+        <LONG-NAME>RC78CompletionTimeout</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>65500</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-f69fda69-2530-4f42-86e9-d74284d07d29" OID="id-f69fda69-2530-4f42-86e9-d74284d07d29">
+        <SHORT-NAME>Bs</SHORT-NAME>
+        <LONG-NAME>Bs</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-b11f2b8a-9751-4d12-a80b-320d07cbd095" OID="id-b11f2b8a-9751-4d12-a80b-320d07cbd095">
+        <SHORT-NAME>Br</SHORT-NAME>
+        <LONG-NAME>Br</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-a0dff03f-9ea6-4d19-a442-fc9bdf0128e5" OID="id-a0dff03f-9ea6-4d19-a442-fc9bdf0128e5">
+        <SHORT-NAME>Cs</SHORT-NAME>
+        <LONG-NAME>Cs</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-d404fc06-da6e-4a7e-a0cc-4ab25fc2bb8f" OID="id-d404fc06-da6e-4a7e-a0cc-4ab25fc2bb8f">
+        <SHORT-NAME>Cr</SHORT-NAME>
+        <LONG-NAME>Cr</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-f6c17503-278e-4c0d-9b91-47c6d4982ac7" OID="id-f6c17503-278e-4c0d-9b91-47c6d4982ac7">
+        <SHORT-NAME>P3min</SHORT-NAME>
+        <LONG-NAME>P3min</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>0</LOWER-LIMIT>
+              <UPPER-LIMIT>10000</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-6d4527c4-7df1-4f68-8008-98b45d167c86" OID="id-6d4527c4-7df1-4f68-8008-98b45d167c86">
+        <SHORT-NAME>P2max</SHORT-NAME>
+        <LONG-NAME>P2max</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+          <SCALE-CONSTRS>
+            <SCALE-CONSTR VALIDITY="VALID">
+              <SHORT-LABEL>Value OK</SHORT-LABEL>
+              <LOWER-LIMIT>1</LOWER-LIMIT>
+              <UPPER-LIMIT>65500</UPPER-LIMIT>
+            </SCALE-CONSTR>
+          </SCALE-CONSTRS>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-20c7aacc-b054-4400-b443-837f2ec617d6" OID="id-20c7aacc-b054-4400-b443-837f2ec617d6">
+        <SHORT-NAME>PeriodicUUDTCANID</SHORT-NAME>
+        <LONG-NAME>PeriodicUUDTCANID</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>4</MAX-LENGTH>
+          <MIN-LENGTH>4</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-992cde03-29fd-4248-97a9-23b91090404c" OID="id-992cde03-29fd-4248-97a9-23b91090404c">
+        <SHORT-NAME>PeriodicResponseMsgType</SHORT-NAME>
+        <LONG-NAME>PeriodicResponseMsgType</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">Response Msg Type 1</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>2</LOWER-LIMIT>
+                <UPPER-LIMIT>2</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">Response Msg Type 2</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-854db1f2-4e04-4861-9043-7a55f38d894b" OID="id-854db1f2-4e04-4861-9043-7a55f38d894b">
+        <SHORT-NAME>P2Star</SHORT-NAME>
+        <LONG-NAME>P2*</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>65500</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-1f59a12a-0708-48d5-9fbb-6428a31e814f" OID="id-1f59a12a-0708-48d5-9fbb-6428a31e814f">
+        <SHORT-NAME>StminExtended</SHORT-NAME>
+        <LONG-NAME>StminExtended</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>900</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-78df3e9d-e120-4077-bf48-b52bd07b051a"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-b3d93b0e-20ab-405f-a888-0e12d283035d" OID="id-b3d93b0e-20ab-405f-a888-0e12d283035d">
+        <SHORT-NAME>RC21CompletionTimeout</SHORT-NAME>
+        <LONG-NAME>RC21CompletionTimeout</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-f0e09405-9d62-46db-9ca5-2e5e3294b70d" OID="id-f0e09405-9d62-46db-9ca5-2e5e3294b70d">
+        <SHORT-NAME>RS21RequestTime</SHORT-NAME>
+        <LONG-NAME>RS21RequestTime</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>10000</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+        <UNIT-REF ID-REF="id-9146e68e-da13-434d-ace9-f10e77eda093"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-eae3dafd-3a91-4df7-a873-4dc5cf0f3d9e" OID="id-eae3dafd-3a91-4df7-a873-4dc5cf0f3d9e">
+        <SHORT-NAME>StminHandling</SHORT-NAME>
+        <LONG-NAME>StminHandling</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-INVERSE-VALUE>
+                  <V>0</V>
+                </COMPU-INVERSE-VALUE>
+                <COMPU-CONST>
+                  <VT TI="0">Stmin</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-INVERSE-VALUE>
+                  <V>1</V>
+                </COMPU-INVERSE-VALUE>
+                <COMPU-CONST>
+                  <VT TI="1">StminExtended</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>1</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-36b2d87a-f1e6-4053-b54d-30b233727b3c" OID="id-36b2d87a-f1e6-4053-b54d-30b233727b3c">
+        <SHORT-NAME>BOOLEAN_1BIT_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>BOOLEAN_1BIT_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>1</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>1</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3" OID="id-43329531-d8cc-4ad3-a5f7-d9b8448447d3">
+        <SHORT-NAME>BYTE_1BYTE_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>BYTE_1BYTE_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>8</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-51d5ef00-92ec-441a-8d1f-241d9f478016" OID="id-51d5ef00-92ec-441a-8d1f-241d9f478016">
+        <SHORT-NAME>DATARATE_4BYTE_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>DATARATE_4BYTE_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <UNIT-REF ID-REF="id-7c7ade3f-69fd-41d7-8c74-095f982b9e64"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-5aa74407-2013-4805-8c4f-6d42d6e0915c" OID="id-5aa74407-2013-4805-8c4f-6d42d6e0915c">
+        <SHORT-NAME>BUS_DOP</SHORT-NAME>
+        <LONG-NAME>BUS</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_INT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>8</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_INT32"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-5dd1bdc0-0211-44f4-ab6b-9a6259a4db0a" OID="id-5dd1bdc0-0211-44f4-ab6b-9a6259a4db0a">
+        <SHORT-NAME>TCPIP_ADDRESS_DOP</SHORT-NAME>
+        <LONG-NAME>IP address</LONG-NAME>
+        <DESC>
+          <p>IP address as numerical value</p>
+        </DESC>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_BYTEFIELD" TERMINATION="END-OF-PDU" xsi:type="MIN-MAX-LENGTH-TYPE">
+          <MAX-LENGTH>16</MAX-LENGTH>
+          <MIN-LENGTH>4</MIN-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_BYTEFIELD"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-2a6144dd-d53a-493c-a0dd-6d28bf56ab22" OID="id-2a6144dd-d53a-493c-a0dd-6d28bf56ab22">
+        <SHORT-NAME>TCPIP_PORT_DOP</SHORT-NAME>
+        <LONG-NAME>IP port</LONG-NAME>
+        <DESC>
+          <p>IP port</p>
+        </DESC>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>16</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>1</LOWER-LIMIT>
+          <UPPER-LIMIT>65535</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-55a544c0-b590-4afc-b5db-445fddeebd94" OID="id-55a544c0-b590-4afc-b5db-445fddeebd94">
+        <SHORT-NAME>TCPIP_PROTOCOL_DOP</SHORT-NAME>
+        <LONG-NAME>IPProtocol</LONG-NAME>
+        <DESC>
+          <p>IP protocol version</p>
+        </DESC>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">IPv4</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">IPv6</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>1</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-99646218-10d6-41a2-b7d4-15d0d8523a92" OID="id-99646218-10d6-41a2-b7d4-15d0d8523a92">
+        <SHORT-NAME>TCPIP_IPSEC_DOP</SHORT-NAME>
+        <LONG-NAME>IPSec</LONG-NAME>
+        <DESC>
+          <p>IPSec flag</p>
+        </DESC>
+        <COMPU-METHOD>
+          <CATEGORY>TEXTTABLE</CATEGORY>
+          <COMPU-INTERNAL-TO-PHYS>
+            <COMPU-SCALES>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>0</LOWER-LIMIT>
+                <UPPER-LIMIT>0</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="0">disabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+              <COMPU-SCALE>
+                <LOWER-LIMIT>1</LOWER-LIMIT>
+                <UPPER-LIMIT>1</UPPER-LIMIT>
+                <COMPU-CONST>
+                  <VT TI="1">enabled</VT>
+                </COMPU-CONST>
+              </COMPU-SCALE>
+            </COMPU-SCALES>
+          </COMPU-INTERNAL-TO-PHYS>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>1</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UNICODE2STRING"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-5e71b934-4b69-4051-90a3-2f446b7ffd72" OID="id-5e71b934-4b69-4051-90a3-2f446b7ffd72">
+        <SHORT-NAME>4BIT_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>4BIT_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>4</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>15</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-d47f6e09-4ea7-4e00-aaee-053d1f8ac9b1" OID="id-d47f6e09-4ea7-4e00-aaee-053d1f8ac9b1">
+        <SHORT-NAME>12BIT_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>12BIT_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>12</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+        <INTERNAL-CONSTR>
+          <LOWER-LIMIT>0</LOWER-LIMIT>
+          <UPPER-LIMIT>4095</UPPER-LIMIT>
+        </INTERNAL-CONSTR>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-d995f9ea-f602-47bb-b39d-c12d9313eb29" OID="id-d995f9ea-f602-47bb-b39d-c12d9313eb29">
+        <SHORT-NAME>2BYTE_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>2BYTE_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>16</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-fa07f5d0-bb14-4cb1-b4d0-b6064daa0389" OID="id-fa07f5d0-bb14-4cb1-b4d0-b6064daa0389">
+        <SHORT-NAME>4BYTE_IDENTICAL_DOP</SHORT-NAME>
+        <LONG-NAME>4BYTE_IDENTICAL</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>32</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32" DISPLAY-RADIX="DEC"/>
+      </DATA-OBJECT-PROP>
+      <DATA-OBJECT-PROP ID="id-95d78acd-50d3-48e9-82b3-cd62c14fed1b" OID="id-95d78acd-50d3-48e9-82b3-cd62c14fed1b">
+        <SHORT-NAME>FLEXRAY_SLOTID_DOP</SHORT-NAME>
+        <LONG-NAME>FlexRay SlotID</LONG-NAME>
+        <COMPU-METHOD>
+          <CATEGORY>IDENTICAL</CATEGORY>
+        </COMPU-METHOD>
+        <DIAG-CODED-TYPE BASE-DATA-TYPE="A_UINT32" xsi:type="STANDARD-LENGTH-TYPE">
+          <BIT-LENGTH>16</BIT-LENGTH>
+        </DIAG-CODED-TYPE>
+        <PHYSICAL-TYPE BASE-DATA-TYPE="A_UINT32"/>
+      </DATA-OBJECT-PROP>
+    </DATA-OBJECT-PROPS>
+    <UNIT-SPEC>
+      <UNITS>
+        <UNIT ID="id-d13fcc3a-6ba4-4831-85fc-690764fbd976" OID="id-d13fcc3a-6ba4-4831-85fc-690764fbd976">
+          <SHORT-NAME>S</SHORT-NAME>
+          <LONG-NAME>second</LONG-NAME>
+          <DISPLAY-NAME>s</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>1</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-0ec03324-3122-4e5f-9140-c148f70a8192"/>
+        </UNIT>
+        <UNIT ID="id-9581a57a-d605-4aa8-b586-9ebb763a7dd4" OID="id-9581a57a-d605-4aa8-b586-9ebb763a7dd4">
+          <SHORT-NAME>BAUD</SHORT-NAME>
+          <LONG-NAME>baud</LONG-NAME>
+          <DISPLAY-NAME>baud</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>1</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-bdad7c0b-3c4f-4d82-a0d8-7bd9b91949b2"/>
+        </UNIT>
+        <UNIT ID="id-9146e68e-da13-434d-ace9-f10e77eda093" OID="id-9146e68e-da13-434d-ace9-f10e77eda093">
+          <SHORT-NAME>MS</SHORT-NAME>
+          <LONG-NAME>millisecond</LONG-NAME>
+          <DISPLAY-NAME>ms</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>0.001</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-0ec03324-3122-4e5f-9140-c148f70a8192"/>
+        </UNIT>
+        <UNIT ID="id-145e451d-fc58-42ed-a386-975bd797efed" OID="id-145e451d-fc58-42ed-a386-975bd797efed">
+          <SHORT-NAME>100US</SHORT-NAME>
+          <LONG-NAME>100 microseconds</LONG-NAME>
+          <DISPLAY-NAME>100 us</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>0.0001</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-0ec03324-3122-4e5f-9140-c148f70a8192"/>
+        </UNIT>
+        <UNIT ID="id-78df3e9d-e120-4077-bf48-b52bd07b051a" OID="id-78df3e9d-e120-4077-bf48-b52bd07b051a">
+          <SHORT-NAME>US</SHORT-NAME>
+          <LONG-NAME>1 microsecond</LONG-NAME>
+          <DISPLAY-NAME>us</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>1E-006</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-0ec03324-3122-4e5f-9140-c148f70a8192"/>
+        </UNIT>
+        <UNIT ID="id-7c7ade3f-69fd-41d7-8c74-095f982b9e64" OID="id-7c7ade3f-69fd-41d7-8c74-095f982b9e64">
+          <SHORT-NAME>BYTE_PER_S</SHORT-NAME>
+          <LONG-NAME>Byte per second</LONG-NAME>
+          <DISPLAY-NAME>Byte/s</DISPLAY-NAME>
+          <FACTOR-SI-TO-UNIT>1</FACTOR-SI-TO-UNIT>
+          <OFFSET-SI-TO-UNIT>0</OFFSET-SI-TO-UNIT>
+          <PHYSICAL-DIMENSION-REF ID-REF="id-14c5567f-f69d-42a8-8996-626b548766e8"/>
+        </UNIT>
+      </UNITS>
+      <PHYSICAL-DIMENSIONS>
+        <PHYSICAL-DIMENSION ID="id-0ec03324-3122-4e5f-9140-c148f70a8192" OID="id-0ec03324-3122-4e5f-9140-c148f70a8192">
+          <SHORT-NAME>SECOND</SHORT-NAME>
+          <LONG-NAME>second</LONG-NAME>
+          <TIME-EXP>1</TIME-EXP>
+        </PHYSICAL-DIMENSION>
+        <PHYSICAL-DIMENSION ID="id-bdad7c0b-3c4f-4d82-a0d8-7bd9b91949b2" OID="id-bdad7c0b-3c4f-4d82-a0d8-7bd9b91949b2">
+          <SHORT-NAME>BAUD</SHORT-NAME>
+          <LONG-NAME>baud</LONG-NAME>
+          <TIME-EXP>-1</TIME-EXP>
+        </PHYSICAL-DIMENSION>
+        <PHYSICAL-DIMENSION ID="id-14c5567f-f69d-42a8-8996-626b548766e8" OID="id-14c5567f-f69d-42a8-8996-626b548766e8">
+          <SHORT-NAME>FREQUENCY</SHORT-NAME>
+          <LONG-NAME>frequency</LONG-NAME>
+          <TIME-EXP>-1</TIME-EXP>
+        </PHYSICAL-DIMENSION>
+      </PHYSICAL-DIMENSIONS>
+    </UNIT-SPEC>
+  </COMPARAM-SPEC>
+
+</ODX>
