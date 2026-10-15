@@ -1,4 +1,5 @@
 """Lecture de zones binaires : aucune identification sémantique des tables ECU."""
+
 import hashlib
 import io
 import math
@@ -15,6 +16,8 @@ def archive_kind(data):
         return "zip"
     if data.startswith(b"Rar!\x1a\x07"):
         return "rar"
+    if data.startswith(b"7z\xbc\xaf\x27\x1c"):
+        return "7z"
     return "binary"
 
 
@@ -47,7 +50,14 @@ def read_archive(data, selected=None):
                     if info.is_dir():
                         continue
                     readable = not (info.flag_bits & 1) and 0 < info.file_size <= MAX_BYTES
-                    entries.append({"id": index, "name": info.filename, "size_bytes": info.file_size, "readable": readable})
+                    entries.append(
+                        {
+                            "id": index,
+                            "name": info.filename,
+                            "size_bytes": info.file_size,
+                            "readable": readable,
+                        }
+                    )
                     if selected == index:
                         if not readable:
                             raise ValueError("Fichier chiffré, vide ou supérieur à 16 Mo.")
@@ -60,7 +70,9 @@ def read_archive(data, selected=None):
         try:
             import libarchive
         except (ImportError, OSError) as error:
-            raise ValueError("Lecture RAR disponible dans Docker avec libarchive installé.") from error
+            raise ValueError(
+                "Lecture RAR/7z disponible dans Docker avec libarchive installé."
+            ) from error
         try:
             with libarchive.memory_reader(data) as archive:
                 for index, entry in enumerate(archive):
@@ -73,7 +85,9 @@ def read_archive(data, selected=None):
                     pathname = entry.pathname
                     if isinstance(pathname, bytes):
                         pathname = pathname.decode("utf-8", errors="replace")
-                    entries.append({"id": index, "name": pathname, "size_bytes": size, "readable": readable})
+                    entries.append(
+                        {"id": index, "name": pathname, "size_bytes": size, "readable": readable}
+                    )
                     if selected == index:
                         if not readable:
                             raise ValueError("Fichier vide ou supérieur à 16 Mo.")
@@ -84,7 +98,9 @@ def read_archive(data, selected=None):
                             chunks.extend(block)
                         content, name = bytes(chunks), pathname
         except libarchive.exception.ArchiveError as error:
-            raise ValueError("Archive RAR illisible, chiffrée ou compression non prise en charge.") from error
+            raise ValueError(
+                "Archive RAR/7z illisible, chiffrée ou compression non prise en charge."
+            ) from error
     if selected is not None and content is None:
         raise ValueError("Fichier introuvable dans l’archive.")
     if content is not None and len(content) > MAX_BYTES:
@@ -126,17 +142,36 @@ def decode_region(data, settings):
         bias = float(settings.get("bias", 0))
     except (ValueError, TypeError):
         raise ValueError("Facteur et décalage : nombres finis attendus.")
-    if not math.isfinite(factor) or not math.isfinite(bias) or abs(factor) > 1e9 or abs(bias) > 1e12:
+    if (
+        not math.isfinite(factor)
+        or not math.isfinite(bias)
+        or abs(factor) > 1e9
+        or abs(bias) > 1e12
+    ):
         raise ValueError("Échelle invalide.")
     fmt = ("<" if endian == "little" else ">") + TYPES[dtype]
     width = struct.calcsize(fmt)
     end = offset + rows * columns * width
     if end > len(data):
-        raise ValueError("La sélection dépasse la fin du fichier. Réduisez les dimensions ou l’adresse.")
+        raise ValueError(
+            "La sélection dépasse la fin du fichier. Réduisez les dimensions ou l’adresse."
+        )
     raw = [value[0] for value in struct.iter_unpack(fmt, data[offset:end])]
     values = [value * factor + bias if math.isfinite(value) else None for value in raw]
-    return {"offset": offset, "end_offset": end, "word_bytes": width, "rows": rows, "columns": columns,
-            "dtype": dtype, "endian": endian, "factor": factor, "bias": bias,
-            "size_bytes": len(data), "source_sha256": hashlib.sha256(data).hexdigest(),
-            "values": values, "matrix": [values[i * columns:(i + 1) * columns] for i in range(rows)],
-            "hex": data[offset:min(end, offset + 256)].hex(" "), "interpretation": "manual_binary_view"}
+    return {
+        "offset": offset,
+        "end_offset": end,
+        "word_bytes": width,
+        "rows": rows,
+        "columns": columns,
+        "dtype": dtype,
+        "endian": endian,
+        "factor": factor,
+        "bias": bias,
+        "size_bytes": len(data),
+        "source_sha256": hashlib.sha256(data).hexdigest(),
+        "values": values,
+        "matrix": [values[i * columns : (i + 1) * columns] for i in range(rows)],
+        "hex": data[offset : min(end, offset + 256)].hex(" "),
+        "interpretation": "manual_binary_view",
+    }

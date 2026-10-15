@@ -1,10 +1,18 @@
 import os
 import re
+
 import gridfs
-from pymongo import MongoClient, ASCENDING
+from pymongo import ASCENDING, MongoClient
+from pymongo.errors import PyMongoError
 from redis import Redis
 from redis.exceptions import RedisError, WatchError
-from pymongo.errors import PyMongoError
+
+from .assets import classify_asset
+from .vehicles import VERSION as VEHICLE_VERSION
+from .vehicles import infer_vehicle
+
+CATALOG_PAGE_SIZE = 50
+SYNC_ATTEMPTS = 5
 
 
 class Storage:
@@ -15,11 +23,17 @@ class Storage:
 
     @classmethod
     def from_env(cls):
-        mongo = MongoClient(os.getenv("MONGO_URL", "mongodb://localhost:27017"),
-                            serverSelectionTimeoutMS=2000, connectTimeoutMS=2000)
-        redis = Redis.from_url(os.getenv("REDIS_URL", "redis://localhost:6379/0"),
-                               decode_responses=True, socket_timeout=2,
-                               socket_connect_timeout=2)
+        mongo = MongoClient(
+            os.getenv("MONGO_URL", "mongodb://localhost:27017"),
+            serverSelectionTimeoutMS=2000,
+            connectTimeoutMS=2000,
+        )
+        redis = Redis.from_url(
+            os.getenv("REDIS_URL", "redis://localhost:6379/0"),
+            decode_responses=True,
+            socket_timeout=2,
+            socket_connect_timeout=2,
+        )
         return cls(mongo["mapgarage"], redis)
 
     def ensure_indexes(self):
@@ -55,25 +69,34 @@ class Storage:
     def pending_cartos(self):
         return list(self.db.cartos.find({"redis_synced": False}, {"_id": 0}).limit(100))
 
-    def sync_carto(self, carto):
+    def _publish_once(self, marker, event, conflict_message):
         # WATCH + MULTI : événement et marqueur de déduplication écrits atomiquement.
         # Une panne après EXEC reste récupérable sans créer un second événement.
-        marker = "mapgarage:carto:" + carto["id"] + ":created"
-        for attempt in range(5):
+        for attempt in range(SYNC_ATTEMPTS):
             with self.redis.pipeline() as pipe:
                 try:
                     pipe.watch(marker)
                     if not pipe.exists(marker):
                         pipe.multi()
-                        pipe.xadd("mapgarage:events", {"type": "carto_created",
-                                  "carto_id": carto["id"], "name": carto["name"],
-                                  "created_at": carto["created_at"]})
+                        pipe.xadd("mapgarage:events", event)
                         pipe.set(marker, "1")
                         pipe.execute()
                     break
                 except WatchError:
-                    if attempt == 4:
-                        raise RedisError("Synchronisation concurrente, nouvel essai nécessaire")
+                    if attempt == SYNC_ATTEMPTS - 1:
+                        raise RedisError(conflict_message)
+
+    def sync_carto(self, carto):
+        self._publish_once(
+            "mapgarage:carto:" + carto["id"] + ":created",
+            {
+                "type": "carto_created",
+                "carto_id": carto["id"],
+                "name": carto["name"],
+                "created_at": carto["created_at"],
+            },
+            "Synchronisation concurrente, nouvel essai nécessaire",
+        )
         self.db.cartos.update_one({"id": carto["id"]}, {"$set": {"redis_synced": True}})
 
     def comments(self, carto_id):
@@ -83,8 +106,15 @@ class Storage:
     def add_comment(self, carto_id, comment):
         with self.redis.pipeline(transaction=True) as pipe:
             pipe.xadd("mapgarage:comments:" + carto_id, comment)
-            pipe.xadd("mapgarage:events", {"type": "comment_added", "carto_id": carto_id,
-                      "author": comment["author"], "created_at": comment["created_at"]})
+            pipe.xadd(
+                "mapgarage:events",
+                {
+                    "type": "comment_added",
+                    "carto_id": carto_id,
+                    "author": comment["author"],
+                    "created_at": comment["created_at"],
+                },
+            )
             return pipe.execute()[0]
 
     def insert_ecu(self, stream, metadata):
@@ -93,8 +123,9 @@ class Storage:
             return False
         blob_id = self.files.put(stream, filename=metadata["filename"], metadata={"sha256": digest})
         try:
-            result = self.db.ecu_maps.update_one({"_id": digest},
-                      {"$setOnInsert": {**metadata, "file_id": blob_id}}, upsert=True)
+            result = self.db.ecu_maps.update_one(
+                {"_id": digest}, {"$setOnInsert": {**metadata, "file_id": blob_id}}, upsert=True
+            )
         except Exception:
             self.files.delete(blob_id)
             raise
@@ -114,7 +145,11 @@ class Storage:
         filters = {}
         if query:
             pattern = {"$regex": re.escape(query), "$options": "i"}
-            filters["$or"] = [{"filename": pattern}, {"source_group": pattern}, {"source_path": pattern}]
+            filters["$or"] = [
+                {"filename": pattern},
+                {"source_group": pattern},
+                {"source_path": pattern},
+            ]
         if read_type:
             filters["read_type"] = read_type
         if make:
@@ -122,51 +157,84 @@ class Storage:
         if model:
             filters["vehicle_model"] = model
         total = self.db.ecu_maps.count_documents(filters)
-        records = list(self.db.ecu_maps.find(filters, {"_id": 0, "file_id": 0})
-                       .sort("filename", 1).skip((page - 1) * 50).limit(50))
-        return {"items": records, "total": total, "page": page, "page_size": 50}
+        records = list(
+            self.db.ecu_maps.find(filters, {"_id": 0, "file_id": 0})
+            .sort("filename", 1)
+            .skip((page - 1) * CATALOG_PAGE_SIZE)
+            .limit(CATALOG_PAGE_SIZE)
+        )
+        return {"items": records, "total": total, "page": page, "page_size": CATALOG_PAGE_SIZE}
 
     def ecu_stats(self):
-        groups = list(self.db.ecu_maps.aggregate([
-            {"$group": {"_id": "$read_type", "count": {"$sum": 1}, "bytes": {"$sum": "$size_bytes"}}}
-        ]))
-        return {"count": sum(g["count"] for g in groups), "total_bytes": sum(g["bytes"] for g in groups),
-                "read_types": {g["_id"]: g["count"] for g in groups}}
+        groups = list(
+            self.db.ecu_maps.aggregate(
+                [
+                    {
+                        "$group": {
+                            "_id": "$read_type",
+                            "count": {"$sum": 1},
+                            "bytes": {"$sum": "$size_bytes"},
+                        }
+                    }
+                ]
+            )
+        )
+        return {
+            "count": sum(g["count"] for g in groups),
+            "total_bytes": sum(g["bytes"] for g in groups),
+            "read_types": {g["_id"]: g["count"] for g in groups},
+        }
 
     def pending_ecu(self):
-        return list(self.db.ecu_maps.find({"redis_synced": False}, {"_id": 0, "file_id": 0}).limit(100))
+        return list(
+            self.db.ecu_maps.find({"redis_synced": False}, {"_id": 0, "file_id": 0}).limit(100)
+        )
 
     def sync_ecu(self, record):
-        marker = "mapgarage:ecu:" + record["id"] + ":imported"
-        for attempt in range(5):
-            with self.redis.pipeline() as pipe:
-                try:
-                    pipe.watch(marker)
-                    if not pipe.exists(marker):
-                        pipe.multi()
-                        pipe.xadd("mapgarage:events", {"type": "ecu_imported", "ecu_id": record["id"],
-                                  "filename": record["filename"], "read_type": record["read_type"],
-                                  "size_bytes": str(record["size_bytes"]), "created_at": record["created_at"]})
-                        pipe.set(marker, "1")
-                        pipe.execute()
-                    break
-                except WatchError:
-                    if attempt == 4:
-                        raise RedisError("Import concurrent, réessayer")
+        self._publish_once(
+            "mapgarage:ecu:" + record["id"] + ":imported",
+            {
+                "type": "ecu_imported",
+                "ecu_id": record["id"],
+                "filename": record["filename"],
+                "read_type": record["read_type"],
+                "size_bytes": str(record["size_bytes"]),
+                "created_at": record["created_at"],
+            },
+            "Import concurrent, réessayer",
+        )
         self.db.ecu_maps.update_one({"_id": record["id"]}, {"$set": {"redis_synced": True}})
 
     def index_vehicles(self):
-        from .vehicles import infer_vehicle
         count = 0
-        for record in self.db.ecu_maps.find({"vehicle_index_version": {"$ne": 1}}):
+        for record in self.db.ecu_maps.find({"vehicle_index_version": {"$ne": VEHICLE_VERSION}}):
             self.db.ecu_maps.update_one({"_id": record["_id"]}, {"$set": infer_vehicle(record)})
             count += 1
         return count
 
+    def index_ecu_formats(self):
+        count = 0
+        for record in self.db.ecu_maps.find({}):
+            stream = self.files.get(record["file_id"])
+            try:
+                fields = classify_asset(record["filename"], stream.read(64), record["size_bytes"])
+            finally:
+                stream.close()
+            if any(record.get(key) != value for key, value in fields.items()):
+                self.db.ecu_maps.update_one({"_id": record["_id"]}, {"$set": fields})
+                count += 1
+        return count
+
+
+
     def vehicle_options(self, make=""):
         field = "vehicle_model" if make else "vehicle_make"
         match = {"vehicle_make": make} if make else {"vehicle_make": {"$exists": True}}
-        groups = self.db.ecu_maps.aggregate([
-            {"$match": match}, {"$group": {"_id": "$" + field, "count": {"$sum": 1}}}, {"$sort": {"_id": 1}}
-        ])
+        groups = self.db.ecu_maps.aggregate(
+            [
+                {"$match": match},
+                {"$group": {"_id": "$" + field, "count": {"$sum": 1}}},
+                {"$sort": {"_id": 1}},
+            ]
+        )
         return [{"name": item["_id"], "count": item["count"]} for item in groups if item["_id"]]

@@ -1,11 +1,16 @@
 import hashlib
 import io
 import json
+
 from redis.exceptions import ConnectionError
 
 
 def upload(client, headers, data=b"ecu-map" * 100, read_type="obd"):
-    return client.post("/api/ecu", data={"file": (io.BytesIO(data), "lecture.ori"), "read_type": read_type}, headers=headers)
+    return client.post(
+        "/api/ecu",
+        data={"file": (io.BytesIO(data), "lecture.ori"), "read_type": read_type},
+        headers=headers,
+    )
 
 
 def test_ecu_upload_gridfs_redis_download_and_dedup(context):
@@ -41,8 +46,10 @@ def test_catalog_filters_and_pagination(context):
 def test_ecu_redis_failure_recovers(context, monkeypatch):
     _, client, store, headers = context
     original = store.sync_ecu
+
     def fail(record):
         raise ConnectionError("test outage")
+
     monkeypatch.setattr(store, "sync_ecu", fail)
     response = upload(client, headers)
     assert response.status_code == 202
@@ -69,7 +76,23 @@ def make_manifest(tmp_path, data):
     file = tmp_path / "read.bin"
     file.write_bytes(data)
     manifest = tmp_path / "manifest.json"
-    manifest.write_text(json.dumps({"files": [{"sample_path": "read.bin", "path": "OBD/read.bin", "read_type": "obd", "source_group": "OBD", "sha256": hashlib.sha256(data).hexdigest(), "size_bytes": len(data)}]}), encoding="utf-8")
+    manifest.write_text(
+        json.dumps(
+            {
+                "files": [
+                    {
+                        "sample_path": "read.bin",
+                        "path": "OBD/read.bin",
+                        "read_type": "obd",
+                        "source_group": "OBD",
+                        "sha256": hashlib.sha256(data).hexdigest(),
+                        "size_bytes": len(data),
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
     return manifest
 
 
@@ -79,10 +102,10 @@ def test_cli_import_verifies_checksum_and_is_idempotent(context, tmp_path):
     runner = app.test_cli_runner()
     first = runner.invoke(args=["import-ecu", "--manifest", str(manifest)])
     assert first.exit_code == 0, first.output
-    assert '\"created\": 1' in first.output
+    assert '"created": 1' in first.output
     second = runner.invoke(args=["import-ecu", "--manifest", str(manifest)])
     assert second.exit_code == 0
-    assert '\"duplicates\": 1' in second.output
+    assert '"duplicates": 1' in second.output
     assert store.db.ecu_blobs.files.count_documents({}) == 1
     (tmp_path / "read.bin").write_bytes(b"BAD" * 256)
     invalid = runner.invoke(args=["import-ecu", "--manifest", str(manifest)])
@@ -105,4 +128,28 @@ def test_json_limit_and_page_assets(context):
     _, client, _, headers = context
     assert "Bibliothèque de cartographies" in client.get("/").text
     assert client.get("/static/app.js").status_code == 200
-    assert client.post("/api/cartos", data="x" * 300000, content_type="application/json", headers=headers).status_code == 413
+    assert (
+        client.post(
+            "/api/cartos", data="x" * 300000, content_type="application/json", headers=headers
+        ).status_code
+        == 413
+    )
+
+
+def test_format_index_restores_metadata_without_changing_content_or_events(context):
+    app, client, store, headers = context
+    data = b"ASAP2_VERSION " * 100
+    response = client.post(
+        "/api/ecu", data={"file": (io.BytesIO(data), "description.a2l")}, headers=headers
+    )
+    digest = response.json["id"]
+    store.db.ecu_maps.update_one(
+        {"_id": digest}, {"$unset": {"asset_type": "", "viewer_available": "", "asset_notice": ""}}
+    )
+    runner = app.test_cli_runner()
+    result = runner.invoke(args=["index-ecu-formats"])
+    assert result.exit_code == 0 and '"indexed": 1' in result.output
+    assert store.get_ecu(digest)["viewer_available"] is False
+    assert store.open_ecu(digest).read() == data
+    assert store.redis.xlen("mapgarage:events") == 1
+    assert '"indexed": 0' in runner.invoke(args=["index-ecu-formats"]).output

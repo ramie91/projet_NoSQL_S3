@@ -1,8 +1,98 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="csrf-token" content="{{ csrf_token }}"><title>MapGarage — Marques et modèles</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"><script defer src="{{ url_for('static', filename='vehicles.js') }}"></script></head>
-<body><header><a class="brand" href="/">M↗ <strong>MAP<span>GARAGE</span></strong></a><nav class="site-nav"><a href="/">Atelier</a><a href="/vehicles" class="active" aria-current="page">Marques & modèles</a></nav></header>
-<main><section class="intro"><div><p class="eyebrow">LA BIBLIOTHÈQUE, PAR VÉHICULE.</p><h1>Une marque.<br>Un modèle. Vos lectures.</h1><p class="muted">Retrouvez les fichiers de votre véhicule dans le mappack.</p></div><div class="intro-badge"><span class="badge-number">02 /</span><span>MARQUE → MODÈLE<br>LECTURES ECU</span></div></section>
-<div id="vehicle-notice" role="status" class="vehicle-notice" hidden></div>
-<section class="panel"><div class="panel-heading"><h2>Choisir un véhicule</h2><span class="tag">CLASSEMENT PAR NOM / DOSSIER</span></div><p class="small muted">Le classement est déduit des noms et des dossiers du mappack. Les références ambiguës restent dans « non identifié ».</p><form id="vehicle-form" class="vehicle-filters"><label>Marque<select id="vehicle-make"><option value="">Toutes les marques</option></select></label><label>Modèle<select id="vehicle-model" disabled><option value="">Choisissez une marque</option></select></label><label>Lecture<select id="vehicle-reading"><option value="">Tous les types</option><option value="full_bdm">Full BDM indiqué</option><option value="bdm">BDM indiqué</option><option value="obd">OBD indiqué</option><option value="unspecified">Non précisée</option></select></label><label>Recherche<input id="vehicle-search" placeholder="Nom, version, référence ECU…" maxlength="100"></label><button type="submit">Rechercher ↗</button></form></section>
-<section class="panel vehicle-results"><div class="panel-heading"><div><p class="eyebrow">LES FICHIERS DU VÉHICULE</p><h2 id="vehicle-title">Toutes les lectures</h2></div><span id="vehicle-total" class="tag">…</span></div><div class="table-scroll"><table class="ecu-table"><thead><tr><th>Fichier</th><th>Marque / modèle</th><th>Lecture</th><th>Taille</th><th></th></tr></thead><tbody id="vehicle-list"></tbody></table></div><div class="pagination"><span id="vehicle-page" class="small muted"></span><button id="vehicle-prev" class="secondary" disabled>← Précédent</button><button id="vehicle-next" class="secondary" disabled>Suivant →</button></div></section>
-<footer><span>MAPGARAGE / PROJET NOSQL</span><a href="/">Retour à l’atelier ↗</a></footer></main></body></html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content="{{ csrf_token }}" />
+    <title>MapGarage — Marques et modèles</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script defer src="{{ url_for('static', filename='vehicles.js') }}"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        >M↗ <strong>MAP<span>GARAGE</span></strong></a
+      >
+      <nav class="site-nav">
+        <a href="/">Atelier</a
+        ><a href="/vehicles" class="active" aria-current="page">Marques & modèles</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">LA BIBLIOTHÈQUE, PAR VÉHICULE.</p>
+          <h1>Une marque.<br />Un modèle. Vos lectures.</h1>
+          <p class="muted">Retrouvez les fichiers de votre véhicule dans le mappack.</p>
+        </div>
+        <div class="intro-badge">
+          <span class="badge-number">02 /</span><span>MARQUE → MODÈLE<br />LECTURES ECU</span>
+        </div>
+      </section>
+      <div id="vehicle-notice" role="status" class="vehicle-notice" hidden></div>
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Choisir un véhicule</h2>
+          <span class="tag">CLASSEMENT PAR NOM / DOSSIER</span>
+        </div>
+        <p class="small muted">
+          Le classement est déduit des noms et des dossiers du mappack. Les références ambiguës
+          restent dans « non identifié ».
+        </p>
+        <form id="vehicle-form" class="vehicle-filters">
+          <label
+            >Marque<select id="vehicle-make">
+              <option value="">Toutes les marques</option>
+            </select></label
+          ><label
+            >Modèle<select id="vehicle-model" disabled>
+              <option value="">Choisissez une marque</option>
+            </select></label
+          ><label
+            >Lecture<select id="vehicle-reading">
+              <option value="">Tous les types</option>
+              <option value="full_bdm">Full BDM indiqué</option>
+              <option value="bdm">BDM indiqué</option>
+              <option value="obd">OBD indiqué</option>
+              <option value="unspecified">Non précisée</option>
+            </select></label
+          ><label
+            >Recherche<input
+              id="vehicle-search"
+              placeholder="Nom, version, référence ECU…"
+              maxlength="100" /></label
+          ><button type="submit">Rechercher ↗</button>
+        </form>
+      </section>
+      <section class="panel vehicle-results">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">LES FICHIERS DU VÉHICULE</p>
+            <h2 id="vehicle-title">Toutes les lectures</h2>
+          </div>
+          <span id="vehicle-total" class="tag">…</span>
+        </div>
+        <div class="table-scroll">
+          <table class="ecu-table">
+            <thead>
+              <tr>
+                <th>Fichier</th>
+                <th>Marque / modèle</th>
+                <th>Lecture</th>
+                <th>Taille</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="vehicle-list"></tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <span id="vehicle-page" class="small muted"></span
+          ><button id="vehicle-prev" class="secondary" disabled>← Précédent</button
+          ><button id="vehicle-next" class="secondary" disabled>Suivant →</button>
+        </div>
+      </section>
+      <footer><span>MAPGARAGE / PROJET NOSQL</span><a href="/">Retour à l’atelier ↗</a></footer>
+    </main>
+  </body>
+</html>

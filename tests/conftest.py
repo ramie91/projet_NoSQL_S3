@@ -1,8 +1,10 @@
 import re
+
 import fakeredis
 import mongomock
 import mongomock.gridfs
 import pytest
+
 from mapgarage import create_app
 from mapgarage.storage import Storage
 
@@ -21,7 +23,16 @@ def context():
 
 @pytest.fixture
 def payload():
-    return {"name": "Référence", "make": "VW", "model": "Golf", "year": 2020,
-            "engine": "2.0 TSI", "version": "v1", "description": "Démo",
-            "points": [{"rpm": 4000, "torque_nm": 300, "power_hp": 171},
-                       {"rpm": 2000, "torque_nm": 250, "power_hp": 71}]}
+    return {
+        "name": "Référence",
+        "make": "VW",
+        "model": "Golf",
+        "year": 2020,
+        "engine": "2.0 TSI",
+        "version": "v1",
+        "description": "Démo",
+        "points": [
+            {"rpm": 4000, "torque_nm": 300, "power_hp": 171},
+            {"rpm": 2000, "torque_nm": 250, "power_hp": 71},
+        ],
+    }

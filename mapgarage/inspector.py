@@ -1,5 +1,7 @@
 from flask import Blueprint, current_app, jsonify, render_template, request
-from .binary import MAX_BYTES, read_archive, member_id, decode_region
+
+from .assets import classify_asset
+from .binary import MAX_BYTES, decode_region, member_id, read_archive
 from .ecu import validate_id
 
 bp = Blueprint("inspector", __name__)
@@ -11,6 +13,8 @@ def source(digest):
     record = store.get_ecu(digest)
     if not record:
         return None, None
+    if record.get("viewer_available") is False:
+        raise ValueError(record["asset_notice"])
     stream = store.open_ecu(digest)
     try:
         data = stream.read(MAX_BYTES + 1)
@@ -47,12 +51,12 @@ def region(digest):
     archive = read_archive(data, member_id(request.args.get("member")))
     if archive["content"] is None:
         raise ValueError("Sélectionnez d’abord un fichier dans l’archive.")
+    name = archive["member_name"] or record["filename"]
+    asset = classify_asset(name, archive["content"][:64], len(archive["content"]))
+    if not asset["viewer_available"]:
+        raise ValueError(asset["asset_notice"])
     result = decode_region(archive["content"], request.args)
     result["member_name"] = archive["member_name"]
     result["container_sha256"] = digest
-    name = archive["member_name"] or record["filename"]
-    if name.lower().endswith((".bdmtogo", ".ols", ".kp")):
-        result["format_notice"] = "Nom associé à un format WinOLS/BDM propriétaire : affichage des octets du conteneur, sans conversion en image ECU ni import de définitions."
-    else:
-        result["format_notice"] = None
+    result["format_notice"] = None
     return jsonify(result)
