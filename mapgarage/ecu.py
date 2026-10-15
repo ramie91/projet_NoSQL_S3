@@ -7,6 +7,7 @@ from flask import Blueprint, current_app, jsonify, request, send_file
 from redis.exceptions import RedisError
 
 from .assets import classify_asset
+from .identification import identify
 from .vehicles import infer_vehicle
 
 bp = Blueprint("ecu", __name__)
@@ -63,6 +64,7 @@ def describe(
     }
     record.update(infer_vehicle(record))
     record.update(classify_asset(filename, header, size))
+    record["ecu_identity"] = identify(stream, record)
     return record
 
 

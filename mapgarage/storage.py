@@ -1,5 +1,6 @@
 import os
 import re
+from collections import Counter
 
 import gridfs
 from pymongo import ASCENDING, MongoClient
@@ -8,6 +9,9 @@ from redis import Redis
 from redis.exceptions import RedisError, WatchError
 
 from .assets import classify_asset
+from .identification import VERSION as IDENTITY_VERSION
+from .identification import identify
+from .performance import estimate
 from .vehicles import VERSION as VEHICLE_VERSION
 from .vehicles import infer_vehicle
 
@@ -225,7 +229,62 @@ class Storage:
                 count += 1
         return count
 
+    def identify_ecu(self, refresh=False):
+        query = {} if refresh else {"ecu_identity.version": {"$ne": IDENTITY_VERSION}}
+        count = 0
+        for record in self.db.ecu_maps.find(query):
+            stream = self.files.get(record["file_id"])
+            try:
+                identity = identify(stream, record)
+            finally:
+                stream.close()
+            self.db.ecu_maps.update_one(
+                {"_id": record["_id"]}, {"$set": {"ecu_identity": identity}}
+            )
+            count += 1
+        records = list(self.db.ecu_maps.find({}, {"file_id": 0}))
+        return {
+            "indexed": count,
+            "statuses": dict(Counter(r["ecu_identity"]["status"] for r in records)),
+            "families_found": sum(bool(r["ecu_identity"]["family"]) for r in records),
+            "with_references": sum(bool(r["ecu_identity"]["references"]) for r in records),
+            "theoretical_curves": sum(estimate(r) is not None for r in records),
+        }
 
+    def related_ecu_definitions(self, record):
+        values = {
+            item["value"]
+            for item in record.get("ecu_identity", {}).get("references", [])
+            if item["kind"]
+            in {
+                "software_reference",
+                "software_declared",
+                "bosch_reference",
+                "vag_reference",
+                "a2l_epk",
+            }
+        }
+        if not values:
+            return []
+        records = self.db.ecu_maps.find(
+            {
+                "_id": {"$ne": record["id"]},
+                "asset_type": "definition",
+                "ecu_identity.references.value": {"$in": sorted(values)},
+            },
+            {"file_id": 0},
+        ).limit(10)
+        return [
+            {
+                "id": r["id"],
+                "filename": r["filename"],
+                "shared_references": sorted(
+                    values & {item["value"] for item in r["ecu_identity"]["references"]}
+                ),
+                "compatibility_verified": False,
+            }
+            for r in records
+        ]
 
     def vehicle_options(self, make=""):
         field = "vehicle_model" if make else "vehicle_make"

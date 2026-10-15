@@ -11,6 +11,13 @@ from .ecu import MAX_IMPORT_FILE, describe
 
 
 def register_cli(app):
+    @app.cli.command("identify-ecu")
+    @click.option("--refresh", is_flag=True, help="Relire aussi les fiches déjà identifiées.")
+    def identify_ecu(refresh):
+        """Identifier les familles et références ECU par indices, sans modifier les contenus."""
+        click.echo(
+            json.dumps(current_app.extensions["storage"].identify_ecu(refresh), ensure_ascii=False)
+        )
 
     @app.cli.command("index-ecu-formats")
     def index_ecu_formats():

@@ -10,6 +10,7 @@ from pymongo.errors import PyMongoError
 from redis.exceptions import RedisError
 from werkzeug.exceptions import RequestEntityTooLarge
 
+from .analysis import bp as analysis_bp
 from .cli import register_cli
 from .ecu import bp as ecu_bp
 from .inspector import bp as inspector_bp
@@ -36,7 +37,7 @@ def create_app(storage=None, testing=False):
         if storage is None
         else None,
     )
-    for blueprint in (ecu_bp, inspector_bp):
+    for blueprint in (ecu_bp, inspector_bp, analysis_bp):
         app.register_blueprint(blueprint)
     register_cli(app)
 

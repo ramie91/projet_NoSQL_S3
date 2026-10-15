@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content="{{ csrf_token }}" />
+    <title>MapGarage — Identification ECU et courbes théoriques</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script defer src="{{ url_for('static', filename='analysis.js') }}"></script>
+  </head>
+  <body data-ecu-id="{{ record.id }}">
+    <header>
+      <a class="brand" href="/"
+        >M↗ <strong>MAP<span>GARAGE</span></strong></a
+      >
+      <nav class="site-nav">
+        <a href="/">Atelier</a><a href="/vehicles">Marques & modèles</a
+        ><span class="active">Identification ECU</span>
+      </nav>
+    </header>
+    <main>
+      <section class="intro inspector-intro">
+        <div>
+          <p class="eyebrow">IDENTIFIER · SOURCER · ESTIMER</p>
+          <h1 id="identity-title">Identification ECU</h1>
+          <p class="muted">{{ record.filename }}</p>
+          <p class="small muted">{{ record.vehicle_make }} · {{ record.vehicle_model }}</p>
+        </div>
+        <a class="button-link" href="/api/ecu/{{ record.id }}/download"
+          >Télécharger l’original ↗</a
+        >
+      </section>
+      <div id="analysis-notice" class="vehicle-notice" role="status" hidden></div>
+      <section class="panel ecu-detail">
+        <div class="panel-heading">
+          <h2>Identité et références</h2>
+          <span id="identity-status" class="tag">Analyse…</span>
+        </div>
+        <dl id="identity-summary"></dl>
+        <p id="identity-scan" class="small muted"></p>
+        <p class="small muted">
+          Les références trouvées sont des indices. Une famille ECU peut équiper plusieurs moteurs ;
+          leur présence ne garantit ni le véhicule ni la compatibilité d’une définition.
+        </p>
+        <details>
+          <summary>Voir les preuves et leurs emplacements</summary>
+          <div id="identity-evidence" class="table-scroll"></div>
+        </details>
+        <h3>Définitions partageant une référence</h3>
+        <div id="related-definitions" class="small muted"></div>
+        {% if record.viewer_available %}
+        <p><a class="table-link" href="/ecu/{{ record.id }}">Explorer les octets en 2D/3D ↗</a></p>
+        {% endif %}
+      </section>
+      <section class="panel performance-panel">
+        <div class="panel-heading">
+          <h2>Puissance et couple théoriques</h2>
+          <span class="tag">ESTIMATION · NON MESURÉE</span>
+        </div>
+        <div class="interpretation-note">
+          <strong>La courbe réelle n’est pas contenue directement dans le fichier ECU.</strong>
+          <p>
+            Cette vue simule une forme de courbe à partir de valeurs nominales et d’hypothèses
+            affichées. Elle ne calcule pas les gains d’un stage et ne remplace pas une mesure
+            moteur. Une référence constructeur décrit une version de véhicule, sans valider son
+            association au firmware.
+          </p>
+        </div>
+        <p id="curve-basis" class="small muted"></p>
+        <ul id="curve-assumptions" class="small muted"></ul>
+        <p id="curve-source" class="small"></p>
+        <div class="performance-plots">
+          <div>
+            <h3>Puissance · ch (PS)</h3>
+            <div id="power-plot" class="chart"><p class="empty">Aucune courbe disponible.</p></div>
+          </div>
+          <div>
+            <h3>Couple · Nm</h3>
+            <div id="torque-plot" class="chart">
+              <p class="empty">Renseignez les caractéristiques nominales ci-dessous.</p>
+            </div>
+          </div>
+        </div>
+        <p id="curve-summary" class="small muted"></p>
+        <p class="small muted">P(kW) = T(Nm) × régime × 2π / 60 000 · 1 ch (PS) = 0,73549875 kW</p>
+        <button id="export-performance" class="secondary" disabled>
+          Exporter la simulation et sa provenance en JSON
+        </button>
+        <div id="reference-section" class="simulation-form" hidden>
+          <h3>Référence constructeur candidate</h3>
+          <p id="reference-notice" class="small muted"></p>
+          <label>Version à confirmer<select id="engine-reference"></select></label
+          ><button id="apply-reference" class="secondary" type="button">
+            Simuler cette référence
+          </button>
+        </div>
+        <details class="simulation-form">
+          <summary>Renseigner ou ajuster les caractéristiques nominales</summary>
+          <form id="performance-form" class="region-form">
+            <label
+              >Puissance maximale · kW<input
+                name="power_kw"
+                type="number"
+                min="1"
+                max="1500"
+                step="any"
+                required /></label
+            ><label
+              >Couple maximal · Nm<input
+                name="torque_nm"
+                type="number"
+                min="1"
+                max="5000"
+                step="any"
+                required /></label
+            ><label
+              >Début du plateau de couple · tr/min<input
+                name="torque_start_rpm"
+                type="number"
+                value="2500"
+                required /></label
+            ><label
+              >Fin du plateau de couple · tr/min<input
+                name="torque_end_rpm"
+                type="number"
+                value="4000"
+                required /></label
+            ><label
+              >Début de puissance maximale · tr/min<input
+                name="power_rpm"
+                type="number"
+                value="6000"
+                required /></label
+            ><label
+              >Fin de puissance maximale · tr/min<input
+                name="power_end_rpm"
+                type="number"
+                value="6000"
+                required /></label
+            ><label
+              >Régime minimum · tr/min<input
+                name="rpm_min"
+                type="number"
+                value="1000"
+                required /></label
+            ><label
+              >Régime maximum · tr/min<input
+                name="rpm_max"
+                type="number"
+                value="7000"
+                required /></label
+            ><button type="submit">Simuler avec ces hypothèses</button>
+          </form>
+          <p class="small muted">
+            La simulation reste une prévisualisation ; l’export JSON conserve les paramètres et le
+            SHA-256 du fichier associé.
+          </p>
+        </details>
+      </section>
+      <footer>
+        <span>MAPGARAGE / IDENTIFICATION PAR INDICES</span
+        ><a href="/vehicles">Retour au catalogue ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

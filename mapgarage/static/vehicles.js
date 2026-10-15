@@ -72,6 +72,18 @@ async function loadFiles() {
       download = element("a", "Télécharger ↗");
     download.href = `/api/ecu/${record.id}/download`;
     download.className = "table-link";
+    const analysis = element("a", "ID ECU & courbes théoriques");
+    analysis.href = `/ecu/${record.id}/analysis`;
+    analysis.className = "table-link";
+    action.append(analysis, element("br"));
+    name.append(
+      element(
+        "small",
+        record.ecu_identity?.family
+          ? `ECU probable : ${record.ecu_identity.family}`
+          : "ECU non identifié",
+      ),
+    );
     if (record.viewer_available !== false) {
       const view = element("a", "Ouvrir le visualiseur");
       view.href = `/ecu/${record.id}`;

@@ -1,0 +1,18 @@
+{
+  "count": 243,
+  "families": 183,
+  "with_references": 101,
+  "automatic_theoretical_curves": 22,
+  "http_simulation_with_fresh_csrf_session": true,
+  "statuses": {
+    "probable": 108,
+    "unknown": 47,
+    "supported_by_content": 75,
+    "conflict": 13
+  },
+  "scanner_version": 3,
+  "all_curves_theoretical": true,
+  "firmware_performance_decoding": false,
+  "tests_passed": 95,
+  "browser_visual_validation": false
+}

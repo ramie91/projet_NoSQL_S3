@@ -479,6 +479,8 @@ async function showEcu(id) {
   ])
     metadata.append(el("dt", label), el("dd", value));
   if (data.asset_notice) metadata.append(el("dt", "Utilisation"), el("dd", data.asset_notice));
+  metadata.append(el("dt", "ECU probable"), el("dd", data.ecu_identity?.family || "Non identifié"));
+  $("#ecu-analysis").href = `/ecu/${id}/analysis`;
   $("#ecu-header").textContent = data.header_hex;
   $("#ecu-download").href = `/api/ecu/${id}/download`;
   $("#ecu-inspect").href = `/ecu/${id}`;

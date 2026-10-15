@@ -814,3 +814,38 @@ footer a:hover {
     font-size: 28px;
   }
 }
+.performance-panel {
+  margin-top: 24px;
+}
+.performance-plots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.performance-plots .chart {
+  min-height: 200px;
+}
+.simulation-form {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+.simulation-form summary {
+  color: var(--accent);
+  cursor: pointer;
+}
+.simulation-form select {
+  max-width: 620px;
+  margin-bottom: 16px;
+}
+#identity-evidence {
+  margin: 18px 0;
+}
+#curve-assumptions {
+  padding-left: 20px;
+}
+@media (max-width: 850px) {
+  .performance-plots {
+    grid-template-columns: 1fr;
+  }
+}
