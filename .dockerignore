@@ -4,7 +4,9 @@ __pycache__
 .pytest_cache
 .ruff_cache
 node_modules
-.env
+.env*
+.secrets
+*_accessKeys.csv
 tests
 work
 data

@@ -84,4 +84,4 @@ loginctl show-user "$USER" -p Linger
 podman compose -f compose.podman.yaml ps
 ```
 
-La sonde `/health` doit renvoyer `{"mongodb":true,"redis":true}`. Le catalogue importé doit contenir 243 fichiers pour 999 999 641 octets. Les scripts `check_stack.py` et `check_inspector.py` vérifient également les téléchargements, la déduplication et une zone binaire réelle.
+La sonde `/health` doit renvoyer `{"mongodb":true,"redis":true}` et également `"s3":true` lorsque S3 est configuré. Le catalogue importé doit contenir 243 fichiers pour 999 999 641 octets. Les scripts `check_stack.py` et `check_inspector.py` vérifient également les téléchargements, la déduplication et une zone binaire réelle. Voir la procédure [S3 avec secours GridFS](S3_STORAGE.md) pour externaliser les contenus.

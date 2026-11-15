@@ -19,7 +19,7 @@ def check(base_url, manifest_path=None):
         return opener.open(base_url + path, timeout=20).read()
 
     health = json.loads(get("/health"))
-    assert health == {"mongodb": True, "redis": True}, health
+    assert health.get("mongodb") and health.get("redis") and all(health.values()), health
     page = get("/").decode()
     token = re.search(r'name="csrf-token" content="([^"]+)"', page).group(1)
     if manifest_path:

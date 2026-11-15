@@ -148,7 +148,7 @@ def upload():
         return jsonify(
             id=metadata["id"],
             pending=True,
-            message="Fichier sauvegardé dans MongoDB ; événement Redis en attente.",
+            message="Fichier sauvegardé ; événement Redis en attente.",
         ), 202
     from . import socketio
 

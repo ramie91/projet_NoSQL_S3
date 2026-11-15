@@ -11,6 +11,28 @@ from .ecu import MAX_IMPORT_FILE, describe
 
 
 def register_cli(app):
+    @app.cli.command("migrate-ecu-s3")
+    @click.option("--limit", type=click.IntRange(min=1), default=None)
+    @click.option("--dry-run", is_flag=True, help="Afficher la sélection sans écrire dans S3.")
+    def migrate_ecu_s3(limit, dry_run):
+        """Copier vers S3, vérifier les SHA-256 puis basculer les lectures ; conserver GridFS."""
+
+        def progress(count):
+            if count and count % 25 == 0:
+                click.echo(f"{count} fichiers copiés et vérifiés")
+
+        result = current_app.extensions["storage"].migrate_ecu_to_s3(
+            limit=limit, dry_run=dry_run, progress=progress
+        )
+        click.echo(json.dumps(result))
+
+    @app.cli.command("restore-gridfs-copies")
+    @click.option("--dry-run", is_flag=True)
+    def restore_gridfs_copies(dry_run):
+        """Rétablir les lectures depuis les copies GridFS conservées, sans supprimer S3."""
+        result = current_app.extensions["storage"].restore_gridfs_copies(dry_run=dry_run)
+        click.echo(json.dumps(result))
+
     @app.cli.command("identify-ecu")
     @click.option("--refresh", is_flag=True, help="Relire aussi les fiches déjà identifiées.")
     def identify_ecu(refresh):
@@ -37,7 +59,7 @@ def register_cli(app):
     )
     @click.option("--limit", type=click.IntRange(min=1), default=None)
     def import_ecu(manifest_path, limit):
-        """Importer les fichiers vérifiés d'un manifeste dans MongoDB/GridFS et Redis."""
+        """Importer les fichiers vérifiés dans le stockage configuré et indexer MongoDB/Redis."""
         manifest_path = manifest_path.resolve()
         base = manifest_path.parent
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))

@@ -12,18 +12,26 @@ from .assets import classify_asset
 from .identification import VERSION as IDENTITY_VERSION
 from .identification import identify
 from .performance import estimate
+from .s3 import BlobStorageError, S3Blobs, verify_stream
 from .vehicles import VERSION as VEHICLE_VERSION
 from .vehicles import infer_vehicle
 
 CATALOG_PAGE_SIZE = 50
 SYNC_ATTEMPTS = 5
+PUBLIC_ECU_FIELDS = {"_id": 0, "file_id": 0, "blob_storage": 0}
 
 
 class Storage:
-    def __init__(self, database, redis_client):
+    def __init__(self, database, redis_client, *, s3=None, blob_backend="gridfs"):
+        if blob_backend not in {"gridfs", "s3"}:
+            raise ValueError("ECU_STORAGE_BACKEND doit être gridfs ou s3.")
+        if blob_backend == "s3" and s3 is None:
+            raise ValueError("Le stockage S3 doit être configuré.")
         self.db = database
         self.redis = redis_client
         self.files = gridfs.GridFS(database, collection="ecu_blobs")
+        self.s3 = s3
+        self.blob_backend = blob_backend
 
     @classmethod
     def from_env(cls):
@@ -38,12 +46,15 @@ class Storage:
             socket_timeout=2,
             socket_connect_timeout=2,
         )
-        return cls(mongo["mapgarage"], redis)
+        backend = os.getenv("ECU_STORAGE_BACKEND", "gridfs").strip().lower()
+        s3 = S3Blobs.from_env() if backend == "s3" or os.getenv("S3_BUCKET", "").strip() else None
+        return cls(mongo["mapgarage"], redis, s3=s3, blob_backend=backend)
 
     def ensure_indexes(self):
         self.db.cartos.create_index([("id", ASCENDING)], unique=True)
         self.db.cartos.create_index([("redis_synced", ASCENDING)])
         self.db.ecu_maps.create_index([("redis_synced", ASCENDING)])
+        self.db.ecu_maps.create_index([("blob_storage.backend", ASCENDING)])
         self.db.ecu_maps.create_index([("read_type", ASCENDING), ("filename", ASCENDING)])
         self.db.ecu_maps.create_index([("vehicle_make", ASCENDING), ("vehicle_model", ASCENDING)])
 
@@ -58,6 +69,12 @@ class Storage:
             status["redis"] = bool(self.redis.ping())
         except RedisError:
             pass
+        if self.s3 is not None:
+            status["s3"] = self.s3.health()
+        elif status["mongodb"] and self.db.ecu_maps.count_documents(
+            {"blob_storage.backend": "s3"}, limit=1
+        ):
+            status["s3"] = False
         return status
 
     def insert_carto(self, data):
@@ -125,25 +142,97 @@ class Storage:
         digest = metadata["id"]
         if self.db.ecu_maps.find_one({"_id": digest}):
             return False
-        blob_id = self.files.put(stream, filename=metadata["filename"], metadata={"sha256": digest})
+        blob_id = None
+        if self.blob_backend == "s3":
+            pointer = {"blob_storage": self.s3.put(stream, metadata)}
+        else:
+            blob_id = self.files.put(
+                stream, filename=metadata["filename"], metadata={"sha256": digest}
+            )
+            pointer = {"file_id": blob_id}
         try:
             result = self.db.ecu_maps.update_one(
-                {"_id": digest}, {"$setOnInsert": {**metadata, "file_id": blob_id}}, upsert=True
+                {"_id": digest}, {"$setOnInsert": {**metadata, **pointer}}, upsert=True
             )
         except Exception:
-            self.files.delete(blob_id)
+            if blob_id is not None:
+                self.files.delete(blob_id)
             raise
         if result.upserted_id is None:
-            self.files.delete(blob_id)
+            if blob_id is not None:
+                self.files.delete(blob_id)
             return False
         return True
 
     def get_ecu(self, digest):
-        return self.db.ecu_maps.find_one({"_id": digest}, {"_id": 0, "file_id": 0})
+        return self.db.ecu_maps.find_one({"_id": digest}, PUBLIC_ECU_FIELDS)
+
+    def _open_record(self, record):
+        location = record.get("blob_storage", {})
+        if location.get("backend") == "s3":
+            if self.s3 is None:
+                raise BlobStorageError("Le stockage S3 de ce fichier doit être configuré.")
+            return self.s3.open(location)
+        return self.files.get(record["file_id"])
 
     def open_ecu(self, digest):
         record = self.db.ecu_maps.find_one({"_id": digest})
-        return self.files.get(record["file_id"]) if record else None
+        return self._open_record(record) if record else None
+
+    def migrate_ecu_to_s3(self, *, limit=None, dry_run=False, progress=None):
+        if self.s3 is None:
+            raise ValueError("Renseignez S3_BUCKET avant la migration.")
+        query = {"blob_storage.backend": {"$ne": "s3"}, "file_id": {"$exists": True}}
+        records = self.db.ecu_maps.find(query).sort("_id", 1)
+        if limit is not None:
+            records = records.limit(limit)
+        result = {
+            "migrated": 0,
+            "eligible": 0,
+            "bytes": 0,
+            "dry_run": dry_run,
+            "gridfs_copies_retained": True,
+        }
+        for record in records:
+            result["eligible"] += 1
+            result["bytes"] += record["size_bytes"]
+            if dry_run:
+                continue
+            with self.files.get(record["file_id"]) as source:
+                location = self.s3.put(source, record)
+            self.s3.verify(location)
+            changed = self.db.ecu_maps.update_one(
+                {
+                    "_id": record["_id"],
+                    "file_id": record["file_id"],
+                    "blob_storage.backend": {"$ne": "s3"},
+                },
+                {"$set": {"blob_storage": location}},
+            )
+            result["migrated"] += changed.modified_count
+            if progress:
+                progress(result["migrated"])
+        return result
+
+    def restore_gridfs_copies(self, *, dry_run=False):
+        query = {"blob_storage.backend": "s3", "file_id": {"$exists": True}}
+        result = {"restored": 0, "eligible": 0, "dry_run": dry_run}
+        for record in self.db.ecu_maps.find(query):
+            result["eligible"] += 1
+            if dry_run:
+                continue
+            with self.files.get(record["file_id"]) as source:
+                verify_stream(source, record["sha256"], record["size_bytes"])
+            changed = self.db.ecu_maps.update_one(
+                {
+                    "_id": record["_id"],
+                    "file_id": record["file_id"],
+                    "blob_storage": record["blob_storage"],
+                },
+                {"$unset": {"blob_storage": ""}},
+            )
+            result["restored"] += changed.modified_count
+        return result
 
     def list_ecu(self, query="", read_type="", page=1, make="", model=""):
         filters = {}
@@ -162,7 +251,7 @@ class Storage:
             filters["vehicle_model"] = model
         total = self.db.ecu_maps.count_documents(filters)
         records = list(
-            self.db.ecu_maps.find(filters, {"_id": 0, "file_id": 0})
+            self.db.ecu_maps.find(filters, PUBLIC_ECU_FIELDS)
             .sort("filename", 1)
             .skip((page - 1) * CATALOG_PAGE_SIZE)
             .limit(CATALOG_PAGE_SIZE)
@@ -190,9 +279,7 @@ class Storage:
         }
 
     def pending_ecu(self):
-        return list(
-            self.db.ecu_maps.find({"redis_synced": False}, {"_id": 0, "file_id": 0}).limit(100)
-        )
+        return list(self.db.ecu_maps.find({"redis_synced": False}, PUBLIC_ECU_FIELDS).limit(100))
 
     def sync_ecu(self, record):
         self._publish_once(
@@ -219,7 +306,7 @@ class Storage:
     def index_ecu_formats(self):
         count = 0
         for record in self.db.ecu_maps.find({}):
-            stream = self.files.get(record["file_id"])
+            stream = self._open_record(record)
             try:
                 fields = classify_asset(record["filename"], stream.read(64), record["size_bytes"])
             finally:
@@ -233,7 +320,7 @@ class Storage:
         query = {} if refresh else {"ecu_identity.version": {"$ne": IDENTITY_VERSION}}
         count = 0
         for record in self.db.ecu_maps.find(query):
-            stream = self.files.get(record["file_id"])
+            stream = self._open_record(record)
             try:
                 identity = identify(stream, record)
             finally:

@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "LocateAndCheckBucket",
+      "Effect": "Allow",
+      "Action": ["s3:ListBucket", "s3:GetBucketLocation"],
+      "Resource": "arn:aws:s3:::mapgarage-ecu-20261113-7d9c2a"
+    },
+    {
+      "Sid": "ReadAndWriteImmutableECUFiles",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:GetObjectVersion", "s3:PutObject"],
+      "Resource": "arn:aws:s3:::mapgarage-ecu-20261113-7d9c2a/cartos/*"
+    }
+  ]
+}

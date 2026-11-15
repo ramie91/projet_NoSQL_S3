@@ -14,6 +14,7 @@ from .analysis import bp as analysis_bp
 from .cli import register_cli
 from .ecu import bp as ecu_bp
 from .inspector import bp as inspector_bp
+from .s3 import BlobStorageError
 from .storage import Storage
 from .validation import validate_carto, validate_comment
 
@@ -136,10 +137,11 @@ def create_app(storage=None, testing=False):
 
     @app.errorhandler(PyMongoError)
     @app.errorhandler(RedisError)
+    @app.errorhandler(BlobStorageError)
     def unavailable(error):
         app.logger.error("Stockage indisponible: %s", type(error).__name__)
         return jsonify(
-            error="Une base de données est indisponible. Réessayez dans quelques instants."
+            error="Un service de stockage est indisponible. Réessayez dans quelques instants."
         ), 503
 
     @app.errorhandler(413)

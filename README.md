@@ -2,7 +2,7 @@
 
 Application NoSQL pour archiver des lectures ECU, consulter leurs métadonnées et comparer des courbes moteur de référence.
 
-**Python 3.13 · Flask · Flask-SocketIO · MongoDB/GridFS · Redis Streams**
+**Python 3.13 · Flask · Flask-SocketIO · MongoDB/GridFS · S3 optionnel · Redis Streams**
 
 ## Lancement
 
@@ -60,6 +60,8 @@ Le démarrage a été validé sur Ubuntu 24.04 avec Podman 4.9.3 et `podman-comp
 
 Pour un serveur accessible en HTTP et un démarrage automatique après déconnexion SSH : [déploiement Podman avec systemd et Nginx](docs/PODMAN_SERVER.md).
 
+Pour stocker les cartographies dans un bucket privé avec un accès IAM dédié, migrer les fichiers et conserver les copies GridFS en secours : [installation S3](docs/S3_STORAGE.md). Le stockage GridFS reste utilisé par défaut ; MongoDB et Redis restent nécessaires en mode S3.
+
 ## Fonctionnalités
 
 - Catalogue de fichiers ECU et d'archives, recherche paginée par nom ou provenance, filtres Full BDM / BDM / OBD / non précisé.
@@ -80,10 +82,11 @@ Navigateur : HTML/CSS/JavaScript + client Socket.IO local
                          │ HTTP + Socket.IO
                          ▼
             Flask / Flask-SocketIO / Gunicorn
-                    │                │
-                    ▼                ▼
-           MongoDB + GridFS      Redis Streams + AOF
-          fichiers / métadonnées  événements / commentaires
+              │           │                │
+              ▼           ▼                ▼
+      MongoDB + GridFS   S3 privé     Redis Streams + AOF
+     catalogue / copies  blobs ECU   événements / commentaires
+                         optionnel
 ```
 
 `compose.yaml` orchestre trois conteneurs, avec deux volumes persistants. Les ports des bases ne sont pas publiés. L'application est liée à `127.0.0.1:8000` par défaut.
@@ -92,14 +95,15 @@ Navigateur : HTML/CSS/JavaScript + client Socket.IO local
 | --- | --- |
 | MongoDB `mapgarage.ecu_maps` | Métadonnées, SHA-256 et état de synchronisation des fichiers ECU |
 | MongoDB `ecu_blobs.files` / `ecu_blobs.chunks` | Contenus binaires GridFS |
+| S3 privé, préfixe `cartos/` (optionnel) | Contenus ECU adressés par SHA-256 ; pointeurs conservés dans MongoDB |
 | MongoDB `mapgarage.cartos` | Voiture, version et points de courbes JSON |
 | Redis `mapgarage:events` | Événements `ecu_imported`, `carto_created`, `comment_added` |
 | Redis `mapgarage:comments:<UUID>` | Commentaires des courbes |
 | Redis `mapgarage:ecu:<SHA256>:imported` | Marqueur de déduplication de l'événement ECU |
 
-Chaque formulaire enregistre des données dans les deux systèmes : contenu et métadonnées dans MongoDB, événement dans Redis. Le serveur retourne HTTP 201 pour une création complète, HTTP 200 pour un fichier déjà présent et HTTP 202 si MongoDB a conservé les données mais que l'événement Redis est en attente. Un worker réessaie toutes les cinq secondes. Événement et marqueur sont écrits atomiquement dans Redis avec WATCH/MULTI.
+Chaque ajout de fichier écrit son contenu dans GridFS ou S3 selon la configuration, ses métadonnées dans MongoDB, puis son événement dans Redis. Les courbes JSON restent dans MongoDB. Le serveur retourne HTTP 201 pour une création complète, HTTP 200 pour un fichier déjà présent et HTTP 202 si le fichier et ses métadonnées sont conservés mais que l'événement Redis est en attente. Un worker réessaie toutes les cinq secondes. Événement et marqueur sont écrits atomiquement dans Redis avec WATCH/MULTI.
 
-C'est une synchronisation éventuelle, pas une transaction distribuée entre les bases. Un fichier GridFS et ses métadonnées sont également deux écritures distinctes : le code nettoie le blob en cas d'échec des métadonnées ou de concurrence ; un arrêt brutal entre ces étapes peut laisser un blob orphelin. La déduplication de nouvelles tentatives est basée sur le SHA-256.
+C'est une synchronisation éventuelle, pas une transaction distribuée entre les bases. Un fichier et ses métadonnées sont également deux écritures distinctes : le code nettoie le blob GridFS en cas d'échec des métadonnées ou de concurrence ; un arrêt brutal entre ces étapes peut laisser un blob orphelin. En mode S3, un objet partagé n'est pas supprimé après un échec MongoDB et peut également rester orphelin. La déduplication de nouvelles tentatives est basée sur le SHA-256.
 
 Redis utilise `appendonly yes`, `appendfsync everysec` et un volume. Un redémarrage normal conserve les données ; une panne brutale de l'hôte peut perdre environ une seconde d'écritures Redis avec cette politique. Les volumes ne remplacent pas les sauvegardes.
 
