@@ -10,5 +10,5 @@ node_modules/
 *_accessKeys.csv
 .coverage
 work/
-data/ecu-sample/*.7z
+/data/ecu-sample/
 *.log

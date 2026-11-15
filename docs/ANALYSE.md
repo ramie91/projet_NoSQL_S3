@@ -8,7 +8,7 @@ MapGarage est une application d'archivage et d'exploration de fichiers ECU. La s
 - Les écritures Redis différées sont reprises par un worker. Les événements utilisent un marqueur atomique pour éviter les doublons lors d'une relance.
 - Le catalogue est paginé, les filtres MongoDB échappent les expressions régulières, les POST utilisent un jeton CSRF et les fichiers téléchargés sont servis en pièces jointes.
 - Les modules séparent stockage, catalogue, inférence des véhicules, validation et lecture binaire. Les tests utilisent mongomock/fakeredis ; les scripts de contrôle HTTP complètent ces tests sur les vraies bases.
-- Les archives sources et les secrets sont exclus de Git ; les données locales sont exclues du contexte de construction Docker. Les 243 cartographies de l'extrait sont versionnées, avec préservation des octets par `.gitattributes`.
+- Les données de `data/ecu-sample/` et les secrets sont exclus de Git ; les données locales sont également exclues du contexte de construction Docker. Les 243 cartographies sont conservées dans les stockages locaux et déployés. Les scripts et les synthèses dans `docs/` restent versionnés.
 
 ## Problèmes constatés dans le lot fourni et corrections
 

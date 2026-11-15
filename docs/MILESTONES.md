@@ -2,6 +2,8 @@
 
 Le travail a été découpé en six commits locaux sur `main`, à la suite de `dbcb134`.
 
+Ce document décrit les étapes historiques. Depuis le 15 novembre 2026, `data/ecu-sample/` est retiré du suivi Git et ignoré ; les cartographies et leurs manifestes restent dans les données locales et déployées. Les anciens commits conservent leur contenu initial.
+
 Les **dates d'auteur sont une chronologie reconstituée à la demande de l'utilisateur**, échelonnée à partir de 08:00, heure de Paris. Les dates d'enregistrement Git (`committer`) conservent l'heure réelle de création des commits. Chaque message de commit rappelle cette distinction.
 
 | Étape | Date d'auteur reconstituée | Commit | Contenu |

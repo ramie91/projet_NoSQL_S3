@@ -13,7 +13,7 @@ podman compose -f compose.podman.yaml ps
 
 Les services sont explicites pour que l'ancien fournisseur Compose ne lance pas le service ponctuel `prepare-ecu` en ignorant son profil. Les sondes `CMD-SHELL` évitent son défaut de construction des commandes `CMD` contenant des guillemets. Le visualiseur, MongoDB et Redis doivent être déclarés `healthy`.
 
-Pour importer les cartographies déjà présentes dans le clone :
+Pour importer un extrait local placé dans `data/ecu-sample/` avec son `sample-manifest.json` (ce dossier est exclu de Git) :
 
 ```sh
 podman compose -f compose.podman.yaml exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json

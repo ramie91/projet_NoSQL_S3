@@ -56,7 +56,7 @@ Si tous les fichiers ont retrouvé GridFS et qu'aucun document ne dépend plus d
 
 ## Vérification et exploitation
 
-Comparer le nombre de documents migrés, les objets du préfixe `cartos/`, leurs tailles et les SHA-256 téléchargés. Le catalogue et le nombre d'événements Redis doivent rester identiques. L'extrait livré contient 243 fichiers pour 999 999 641 octets. Redémarrer le service et refaire un téléchargement pour vérifier la persistance.
+Comparer le nombre de documents migrés, les objets du préfixe `cartos/`, leurs tailles et les SHA-256 téléchargés. Le catalogue et le nombre d'événements Redis doivent rester identiques. L'extrait migré contient 243 fichiers pour 999 999 641 octets ; les données locales de `data/ecu-sample/` sont exclues de Git. Redémarrer le service et refaire un téléchargement pour vérifier la persistance.
 
 La lecture séquentielle réutilise un flux S3 ; un déplacement dans le visualiseur ouvre une requête HTTP Range. La sonde S3 est mise en cache brièvement pour limiter les requêtes. Le stockage, les requêtes et les transferts sortants sont facturés par AWS ; la migration effectue un envoi et une relecture complète des fichiers. Les copies GridFS conservées occupent toujours leur espace local.
 

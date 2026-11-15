@@ -21,7 +21,7 @@ docker compose ps
 docker compose logs -f app
 ```
 
-Le clone active les chemins longs pour les noms de cartographies sous Windows. Sur un clone existant, utiliser `git config core.longpaths true` avant de récupérer l'extrait. Les sources utilisent des fins de ligne LF ; les fichiers ECU sont conservés octet pour octet par `.gitattributes`.
+Le clone active les chemins longs sous Windows. Les sources utilisent des fins de ligne LF. Les cartographies et leurs manifestes restent dans les données locales ou déployées ; ils ne sont plus fournis avec le clone.
 
 Sans import de l'échantillon, le catalogue démarre vide. Le formulaire « Ajouter une lecture ECU » permet d'enregistrer un fichier et son type de lecture. Le bouton « Ajouter les deux cartos de démo » crée deux courbes fictives pour tester la comparaison et les commentaires.
 
@@ -137,7 +137,9 @@ python scripts/prune_ecu_sample.py --directory data/ecu-sample
 
 `cleanup-report.json` indique la place libérée. `preparation-report.json` conserve le bilan historique de l'extraction complète ; deux RAR Renault protégés avaient été laissés hors extrait. Les anciens reçus d'extraction complète ont été retirés après le nettoyage. `scripts/extract_ecu_archives.py` reste disponible pour une extraction complète explicite, mais Compose utilise maintenant `scripts/prepare_ecu_excerpt.py`.
 
-**Les 243 cartographies de l'extrait (~1 Go), leurs manifestes et rapports sont versionnés dans Git.** Les archives sources `.7z` restent exclues de Git ; le dossier `data/` est exclu du contexte de build Docker. L'application monte le dossier en lecture seule dans `/data/ecu` ; seul le service de préparation le monte en écriture. Après clonage, importer `sample-manifest.json` pour remplir le catalogue.
+**Tout le dossier `data/ecu-sample/` est exclu de Git**, y compris les cartographies, archives, manifestes et rapports générés. Les synthèses présentes dans `docs/` et les scripts de préparation restent versionnés. Le dossier `data/` est également exclu du contexte de build Docker. L'application monte les données locales en lecture seule dans `/data/ecu` ; seul le service de préparation peut y écrire.
+
+Après clonage, fournir les archives locales et préparer l'extrait avant d'importer `sample-manifest.json`. Le catalogue S3 déployé conserve ses fichiers dans le bucket et ses métadonnées dans MongoDB ; une nouvelle installation doit aussi restaurer ces métadonnées pour réutiliser ce catalogue. Le retrait du suivi Git conserve les données locales et déployées ; les anciens commits contiennent encore l'extrait historique.
 
 Pour réimporter un manifeste existant :
 
@@ -305,7 +307,7 @@ Le déploiement effectif nécessite les accès du serveur de l'équipe. Aucun VP
 7. `bec44c9` — Visualiseur binaire 2D, tables et 3D.
 8. `dbcb134` — Documentation du classement et des limites d'interprétation.
 
-Les nouvelles étapes (extrait versionné, formats, identification ECU, qualité du code et Podman) sont détaillées dans [docs/MILESTONES.md](docs/MILESTONES.md), avec leurs commits et la distinction entre dates d'auteur reconstituées et dates d'enregistrement réelles.
+Les étapes historiques (extrait ECU, formats, identification, qualité du code et Podman) sont détaillées dans [docs/MILESTONES.md](docs/MILESTONES.md), avec leurs commits et la distinction entre dates d'auteur reconstituées et dates d'enregistrement réelles.
 
 Afficher l'historique : `git log --oneline --reverse`.
 

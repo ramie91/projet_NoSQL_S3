@@ -48,7 +48,7 @@ La recette visuelle des nouvelles pages n'a pas été automatisée : aucun navig
 - [Milestones et chronologie Git](MILESTONES.md)
 - Rapport détaillé local : `data/ecu-sample/ecu-analysis-report.json`.
 
-Les 243 cartographies de l'extrait, leurs manifestes et rapports sont versionnés dans Git. `.gitattributes` conserve les fichiers ECU octet pour octet et impose des fins de ligne LF aux sources. Le `.gitignore` exclut les archives sources `.7z`. Les données, caches et dépendances de développement sont exclus du contexte de build Docker.
+Lors de cette recette initiale, les 243 cartographies de l'extrait, leurs manifestes et rapports étaient versionnés dans Git. Depuis le 15 novembre 2026, tout `data/ecu-sample/` est retiré du suivi et ignoré ; les données locales, S3 et GridFS sont conservées. Les anciens commits gardent l'extrait historique. Les données, caches et dépendances de développement restent exclus du contexte de build Docker.
 
 ## Recette serveur Podman — 13 novembre 2026
 
