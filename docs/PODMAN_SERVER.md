@@ -1,0 +1,87 @@
+# Déploiement Podman sur un serveur Ubuntu
+
+La configuration a été validée le 13 novembre 2026 avec Ubuntu 24.04, Podman 4.9.3 et `podman-compose` 1.0.6, dans le compte utilisateur qui possède le projet et ses conteneurs.
+
+## Démarrage des conteneurs
+
+Depuis le dossier du projet :
+
+```sh
+podman compose -f compose.podman.yaml up --build -d mongodb redis app
+podman compose -f compose.podman.yaml ps
+```
+
+Les services sont explicites pour que l'ancien fournisseur Compose ne lance pas le service ponctuel `prepare-ecu` en ignorant son profil. Les sondes `CMD-SHELL` évitent son défaut de construction des commandes `CMD` contenant des guillemets. Le visualiseur, MongoDB et Redis doivent être déclarés `healthy`.
+
+Pour importer les cartographies déjà présentes dans le clone :
+
+```sh
+podman compose -f compose.podman.yaml exec -T app flask --app app import-ecu --manifest /data/ecu/sample-manifest.json
+podman compose -f compose.podman.yaml exec -T app flask --app app identify-ecu
+```
+
+L'import vérifie les SHA-256 et déduplique les contenus. Les volumes nommés `mapgarage_mongo_data` et `mapgarage_redis_data` conservent les données.
+
+## Démarrage automatique dans le compte utilisateur
+
+Le fichier [mapgarage.service](../deploy/podman/mapgarage.service) démarre les trois conteneurs existants. Il suppose que le projet est dans `~/projet_NoSQL_S3` et que le fournisseur est `/usr/bin/podman-compose` ; adapter `WorkingDirectory` et les chemins si nécessaire.
+
+```sh
+mkdir -p ~/.config/systemd/user
+cp deploy/podman/mapgarage.service ~/.config/systemd/user/
+systemctl --user daemon-reload
+systemctl --user enable --now mapgarage.service
+sudo loginctl enable-linger "$USER"
+```
+
+Le mode `linger` maintient le gestionnaire de services utilisateur après déconnexion et permet son lancement au démarrage du serveur. Une connexion SSH ouverte en permanence n'est donc pas nécessaire. Voir la [documentation Podman 4.9.3 sur les services utilisateur](https://docs.podman.io/en/v4.9.3/markdown/podman-generate-systemd.1.html).
+
+Commandes courantes :
+
+```sh
+systemctl --user status mapgarage.service
+systemctl --user restart mapgarage.service
+journalctl --user -u mapgarage.service -n 50 --no-pager
+podman logs --tail 50 mapgarage_app_1
+```
+
+Le nom de conteneur ci-dessus correspond à `podman-compose` 1.0.6 ; `podman compose ... ps` donne les noms utilisés par le fournisseur installé. Le service systemd utilise les noms de services Compose pour rester indépendant de cette convention.
+
+Après modification des images ou de Compose, arrêter le service puis appliquer la mise à jour des conteneurs et le relancer :
+
+```sh
+systemctl --user stop mapgarage.service
+podman compose -f compose.podman.yaml up --build -d --force-recreate mongodb redis app
+systemctl --user start mapgarage.service
+```
+
+## Accès HTTP avec Nginx
+
+Le modèle [nginx.conf](../deploy/podman/nginx.conf) transmet les requêtes vers `127.0.0.1:8000`, accepte les uploads jusqu'à 20 Mio et transmet les en-têtes nécessaires aux WebSockets Socket.IO, selon la [configuration Nginx documentée](https://nginx.org/en/docs/http/websocket.html).
+
+Installer Nginx, copier le modèle et remplacer `server_name mapgarage.example;` par le domaine ou l'adresse IP publique du serveur :
+
+```sh
+sudo apt-get update
+sudo apt-get install -y --no-install-recommends nginx
+sudo install -m 0644 deploy/podman/nginx.conf /etc/nginx/conf.d/mapgarage.conf
+sudoedit /etc/nginx/conf.d/mapgarage.conf
+sudo nginx -t
+sudo systemctl enable --now nginx
+sudo systemctl reload nginx
+```
+
+Le port TCP 80 doit être autorisé par le pare-feu du serveur et par les règles réseau de l'hébergeur. Le navigateur peut alors utiliser `http://ADRESSE_DU_SERVEUR` même si le port 8000 n'est pas accessible depuis l'extérieur.
+
+## Vérification
+
+```sh
+curl http://ADRESSE_DU_SERVEUR/health
+curl http://ADRESSE_DU_SERVEUR/api/ecu/stats
+systemctl --user is-enabled mapgarage.service
+systemctl --user is-active mapgarage.service
+loginctl show-user "$USER" -p Linger
+podman compose -f compose.podman.yaml ps
+```
+
+La sonde `/health` doit renvoyer `{"mongodb":true,"redis":true}`. Le catalogue importé doit contenir 243 fichiers pour 999 999 641 octets. Les scripts `check_stack.py` et `check_inspector.py` vérifient également les téléchargements, la déduplication et une zone binaire réelle.

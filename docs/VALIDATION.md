@@ -49,3 +49,14 @@ La recette visuelle des nouvelles pages n'a pas été automatisée : aucun navig
 - Rapport détaillé local : `data/ecu-sample/ecu-analysis-report.json`.
 
 Les 243 cartographies de l'extrait, leurs manifestes et rapports sont versionnés dans Git. `.gitattributes` conserve les fichiers ECU octet pour octet et impose des fins de ligne LF aux sources. Le `.gitignore` exclut les archives sources `.7z`. Les données, caches et dépendances de développement sont exclus du contexte de build Docker.
+
+## Recette serveur Podman — 13 novembre 2026
+
+- Serveur Ubuntu 24.04, Podman 4.9.3 rootless et fournisseur `podman-compose` 1.0.6.
+- Les commandes de santé `CMD` contenant des guillemets étaient mal converties par ce fournisseur. Le passage à `CMD-SHELL` a été appliqué dans `compose.podman.yaml` et les trois conteneurs sont maintenant `healthy`.
+- Le catalogue était vide. L'import a créé 243 fiches, soit 999 999 641 octets, avec zéro événement Redis en attente. L'identification retrouve 183 familles proposées, 101 fichiers avec références et 22 simulations théoriques.
+- Le service utilisateur `mapgarage.service` et Nginx sont activés ; `Linger=yes` conserve les services utilisateur après déconnexion SSH. Les modèles et commandes sont dans [PODMAN_SERVER.md](PODMAN_SERVER.md).
+- Le port 8000 répondait localement mais était inaccessible depuis le poste de validation. Le reverse proxy HTTP sur le port 80 répond publiquement avec `/health` à 200 et les deux bases disponibles.
+- Depuis le poste client : atelier, catalogue véhicules, visualiseur et analyse ECU à 200 ; fichiers statiques accessibles ; téléchargement vérifié par SHA-256 ; simulation POST avec une session CSRF neuve ; montée WebSocket Socket.IO confirmée par HTTP 101.
+- Après redémarrage du service systemd, les 243 fiches, le même total d'octets et les 243 événements Redis sont conservés. Les volumes nommés existants ont été réutilisés. Le VPS n'a pas été redémarré pendant la recette.
+- Les scripts `check_stack.py` et `check_inspector.py` passent sur les vrais conteneurs Podman avec l'extrait importé. Cette recette complète la suite de 95 tests précédemment validée ; elle ne constitue pas une nouvelle exécution de cette suite.

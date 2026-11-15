@@ -35,7 +35,7 @@ Depuis la racine du projet :
 
 ```sh
 podman compose -f compose.podman.yaml config
-podman compose -f compose.podman.yaml up --build -d
+podman compose -f compose.podman.yaml up --build -d mongodb redis app
 podman compose -f compose.podman.yaml ps
 podman compose -f compose.podman.yaml logs -f app
 ```
@@ -56,7 +56,9 @@ La préparation réutilise immédiatement un extrait déjà présent. L'applicat
 podman compose -f compose.podman.yaml down
 ```
 
-La syntaxe du fichier est contrôlée en CI avec le validateur Compose. Le démarrage sous Podman n'a pas été testé sur cette machine, où seul Docker est installé.
+Le démarrage a été validé sur Ubuntu 24.04 avec Podman 4.9.3 et `podman-compose` 1.0.6. Les sondes utilisent `CMD-SHELL` pour préserver les guillemets avec cette version du fournisseur. Les services sont nommés explicitement dans la commande de lancement, car cette ancienne version ne respecte pas toujours les profils.
+
+Pour un serveur accessible en HTTP et un démarrage automatique après déconnexion SSH : [déploiement Podman avec systemd et Nginx](docs/PODMAN_SERVER.md).
 
 ## Fonctionnalités
 

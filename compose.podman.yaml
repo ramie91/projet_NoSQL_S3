@@ -27,11 +27,11 @@ services:
         condition: service_healthy
     restart: unless-stopped
     healthcheck:
+      # CMD-SHELL conserve les guillemets avec podman-compose 1.0.6 (Ubuntu 24.04).
       test:
-        - CMD
-        - python
-        - -c
-        - "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=5)"
+        - CMD-SHELL
+        - >-
+          python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
       interval: 15s
       timeout: 6s
       retries: 3
@@ -51,7 +51,10 @@ services:
       - mongo_data:/data/db
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      test:
+        - CMD-SHELL
+        - >-
+          mongosh --quiet --eval "quit(db.adminCommand('ping').ok ? 0 : 1)"
       interval: 10s
       timeout: 5s
       retries: 10
@@ -63,7 +66,7 @@ services:
       - redis_data:/data
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "redis-cli", "ping"]
+      test: ["CMD-SHELL", "redis-cli ping"]
       interval: 10s
       timeout: 3s
       retries: 10
