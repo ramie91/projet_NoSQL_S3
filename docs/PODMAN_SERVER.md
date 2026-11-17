@@ -47,7 +47,28 @@ podman logs --tail 50 mapgarage_app_1
 
 Le nom de conteneur ci-dessus correspond à `podman-compose` 1.0.6 ; `podman compose ... ps` donne les noms utilisés par le fournisseur installé. Le service systemd utilise les noms de services Compose pour rester indépendant de cette convention.
 
-Après modification des images ou de Compose, arrêter le service puis appliquer la mise à jour des conteneurs et le relancer :
+Pour une mise à jour du code applicatif avec `compose.podman.yaml` et `.env` inchangés, reconstruire l’image puis recréer explicitement le seul conteneur applicatif :
+
+```sh
+git pull --ff-only
+podman tag localhost/mapgarage-app:latest localhost/mapgarage-app:before-update
+podman build -t localhost/mapgarage-app:latest .
+podman stop --time 30 mapgarage_app_1
+podman rm mapgarage_app_1
+podman compose -f compose.podman.yaml up -d --no-deps --no-build app
+curl --fail --retry 30 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/health
+podman exec mapgarage_app_1 python scripts/check_calibration.py
+```
+
+Cette opération interrompt brièvement l’application. Le service systemd reste actif ; ses prochaines commandes utilisent le conteneur recréé. Conserver une étiquette de l’image précédente permet de revenir à celle-ci si la recette échoue.
+
+**Avec `podman-compose` 1.0.6, `--force-recreate` déclenche un `down` de tout le projet avant de filtrer les services.** `--no-deps` ne protège donc pas MongoDB/Redis contre cette recréation. Un changement du hash de configuration Compose déclenche aussi ce chemin : la procédure applicative ci-dessus suppose bien une configuration inchangée. Ce comportement a été constaté sur le VPS et confirmé dans le code du fournisseur installé le 17 novembre 2026. Les volumes nommés sont conservés, mais les bases subissent un redémarrage.
+
+Un conteneur ponctuel arrêté peut aussi conserver un ancien hash et provoquer ce redémarrage à chaque `up`. Le résidu `mapgarage_prepare-ecu_1` du VPS a été identifié ainsi : terminé avec succès, données dans le bind mount `data/ecu-sample`, aucune donnée utilisateur dans sa couche interne. Après ces contrôles, `podman rm mapgarage_prepare-ecu_1` retire seulement ce conteneur, sans `-v` et sans supprimer les fichiers hôtes. Utiliser `run --rm` pour les prochaines préparations et garder la liste explicite `mongodb redis app` lors du démarrage initial.
+
+Après ce nettoyage, la procédure applicative a été testée sur le VPS : identifiants MongoDB/Redis inchangés, 243 fichiers et copies GridFS conservés, 243 événements Redis, santé des trois stockages et recette des 17 cartes validées après recréation de l’application.
+
+Après modification de Compose ou de sa configuration, prévoir une interruption des trois services puis appliquer leur mise à jour :
 
 ```sh
 systemctl --user stop mapgarage.service

@@ -145,6 +145,8 @@ Cette commande utilise uniquement des GET. Elle contrôle les paires disponibles
 
 Le 17 novembre 2026, les **235 tests ont passé sous Linux**, avec Ruff et Prettier conformes. Une image isolée connectée au vrai stockage S3/MongoDB/Redis a ensuite validé **17 cartes sur six paires, 1 691 constantes Bosch et 1 166 définitions ODX**, sur 72 requêtes HTTP. Les 243 fichiers, leurs copies GridFS et les événements Redis sont restés inchangés pendant cette recette.
 
+La même recette est passée sur l’application mise en service, puis après une recréation du seul conteneur applicatif. L’interface publique, le contrôle EPK, une coupe de couple et le téléchargement CSV ont aussi été vérifiés dans le navigateur. La [procédure Podman](PODMAN_SERVER.md) documente le correctif d’exploitation nécessaire avec le fournisseur Compose 1.0.6.
+
 ## Ce qu’il faut demander pour aller plus loin
 
 Le lot actuel suffit au premier atelier ; aucun nouveau gros pack ni exécutable n’est nécessaire. L’élément le plus utile est maintenant **un export numérique indépendant depuis WinOLS des quatre cartes PSA**, pour les SHA ci-dessus, avec axes, unités, valeurs, ordre des dimensions et version de l’outil.
