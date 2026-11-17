@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content="{{ csrf_token }}" />
+    <title>MapGarage — Atelier de calibration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='calibration.css') }}" />
+    <script defer src="{{ url_for('static', filename='calibration.js') }}"></script>
+  </head>
+  <body data-ecu-id="{{ record.id }}">
+    <header>
+      <a class="brand" href="/"
+        >M↗ <strong>MAP<span>GARAGE</span></strong></a
+      >
+      <nav class="site-nav">
+        <a href="/">Atelier</a><a href="/calibration">Calibration</a
+        ><span class="active">Cartes ECU</span>
+      </nav>
+    </header>
+    <main class="calibration-main">
+      <section class="intro inspector-intro">
+        <div>
+          <p class="eyebrow">EXTRACTION A2L · LECTURE SEULE</p>
+          <h1>Atelier de calibration.</h1>
+          <p class="muted calibration-filename">{{ record.filename }}</p>
+        </div>
+        <a class="button-link secondary-link" href="/api/ecu/{{ record.id }}/download"
+          >Original ↗</a
+        >
+      </section>
+      <div
+        id="calibration-notice"
+        class="vehicle-notice"
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Lecture et définition</h2>
+          <span id="matching-status" class="tag">DÉFINITION À CHOISIR</span>
+        </div>
+        <form id="definition-form" class="definition-form">
+          <label>Définition A2L<select id="definition-id" required></select></label
+          ><label
+            >Base mémoire du BIN<input id="image-base" value="0x0" maxlength="12" required /></label
+          ><label
+            >Décalage des adresses A2L<input
+              id="address-shift"
+              value="0"
+              maxlength="13"
+              required /></label
+          ><button id="load-definition" type="submit">Charger les cartes ↗</button>
+        </form>
+        <div class="selector-search">
+          <label
+            >Filtrer les définitions<input
+              id="definition-filter"
+              maxlength="100"
+              placeholder="Nom ou référence A2L…" /></label
+          ><button id="definition-search" class="secondary" type="button">Filtrer les A2L</button
+          ><span id="definition-options-summary" class="small muted"></span>
+        </div>
+        <div class="inspector-actions">
+          <button id="save-definition-link" class="secondary" disabled>
+            Mémoriser cette association</button
+          ><span id="memory-summary" class="small muted"></span>
+        </div>
+        <p id="matching-notice" class="small muted"></p>
+        <p id="definition-warnings" class="interpretation-note" hidden></p>
+        <details>
+          <summary>Identifiants et provenance</summary>
+          <pre id="calibration-proof" class="calibration-proof"></pre>
+        </details>
+        <p class="small muted">
+          Les adresses des HEX/S-record sont conservées. La base ne concerne que les BIN. Un EPK
+          contradictoire empêche le décodage sémantique ; un EPK concordant ne certifie pas
+          l’authenticité du firmware.
+        </p>
+        <div id="reference-shortcuts" class="inspector-actions"></div>
+      </section>
+      <div class="calibration-layout">
+        <section class="panel map-browser">
+          <div class="panel-heading">
+            <h2>Paramètres A2L</h2>
+            <span id="map-count" class="small muted"></span>
+          </div>
+          <form id="map-search-form" class="map-search">
+            <label class="sr-only" for="map-query">Rechercher une carte</label
+            ><input id="map-query" maxlength="100" placeholder="KFMIRL, couple, injection…" /><label
+              class="sr-only"
+              for="map-kind"
+              >Type de paramètre</label
+            ><select id="map-kind">
+              <option value="">Tous</option>
+              <option>MAP</option>
+              <option>CURVE</option>
+              <option>VALUE</option></select
+            ><button>Rechercher</button>
+          </form>
+          <label class="mapped-choice"
+            ><input id="only-mapped" type="checkbox" checked /> Adresses présentes dans cette
+            image</label
+          >
+          <div id="map-list" class="map-list"><p class="empty">Chargez une définition.</p></div>
+          <div class="pagination">
+            <span id="maps-page" class="small muted"></span
+            ><button id="maps-prev" class="secondary" disabled>←</button
+            ><button id="maps-next" class="secondary" disabled>→</button>
+          </div>
+        </section>
+        <section class="panel calibration-view">
+          <div class="panel-heading">
+            <div>
+              <h2 id="map-title">Sélectionnez une carte</h2>
+              <p id="map-description" class="small muted"></p>
+            </div>
+            <span id="map-unit" class="tag">—</span>
+          </div>
+          <p id="map-metadata" class="small muted"></p>
+          <p id="map-warning" class="interpretation-note" hidden></p>
+          <div class="inspector-actions">
+            <div class="metric-tabs" role="group" aria-label="Représentation">
+              <button data-mode="table" class="active">Table</button
+              ><button data-mode="curve">Coupe 2D</button
+              ><button data-mode="surface">Surface 3D</button>
+            </div>
+            <label id="slice-label" hidden
+              >Coupe selon l’axe Y<select id="map-slice"></select></label
+            ><label id="delta-label" hidden
+              ><input id="show-delta" type="checkbox" /> Afficher les écarts</label
+            >
+          </div>
+          <div id="map-table" class="table-scroll binary-grid">
+            <p class="empty">Les valeurs décodées apparaîtront ici.</p>
+          </div>
+          <div id="map-curve" class="binary-curve" hidden></div>
+          <div id="map-surface" hidden>
+            <canvas
+              id="map-canvas"
+              width="1000"
+              height="480"
+              role="img"
+              aria-label="Surface de la carte de calibration"
+            ></canvas
+            ><label class="rotation-label"
+              >Rotation<input id="map-rotation" type="range" min="-180" max="180" value="-40"
+            /></label>
+            <p id="surface-bounds" class="small muted"></p>
+            <p id="surface-probe" class="small muted">
+              Cliquez sur un point de la surface pour lire ses coordonnées.
+            </p>
+          </div>
+          <p id="axis-description" class="small muted"></p>
+          <div id="map-export" class="inspector-actions" hidden>
+            <a id="map-export-json" class="button-link secondary-link">Exporter JSON ↗</a
+            ><a id="map-export-csv" class="button-link secondary-link">Exporter CSV ↗</a>
+          </div>
+          <details class="comparison-options">
+            <summary>Comparer avec une autre lecture</summary>
+            <label
+              >Fichier à comparer<select id="compare-id">
+                <option value="">Aucun</option>
+              </select></label
+            >
+            <div class="selector-search">
+              <label
+                >Filtrer les lectures<input
+                  id="compare-filter"
+                  maxlength="100"
+                  placeholder="Nom de l’autre lecture…" /></label
+              ><button id="compare-search" class="secondary" type="button">
+                Filtrer les lectures</button
+              ><span id="compare-options-summary" class="small muted"></span>
+            </div>
+            <div class="definition-form">
+              <label
+                >Base BIN de l’autre lecture<input
+                  id="compare-base"
+                  value="0x0"
+                  maxlength="12" /></label
+              ><label
+                >Décalage A2L de l’autre lecture<input
+                  id="compare-shift"
+                  value="0"
+                  maxlength="13" /></label
+              ><button id="compare-map" class="secondary" disabled>Comparer cette carte</button>
+            </div>
+            <p id="compare-summary" class="small muted">
+              La comparaison exige les mêmes dimensions, axes et unités.
+            </p>
+          </details>
+        </section>
+      </div>
+      <section class="panel performance-panel">
+        <div class="panel-heading">
+          <h2>DTC déclarés par la calibration</h2>
+          <button id="load-calibration-dtcs" class="secondary" disabled>
+            Lire les codes du profil
+          </button>
+        </div>
+        <p class="small muted">
+          Disponible pour les paires Bosch disposant d’un profil DFES_DTCO vérifié. Les états de
+          défaut et d’activation ne sont pas déduits des valeurs.
+        </p>
+        <form id="dtc-search-form" class="ecu-filters" hidden>
+          <input
+            id="dtc-query"
+            maxlength="100"
+            placeholder="P0401, nom de défaut, hex…"
+            aria-label="Rechercher un DTC"
+          /><button>Rechercher</button>
+        </form>
+        <p id="dtc-summary" class="small muted"></p>
+        <div id="dtc-table" class="table-scroll"></div>
+        <div id="dtc-pagination" class="pagination" hidden>
+          <button id="dtc-prev" class="secondary" disabled>← Précédent</button
+          ><button id="dtc-next" class="secondary" disabled>Suivant →</button
+          ><a id="dtc-export-json" class="table-link">JSON ↗</a
+          ><a id="dtc-export-csv" class="table-link">CSV ↗</a>
+        </div>
+      </section>
+      <footer>
+        <span>MAPGARAGE / VALEURS EXTRAITES · AUCUNE ÉCRITURE FIRMWARE</span
+        ><a href="/calibration">Choisir une autre source ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

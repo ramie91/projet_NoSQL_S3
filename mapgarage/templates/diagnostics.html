@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MapGarage — Catalogue DTC ODX</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='calibration.css') }}" />
+    <script defer src="{{ url_for('static', filename='diagnostics.js') }}"></script>
+  </head>
+  <body data-ecu-id="{{ record.id }}">
+    <header>
+      <a class="brand" href="/"
+        >M↗ <strong>MAP<span>GARAGE</span></strong></a
+      >
+      <nav class="site-nav">
+        <a href="/">Atelier</a><a href="/calibration">Calibration</a
+        ><span class="active">Diagnostics ODX</span>
+      </nav>
+    </header>
+    <main>
+      <section class="intro inspector-intro">
+        <div>
+          <p class="eyebrow">DESCRIPTION DIAGNOSTIC · LECTURE SEULE</p>
+          <h1>Catalogue des DTC.</h1>
+          <p class="muted calibration-filename">{{ record.filename }}</p>
+        </div>
+        <a class="button-link secondary-link" href="/api/ecu/{{ record.id }}/download"
+          >Description originale ↗</a
+        >
+      </section>
+      <div id="diagnostics-notice" class="vehicle-notice" role="status" hidden></div>
+      <div class="interpretation-note">
+        <strong>Codes déclarés dans une description, sans lecture du véhicule.</strong>
+        <p>
+          Les codes numériques et leurs affichages constructeur sont conservés séparément. Les
+          références externes et l’héritage entre fichiers ODX ne sont pas résolus.
+        </p>
+      </div>
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Définitions présentes</h2>
+          <span id="diagnostics-count" class="tag">…</span>
+        </div>
+        <form id="diagnostics-search" class="ecu-filters">
+          <input
+            id="diagnostics-query"
+            maxlength="100"
+            placeholder="Code affiché, valeur, description…"
+            aria-label="Recherche DTC"
+          /><button>Rechercher</button>
+        </form>
+        <p id="diagnostics-summary" class="small muted"></p>
+        <div id="diagnostics-table" class="table-scroll"></div>
+        <div class="pagination">
+          <span id="diagnostics-page" class="small muted"></span
+          ><button id="diagnostics-prev" class="secondary" disabled>← Précédent</button
+          ><button id="diagnostics-next" class="secondary" disabled>Suivant →</button>
+        </div>
+        <div class="inspector-actions">
+          <a
+            href="/api/ecu/{{ record.id }}/diagnostics/export?format=json"
+            class="button-link secondary-link"
+            >Exporter JSON ↗</a
+          ><a
+            href="/api/ecu/{{ record.id }}/diagnostics/export?format=csv"
+            class="button-link secondary-link"
+            >Exporter CSV ↗</a
+          >
+        </div>
+      </section>
+      <footer>
+        <span>MAPGARAGE / DESCRIPTION ODX · PAS UN DIAGNOSTIC VÉHICULE</span
+        ><a href="/calibration">Autres descriptions ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

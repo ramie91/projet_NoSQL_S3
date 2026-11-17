@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MapGarage — Calibration et diagnostics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='calibration.css') }}" />
+    <script defer src="{{ url_for('static', filename='calibration_catalog.js') }}"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        >M↗ <strong>MAP<span>GARAGE</span></strong></a
+      >
+      <nav class="site-nav">
+        <a href="/">Atelier</a><a href="/vehicles">Véhicules</a
+        ><span class="active">Calibration</span>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">DÉFINITIONS · AXES · UNITÉS · COMPARAISON</p>
+          <h1>Lire les cartes.<br />Conserver leurs preuves.</h1>
+          <p class="muted">
+            Explorez les paramètres d’un firmware avec une définition A2L, ou les codes déclarés
+            dans un ODX.
+          </p>
+        </div>
+        <span class="tag">LECTURE SEULE</span>
+      </section>
+      <div id="catalog-notice" class="vehicle-notice" role="status" hidden></div>
+      <section class="panel">
+        <div class="panel-heading">
+          <h2>Paires de référence disponibles</h2>
+          <span class="tag">IDENTIFIANTS RECONTRÔLÉS À LA LECTURE</span>
+        </div>
+        <p class="small muted">
+          Ces couples sont liés par leurs SHA-256. L’atelier vérifie l’EPK en mémoire et indique les
+          constructions qu’il peut décoder.
+        </p>
+        <div id="reference-pairs" class="reference-pairs">
+          <p class="empty">Recherche des sources présentes dans le catalogue…</p>
+        </div>
+      </section>
+      <section class="panel performance-panel">
+        <div class="panel-heading"><h2>Choisir une source</h2></div>
+        <form id="calibration-catalog-form" class="ecu-filters">
+          <label class="sr-only" for="catalog-kind">Type</label
+          ><select id="catalog-kind">
+            <option value="firmware">BIN / Intel HEX / S-record</option>
+            <option value="odx">Descriptions diagnostic ODX</option>
+            <option value="a2l">Définitions A2L</option></select
+          ><label class="sr-only" for="catalog-query">Recherche</label
+          ><input
+            id="catalog-query"
+            maxlength="100"
+            placeholder="Nom, référence logiciel…"
+          /><button>Rechercher</button>
+        </form>
+        <div class="table-scroll">
+          <table class="ecu-table">
+            <thead>
+              <tr>
+                <th>Fichier</th>
+                <th>Taille</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="calibration-catalog-items"></tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <span id="catalog-page" class="small muted"></span
+          ><button id="catalog-prev" class="secondary" disabled>← Précédent</button
+          ><button id="catalog-next" class="secondary" disabled>Suivant →</button>
+        </div>
+      </section>
+      <div class="interpretation-note">
+        <strong>La fonction d’une carte dépend de sa définition.</strong>
+        <p>
+          Une consigne, un limiteur ou un modèle de couple ne constitue pas une mesure au banc. Les
+          tables non prises en charge sont signalées. Les originaux restent inchangés.
+        </p>
+      </div>
+      <footer>
+        <span>MAPGARAGE / CALIBRATION DOCUMENTÉE</span><a href="/">Retour à l’atelier ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

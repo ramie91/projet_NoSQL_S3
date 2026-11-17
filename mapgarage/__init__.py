@@ -11,6 +11,8 @@ from redis.exceptions import RedisError
 from werkzeug.exceptions import RequestEntityTooLarge
 
 from .analysis import bp as analysis_bp
+from .calibration_web import AnalysisCache
+from .calibration_web import bp as calibration_bp
 from .cli import register_cli
 from .ecu import bp as ecu_bp
 from .inspector import bp as inspector_bp
@@ -32,13 +34,14 @@ def create_app(storage=None, testing=False):
         SESSION_COOKIE_SECURE=os.getenv("COOKIE_SECURE", "false").lower() == "true",
     )
     app.extensions["storage"] = storage or Storage.from_env()
+    app.extensions["calibration_cache"] = AnalysisCache()
     socketio.init_app(
         app,
         message_queue=os.getenv("REDIS_URL", "redis://localhost:6379/0")
         if storage is None
         else None,
     )
-    for blueprint in (ecu_bp, inspector_bp, analysis_bp):
+    for blueprint in (ecu_bp, inspector_bp, analysis_bp, calibration_bp):
         app.register_blueprint(blueprint)
     register_cli(app)
 

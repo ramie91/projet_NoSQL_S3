@@ -1,6 +1,6 @@
 # MapGarage
 
-Application NoSQL pour archiver des lectures ECU, consulter leurs métadonnées et comparer des courbes moteur de référence.
+Application NoSQL pour archiver des lectures ECU, explorer leurs tables avec une définition A2L, consulter les DTC déclarés et comparer des courbes moteur de référence.
 
 **Python 3.13 · Flask · Flask-SocketIO · MongoDB/GridFS · S3 optionnel · Redis Streams**
 
@@ -70,8 +70,12 @@ Pour stocker les cartographies dans un bucket privé avec un accès IAM dédié,
 - Ajout de courbes JSON, comparaison puissance / couple entre deux versions de la même voiture, commentaires persistants et temps réel.
 - Reprise des événements Redis en attente après une panne et récupération des commentaires lors d'une reconnexion.
 - Fiche « ID ECU & courbes théoriques » : indices de famille, HW/SW, références et emplacements ; simulations avec source et hypothèses visibles, export JSON lié au SHA-256.
+- Atelier **Calibration & DTC** : images mémoire BIN / Intel HEX / Motorola S-record, sous-ensemble A2L, cartes nommées avec axes et unités, comparaison point par point et exports JSON/CSV avec provenance.
+- Catalogues de DTC directement déclarés dans les ODX et lecture des constantes OBD16 des paires Bosch couvertes par un profil vérifié. Aucun défaut véhicule ni état d’activation n’est déduit de ces fichiers.
 
 L'identification et les modèles de courbes sont décrits dans [docs/ECU_IDENTIFICATION.md](docs/ECU_IDENTIFICATION.md). Une puissance indiquée dans un nom ne suffit pas à retrouver la courbe réelle : les estimations automatiques restent explicitement génériques et non mesurées.
+
+Ouvrir **http://localhost:8000/calibration** pour les cartes décrites par un A2L et les descriptions diagnostic. Le [guide de l’atelier](docs/CALIBRATION_WORKBENCH.md) précise les formats couverts, les preuves EPK, les limites, les paires de référence et la procédure de validation. Une courbe de calibration extraite conserve sa fonction et son unité déclarées ; elle ne constitue pas une mesure de puissance moteur.
 
 Les types de lecture des fichiers importés sont indiqués par les noms / chemins ; ceux des uploads sont déclarés. Ils ne constituent pas une validation du contenu ECU. Les archives d'origine sont conservées sur disque ; le visualiseur peut aussi lire en mémoire un fichier contenu dans un ZIP, RAR ou 7z de 16 Mio maximum. Le visualiseur lit les zones binaires en 2D/3D avec des paramètres manuels ; il ne décode pas les formats ECU propriétaires et ne déduit pas de courbe de puissance d'un binaire. Les courbes fournies pour la démonstration sont explicitement fictives.
 
@@ -97,6 +101,7 @@ Navigateur : HTML/CSS/JavaScript + client Socket.IO local
 | MongoDB `ecu_blobs.files` / `ecu_blobs.chunks` | Contenus binaires GridFS |
 | S3 privé, préfixe `cartos/` (optionnel) | Contenus ECU adressés par SHA-256 ; pointeurs conservés dans MongoDB |
 | MongoDB `mapgarage.cartos` | Voiture, version et points de courbes JSON |
+| MongoDB `mapgarage.ecu_calibration_links` | Historique des associations firmware/A2L, réglages d’adresses et preuves EPK |
 | Redis `mapgarage:events` | Événements `ecu_imported`, `carto_created`, `comment_added` |
 | Redis `mapgarage:comments:<UUID>` | Commentaires des courbes |
 | Redis `mapgarage:ecu:<SHA256>:imported` | Marqueur de déduplication de l'événement ECU |
@@ -126,7 +131,7 @@ docker compose --profile tools run --rm prepare-ecu --directory /data/ecu --targ
 
 `manifest.json` et `sample-manifest.json` décrivent désormais le même extrait, sa provenance et ses SHA-256. Les fichiers décompressés hors extrait ont été supprimés après vérification des données conservées : **environ 35 Go libérés**. Le dossier `files/` contient environ 1 Go de données. Les archives `.7z` originales restent présentes ; `source-inventory.json` conserve l'ancien inventaire complet à titre historique, avec des chemins qui ne sont plus tous présents.
 
-Les définitions A2L/DAMOS, les projets propriétaires et les firmwares texte de l'extrait sont identifiés et téléchargeables ; leurs tables ne sont pas décodées. Seuls les binaires et archives compatibles de 16 Mio maximum proposent le visualiseur. L'ajout depuis le navigateur conserve sa limite de 16 Mio.
+Les A2L pris en charge peuvent être associés aux lectures BIN ou aux images reconstruites depuis Intel HEX / Motorola S-record dans l’atelier de calibration. Celui-ci contrôle les adresses, les dispositions, les axes et les conversions avant de lire une table ; les éléments non couverts sont signalés. Les formats propriétaires `.dam`, `.ols`, `.kp` et `.BdmToGo` restent téléchargeables sans import de leurs structures. Le visualiseur binaire manuel conserve son accès aux binaires et archives compatibles de 16 Mio maximum. L’ajout depuis le navigateur et les sources de l’atelier restent limités à 16 Mio.
 
 Pour réduire un extrait existant, le sélecteur peut travailler sur son manifeste sans recopier les fichiers. Le nettoyage du dossier généré vérifie d'abord tous les SHA-256 à conserver et laisse les archives originales intactes :
 
@@ -227,11 +232,15 @@ Le code Python suit la configuration [ruff.toml](ruff.toml). Prettier formate le
 | --- | --- |
 | `mapgarage/__init__.py` | Fabrique Flask, API des courbes et commentaires, synchronisation différée |
 | `mapgarage/ecu.py`, `cli.py` | Catalogue et téléchargements HTTP ; import et réindexation en CLI |
-| `mapgarage/storage.py` | MongoDB/GridFS, Redis et publication des événements sans doublons |
+| `mapgarage/storage.py`, `s3.py` | Catalogue MongoDB, contenus GridFS/S3, associations de calibration, Redis et publication sans doublons |
 | `mapgarage/validation.py` | Validation des courbes et commentaires |
 | `mapgarage/assets.py`, `vehicles.py`, `identification.py` | Formats, classement véhicule et indices d'identité ECU |
 | `mapgarage/binary.py`, `performance.py` | Lecture binaire et modèle de courbes théoriques |
 | `mapgarage/inspector.py`, `analysis.py` | API et pages du visualiseur et de l'analyse ECU |
+| `mapgarage/memory.py` | Images mémoire BIN / Intel HEX / S-record, checksums des records, segments et lectures bornées |
+| `mapgarage/calibration.py`, `calibration_profiles.py` | Sous-ensemble A2L, décodage de paramètres/axes/conversions et paires de référence par SHA-256 |
+| `mapgarage/calibration_web.py` | Atelier de calibration, contrôle EPK, cache d’analyse, recherche, comparaison et exports |
+| `mapgarage/diagnostics.py` | Catalogue DTC ODX avec `defusedxml` et affichage OBD16 réservé aux profils appropriés |
 | `scripts/ecu_files.py` | Chemins portables, contrôles SHA-256 et écriture des manifestes partagés |
 | `tests/` | Tests métier, API, stockage et préparation des extraits |
 
@@ -264,7 +273,7 @@ python3 -m venv .venv
 .venv/bin/python -m pytest -q
 ```
 
-Les tests avec mongomock/fakeredis couvrent les doubles écritures, les rooms Socket.IO, la validation, le CSRF, GridFS, les téléchargements, la reprise Redis, la déduplication et la sécurité des chemins du manifeste.
+Les tests avec mongomock/fakeredis couvrent les doubles écritures, les rooms Socket.IO, la validation, le CSRF, GridFS, les téléchargements, la reprise Redis, la déduplication et la sécurité des chemins du manifeste. Les nouveaux tests couvrent aussi les formats mémoire, le sous-ensemble A2L, les conversions, le catalogue DTC et les API de l’atelier ; leurs fixtures synthétiques ne nécessitent pas les cartographies locales.
 
 Vérification HTTP de vrais conteneurs avec l'échantillon importé :
 
@@ -351,7 +360,7 @@ API : `GET /api/ecu/vehicles` pour les marques, `GET /api/ecu/vehicles?make=Volk
 
 ## Visualiseur binaire inspiré des vues WinOLS
 
-Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis MongoDB/GridFS.
+Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis GridFS ou S3 selon son pointeur de stockage. Cette vue conserve ses paramètres manuels ; l’atelier sémantique est accessible séparément par **Calibration & DTC**.
 
 - Détection ZIP/RAR/7z par signature, même si le nom porte une extension `.ori`. Sélection d'un fichier contenu dans l'archive ; les membres sont lus en mémoire.
 - Adresse en décimal ou hexadécimal (`0x…`), formats 8/16/32 bits signés ou non signés et float32, ordre little/big-endian.
@@ -361,11 +370,11 @@ Depuis un fichier, ouvrir **`/ecu/<SHA256>`**. Le contenu est chargé depuis Mon
 
 Les vues utilisent les valeurs réellement décodées. **Sans définition adaptée, elles ne portent aucune identification automatique de table d'injection, de pression turbo, de couple ou de régime moteur.** Les indices de ligne / colonne sont les axes par défaut. Facteur et décalage sont choisis par l'utilisateur ; aucune unité physique n'est validée. Une courbe de puissance moteur ne peut pas être déduite de cette simple lecture.
 
-Les noms `.BdmToGo`, `.ols` et `.kp` indiquent un format propriétaire : les fichiers sont téléchargeables et ne proposent pas de visualiseur. Même traitement pour les définitions A2L/DAMOS et les firmwares texte Intel HEX / Motorola S-record, dont les octets ne représentent pas directement une image mémoire linéaire. Dans le visualiseur, les archives imbriquées, fichiers chiffrés, compressions non prises en charge ou membres dépassant 16 Mo sont refusés. Maximum : 2 000 entrées d'archive. La préparation locale peut décompresser les archives imbriquées avant l'import.
+Les noms `.BdmToGo`, `.ols`, `.kp` et `.dam` indiquent des formats qui restent téléchargeables sans import propriétaire. L’inspecteur manuel ne traite pas une définition A2L ni un firmware texte comme une image binaire linéaire : le nouvel atelier associe les A2L prises en charge et reconstruit les adresses des Intel HEX / Motorola S-record. Dans le visualiseur manuel, les archives imbriquées, fichiers chiffrés, compressions non prises en charge ou membres dépassant 16 Mo sont refusés. Maximum : 2 000 entrées d’archive. La préparation locale peut décompresser les archives imbriquées avant l’import.
 
 Après une mise à jour des indications de format, les métadonnées d'un catalogue existant peuvent être actualisées sans modifier les fichiers ni les événements : `docker compose exec -T app flask --app app index-ecu-formats`.
 
-Le lot actuel contient des définitions A2L/DAMOS. Leur présence ne valide pas leur correspondance avec un firmware. Une évolution pourrait analyser ces définitions et les associer aux références exactes des binaires, avec adresses, dimensions, axes et méthodes de conversion.
+L’atelier peut maintenant analyser un sous-ensemble des A2L du lot et les associer aux SHA-256 des firmwares, avec contrôle de l’EPK à l’adresse déclarée. Un EPK contradictoire empêche le décodage sémantique ; une concordance ne certifie ni l’authenticité constructeur ni l’absence de modification. La [documentation de calibration](docs/CALIBRATION_WORKBENCH.md) décrit les cas vérifiés localement et les étapes de recette à effectuer avant mise en service.
 
 Vérification sur l'échantillon local :
 

@@ -481,6 +481,11 @@ async function showEcu(id) {
   if (data.asset_notice) metadata.append(el("dt", "Utilisation"), el("dd", data.asset_notice));
   metadata.append(el("dt", "ECU probable"), el("dd", data.ecu_identity?.family || "Non identifié"));
   $("#ecu-analysis").href = `/ecu/${id}/analysis`;
+  $("#ecu-calibrate").href = `/ecu/${id}/calibration`;
+  $("#ecu-calibrate").hidden =
+    !["binary", "firmware_text"].includes(data.asset_type) || data.size_bytes > 16 * 1024 * 1024;
+  $("#ecu-diagnostics").href = `/ecu/${id}/diagnostics`;
+  $("#ecu-diagnostics").hidden = !/\.odx(?:-[a-z])?$/i.test(data.filename);
   $("#ecu-header").textContent = data.header_hex;
   $("#ecu-download").href = `/api/ecu/${id}/download`;
   $("#ecu-inspect").href = `/ecu/${id}`;

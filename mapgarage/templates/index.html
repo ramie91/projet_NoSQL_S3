@@ -16,7 +16,7 @@
       >
       <nav class="site-nav">
         <a href="/" class="active" aria-current="page">Atelier</a
-        ><a href="/vehicles">Marques & modèles</a>
+        ><a href="/vehicles">Marques & modèles</a><a href="/calibration">Calibration & DTC</a>
       </nav>
       <span id="connection" class="connection">Connexion…</span>
     </header>
@@ -105,6 +105,10 @@
           <p class="small muted">En-tête binaire · 64 premiers octets</p>
           <pre id="ecu-header"></pre>
           <a id="ecu-analysis" class="button-link">ID ECU & courbes théoriques ↗</a>
+          <a id="ecu-calibrate" class="button-link secondary-link" hidden
+            >Cartes de calibration ↗</a
+          >
+          <a id="ecu-diagnostics" class="button-link secondary-link" hidden>Catalogue DTC ODX ↗</a>
           <a id="ecu-inspect" class="button-link secondary-link">Ouvrir le visualiseur 2D/3D ↗</a>
           <a id="ecu-download" class="button-link">Télécharger le fichier original ↗</a>
         </div>

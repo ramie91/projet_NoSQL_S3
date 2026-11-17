@@ -15,7 +15,7 @@
       >
       <nav class="site-nav">
         <a href="/">Atelier</a><a href="/vehicles">Marques & modèles</a
-        ><span class="active">Identification ECU</span>
+        ><a href="/calibration">Calibration & DTC</a><span class="active">Identification ECU</span>
       </nav>
     </header>
     <main>
@@ -50,6 +50,12 @@
         <div id="related-definitions" class="small muted"></div>
         {% if record.viewer_available %}
         <p><a class="table-link" href="/ecu/{{ record.id }}">Explorer les octets en 2D/3D ↗</a></p>
+        {% endif %} {% if record.asset_type in ['binary', 'firmware_text'] %}
+        <p>
+          <a class="button-link secondary-link" href="/ecu/{{ record.id }}/calibration"
+            >Ouvrir les cartes avec une définition A2L ↗</a
+          >
+        </p>
         {% endif %}
       </section>
       <section class="panel performance-panel">

@@ -14,7 +14,7 @@
       >
       <nav class="site-nav">
         <a href="/">Atelier</a><a href="/vehicles">Marques & modèles</a
-        ><span class="active">Visualiseur</span>
+        ><a href="/calibration">Calibration & DTC</a><span class="active">Visualiseur</span>
       </nav>
     </header>
     <main>
@@ -41,6 +41,11 @@
           des unités physiques validées.
         </p>
       </div>
+      <p>
+        <a class="button-link secondary-link" href="/ecu/{{ record.id }}/calibration"
+          >Lire avec une définition A2L ↗</a
+        >
+      </p>
       <p id="format-notice" class="interpretation-note" hidden></p>
       <div id="inspector-notice" role="status" class="vehicle-notice" hidden></div>
       <section class="panel">

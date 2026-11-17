@@ -55,6 +55,7 @@ class Storage:
         self.db.cartos.create_index([("redis_synced", ASCENDING)])
         self.db.ecu_maps.create_index([("redis_synced", ASCENDING)])
         self.db.ecu_maps.create_index([("blob_storage.backend", ASCENDING)])
+        self.db.ecu_calibration_links.create_index([("firmware_id", ASCENDING), ("created_at", -1)])
         self.db.ecu_maps.create_index([("read_type", ASCENDING), ("filename", ASCENDING)])
         self.db.ecu_maps.create_index([("vehicle_make", ASCENDING), ("vehicle_model", ASCENDING)])
 
@@ -384,3 +385,51 @@ class Storage:
             ]
         )
         return [{"name": item["_id"], "count": item["count"]} for item in groups if item["_id"]]
+
+    def calibration_catalog(self, kind="firmware", query="", page=1):
+        filters = {}
+        if kind == "a2l":
+            filters["filename"] = {"$regex": r"\.a2l$", "$options": "i"}
+        elif kind == "odx":
+            filters["filename"] = {"$regex": r"\.odx(?:-[a-z])?$", "$options": "i"}
+        elif kind == "firmware":
+            filters["asset_type"] = {"$in": ["binary", "firmware_text"]}
+        else:
+            raise ValueError("Type de catalogue de calibration invalide.")
+        if query:
+            filters = {
+                "$and": [filters, {"filename": {"$regex": re.escape(query), "$options": "i"}}]
+            }
+        fields = {
+            key: 1
+            for key in (
+                "id",
+                "filename",
+                "size_bytes",
+                "asset_type",
+                "vehicle_make",
+                "vehicle_model",
+            )
+        }
+        fields["_id"] = 0
+        records = list(
+            self.db.ecu_maps.find(filters, fields)
+            .sort([("filename", 1), ("id", 1)])
+            .skip((page - 1) * 100)
+            .limit(100)
+        )
+        return {
+            "items": records,
+            "total": self.db.ecu_maps.count_documents(filters),
+            "page": page,
+            "page_size": 100,
+        }
+
+    def calibration_link(self, digest):
+        return self.db.ecu_calibration_links.find_one(
+            {"firmware_id": digest}, {"_id": 0}, sort=[("created_at", -1)]
+        )
+
+    def save_calibration_link(self, link):
+        self.db.ecu_calibration_links.insert_one({**link, "_id": link["id"]})
+        return link
