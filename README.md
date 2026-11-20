@@ -4,13 +4,15 @@ Application NoSQL pour archiver des lectures ECU, explorer leurs tables avec une
 
 **Python 3.13 · Flask · Flask-SocketIO · MongoDB/GridFS · S3 optionnel · Redis Streams**
 
+Dépôt : [ramie91/projet_NoSQL_S3](https://github.com/ramie91/projet_NoSQL_S3). Application déployée : [http://43.131.0.138/](http://43.131.0.138/).
+
 ## Lancement
 
 Prérequis : Docker Engine / Docker Desktop démarré et Docker Compose.
 
 ```sh
-git clone -c core.longpaths=true <URL_DU_DEPOT>
-cd <DOSSIER_DU_DEPOT>
+git clone -c core.longpaths=true https://github.com/ramie91/projet_NoSQL_S3.git
+cd projet_NoSQL_S3
 docker compose up --build -d
 ```
 
@@ -285,7 +287,23 @@ Cette commande vérifie les bases, recharge un fichier déjà importé sans doub
 
 GitHub Actions contrôle les imports et le formatage, exécute les tests, valide le Compose, construit les images et lance cette vérification HTTP sur des conteneurs réels.
 
-## Déploiement sur un VPS Linux
+## Déploiement actuel sur le VPS
+
+L'application est déployée sur **[http://43.131.0.138/](http://43.131.0.138/)**. L'[atelier Calibration & DTC](http://43.131.0.138/calibration) est accessible sur la même instance.
+
+Le déploiement validé utilise Ubuntu 24.04, Podman 4.9.3 en mode sans privilèges et `podman-compose` 1.0.6 avec [compose.podman.yaml](compose.podman.yaml). Les trois conteneurs sont `mapgarage_app_1`, `mapgarage_mongodb_1` et `mapgarage_redis_1`. Nginx reçoit les requêtes HTTP sur le port 80 et les transmet à l'application sur `127.0.0.1:8000`, y compris les connexions WebSocket.
+
+Le service utilisateur systemd `mapgarage.service`, avec `linger` activé, assure le démarrage automatique et le fonctionnement après déconnexion SSH. MongoDB conserve les métadonnées, les courbes et les copies GridFS du lot migré ; Redis conserve les événements et commentaires. Les contenus ECU sont lus depuis le bucket S3 privé et les copies GridFS du lot migré restent disponibles en secours. Les procédures sont dans [PODMAN_SERVER.md](docs/PODMAN_SERVER.md) et [S3_STORAGE.md](docs/S3_STORAGE.md).
+
+Vérification publique du **20 novembre 2026** : l'atelier répond en HTTP 200 et [`/health`](http://43.131.0.138/health) retourne :
+
+```json
+{"mongodb": true, "redis": true, "s3": true}
+```
+
+Les accès SSH et les identifiants AWS sont conservés dans la configuration privée. Un clone neuf fonctionne par défaut avec GridFS, sans compte AWS ni cartographies privées ; les formulaires et les courbes de démonstration permettent de vérifier MongoDB et Redis.
+
+### Déployer une autre instance avec Docker
 
 1. Installer Docker et son plugin Compose sur le VPS, puis cloner le dépôt.
 2. Copier `.env.example` vers `.env`.
@@ -303,8 +321,6 @@ Pointer le DNS vers le VPS et ouvrir les ports 80/443. Le proxy doit prendre en 
 
 Cette version est collaborative et publique, sans comptes utilisateurs ni limitation de débit. Pour une exposition durable, ajouter ces contrôles ou protéger l'accès via le reverse proxy. Les POST utilisent un jeton CSRF ; les textes sont rendus avec `textContent` et les tailles de requêtes sont limitées. Les fichiers sont servis en pièces jointes et ne sont jamais exécutés. Les membres ZIP/RAR sont décompressés en mémoire, sans extraction dans le système de fichiers.
 
-Le déploiement effectif nécessite les accès du serveur de l'équipe. Aucun VPS n'a été provisionné par le projet.
-
 ## Historique des milestones
 
 1. `80a4385` — Infrastructure Docker, MongoDB, Redis et volumes.
@@ -320,18 +336,17 @@ Les étapes historiques (extrait ECU, formats, identification, qualité du code 
 
 Afficher l'historique : `git log --oneline --reverse`.
 
-## Publication GitHub
+## Dépôt GitHub
 
-Après création du dépôt distant :
+Le projet est publié sur [github.com/ramie91/projet_NoSQL_S3](https://github.com/ramie91/projet_NoSQL_S3), sur la branche `main`. Le clonage ci-dessus configure automatiquement ce dépôt comme remote `origin`. Pour publier de nouveaux commits :
 
 ```sh
-git remote add origin <URL_DU_DEPOT>
-git push -u origin main
+git push origin main
 ```
 
-Si un remote existe déjà, utiliser celui-ci. Ne pas publier `.env` ou les fichiers ECU locaux par inadvertance.
+Les fichiers `.env`, les identifiants AWS et `data/ecu-sample/` sont exclus du suivi Git.
 
-Dépôt finalisé le **13 novembre** ; soutenance le **19 novembre**. La démonstration peut montrer le catalogue réel, l'ajout d'un fichier, les deux terminaux de stockage, un redémarrage et les commentaires en direct.
+Le calendrier annoncé par le sujet prévoit une remise le **13 novembre** et une soutenance le **19 novembre**. L'atelier de calibration et sa recette en production ont été ajoutés le **17 novembre 2026**, après la date de remise annoncée. La démonstration peut montrer le catalogue réel, l'ajout d'un fichier ou d'une courbe, les deux terminaux de stockage, un redémarrage et les commentaires en direct.
 
 ## Documentation technique
 
